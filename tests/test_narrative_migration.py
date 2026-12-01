@@ -51,7 +51,7 @@ class NarrativeMigrationTests(unittest.TestCase):
 
     def test_discovery_preserves_less_obvious_activation_and_exclusions(self):
         expected = {
-            "agent-instantiation": ["spawn executor", "ordinary LLM-call", "a0-betatest", "_legacy_a0"],
+            "agent-instantiation": ["A0 Forge", "archived Python", "spawn executor", "ordinary LLM-call", "a0-betatest", "_legacy_a0"],
             "a0p-instancing": ["ordinary LLM-prompt", "pending overrides", "Mongo", "FIQ", "a0ucns"],
             "the-interdependency": ["Harrison Hovel", "interdependentway.org"],
             "visitor-intro": ["pre-task", "Do not load for in-task work by an existing contributor"],

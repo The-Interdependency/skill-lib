@@ -180,11 +180,9 @@
     "agent-instantiation": {
       "fenced_and_table_sha256": [
         "06455a4e44406ac6a093e7ef528b444e313c9c8263715f07bb8dda77fb304664",
-        "d26995d8b331cff2a1cc781d39b6b601394b4af61a967cfcc72e103308b93683",
-        "fb89fdfa59b71428e16922fa8557af06a44ac1be32fe743009e35718693d857c",
-        "fdfc54d13ce8d727f92944f69ebd5afac0858f3d5281210ad71403394bfdc6ef"
+        "d26995d8b331cff2a1cc781d39b6b601394b4af61a967cfcc72e103308b93683"
       ],
-      "hmmm_tail": "- a0's `fork()` seeds its RNG from `time.time()`; rapid successive forks can\n  collide (flagged in `merge.py`). Prefer a UUID-derived seed if you extend it.\n- Several `spawn_executor` contracts (stale-sweep, retry-once-on-transient)\n  are declared but not all implemented; verify against the live file before\n  relying on them.\n- The merge blend weights and noise σ are tunable constants, not proven\n  optima — treat them as `repo-local`, not canonical."
+      "hmmm_tail": "The pinned Forge routes and archived worker do not establish end-to-end recursive worker execution in the current app. Record the smallest reproduction, source pins and missing receipt when this claim is tested."
     },
     "a0p-instancing": {
       "fenced_and_table_sha256": [

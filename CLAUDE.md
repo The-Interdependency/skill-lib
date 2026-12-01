@@ -16,6 +16,8 @@ Assistant guidance for `The-Interdependency/skill-lib` (MPL-2.0).
   `check_consumer_drift.py`, `check_skill_lib_drift.py`, `check_skill_compliance.py`,
   `ratios_check.py`, `char_compress_check.py`, `build_codex_plugin_skills.py`).
 - `llms/` — stdlib `python -m llms.build` runner (`llms-build/SKILL.md`).
+- `pyproject.toml`, `setup.py`, and `skill_lib/` — the installable `skill-lib-mcp`
+  server and its source-bound catalog/support files; usage is in `README.md`.
 
 ## Skill index
 
@@ -30,27 +32,30 @@ Every skill in [`skills.json`](skills.json) (see `README.md` for descriptions an
   `ucns-option-selection`, `epac-selection-display`, `meta`, `the-interdependency`,
   `interdependent-work-graph`, `stack-update`, `project-incubation-graduation`,
   `distributed-publication`, `website-builder-journal`, `loop-eng`, `agent-ops`,
-  `pstack-orchestration`, `fresh-making`, `action-calibration`, `wdll`,
+  `pstack-orchestration`, `fresh-making`, `action-calibration`, `app-build`, `wdll`,
   `repo-audit-repair`, `github-tests`, `skill-build`, `skill-usage`,
   `ssh-automation`, `vm-mcp`, `sql-queries`, `statistical-analysis`,
   `explore-data`, `validate-data`, `data-visualization`.
 
 ## Verification & runtime boundaries
 
-- **No invented build commands**: There is no root `package.json`,
-  `pyproject.toml`, or `Makefile`. CI runs `.github/workflows/ci.yml`,
+- **No invented build commands**: Use the declared Python packaging commands
+  and repository checks; there is no root `package.json` or `Makefile`.
+  CI runs `.github/workflows/ci.yml`,
   `hygiene.yml` (no tracked Python bytecode), and scheduled `consumer-drift.yml`
-  (public repos via `GITHUB_TOKEN`).
+  (active vendoring consumers in the `ORG_DISTRIBUTION.md` matrix, using
+  `GITHUB_TOKEN`).
 - **Native-reader deps for full `msdmd` collection**: `msdmd/parsers/universal.{py,ts}`
   are pure stdlib; full schema-2 collection (`msdmd/collect.py`) also needs
-  `python -m pip install -r msdmd/requirements.txt` and `npm ci --ignore-scripts --prefix msdmd`.
+  `python -m pip install -r msdmd/requirements.txt -r vm-mcp/requirements.txt`
+  and `npm ci --ignore-scripts --prefix msdmd`.
   With `--strict`, exit 0 validates only implemented required scope; unsupported
   conventions stay visible as `hmmm`.
 - **Core gates** (see `.github/workflows/ci.yml` for exact flags):
   ```bash
   python -m msdmd.collect --root . --repo The-Interdependency/skill-lib --snapshot-identity --import-path ./msdmd/collection --out skill-lib_msdmd.ts --strict --check
   node msdmd/node_modules/typescript/bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module commonjs msdmd/collection.ts skill-lib_msdmd.ts
-  python -m unittest discover -s tests
+  A0_REQUIRE_REAL_TMUX=1 python -m unittest discover -s tests
   bash tools/check_gonol_authority.sh
   python tools/check_skill_lib_drift.py --warnings-fail
   python tools/check_skill_compliance.py --warnings-fail
@@ -59,6 +64,10 @@ Every skill in [`skills.json`](skills.json) (see `README.md` for descriptions an
   python -m llms.build --root . --out llms.txt --check
   python tests/test_repo_loto.py --audit && python tests/test_repo_loto.py
   ```
+- **Installed MCP acceptance**: Follow the standalone-wheel job in
+  `.github/workflows/ci.yml`: build from `git archive HEAD`, install the wheel,
+  and run `test_mcp_server.py` outside the checkout with
+  `SKILL_LIB_REQUIRE_MCP=1`. Source-tree imports alone do not verify packaging.
 - **Runner sections** in application `SKILL.md` files are contracts for consuming
   repos unless a helper file ships under that skill or package.
 

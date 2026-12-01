@@ -57,7 +57,10 @@ load-bearing to the claim, safety boundary, or an externally imposed hard limit.
 2. Match the YAML `description` triggers (`Load this when …` / `Use this when …`)
    and read the full `SKILL.md` before acting. Treat `description` as a
    load-bearing public contract.
-3. Treat per-skill runner sections as consumer contracts unless a helper lives
+3. When a selected skill declares `load_with`, load each named skill first or
+   alongside it. The declaration applies in the direction listed; installation
+   dependencies use `depends_on`.
+4. Treat per-skill runner sections as consumer contracts unless a helper lives
    in that skill directory or package (e.g. `msdmd/collect.py`,
    `llms/build.py`).
 
@@ -78,9 +81,10 @@ load-bearing to the claim, safety boundary, or an externally imposed hard limit.
 - **Source vs test ownership**: Source modules own `CONTRACTS`; test modules own
   `CHECKS`. Never put test `call:` topology in source contracts.
 - **No parser forks or invented build commands**: Propose extensions in `msdmd`
-  rather than forking parser dialects. This repo has no root `package.json`,
-  `pyproject.toml`, or `Makefile`; use only the declared checks in
-  [`tools/README.md`](tools/README.md) and `.github/workflows/ci.yml`.
+  rather than forking parser dialects. Use the declared packaging commands in
+  [`pyproject.toml`](pyproject.toml) and [`setup.py`](setup.py), and the checks in
+  [`tools/README.md`](tools/README.md) and `.github/workflows/ci.yml`; do not
+  invent commands for absent root `package.json` or `Makefile` files.
 - **LLM instructions**: Edit source `LLMS` blocks first, then run
   `python -m llms.build --root . --out llms.txt --apply` (`llms-build/SKILL.md`).
 
@@ -97,6 +101,7 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
   `typed-meta-frontend` (metadata-driven TypeScript UI).
 - **Canon, prose & elicitation**: `canon` (org doctrine vs local practice),
   `domain-claims` (domain-qualified terms before canon/provenance),
+  `meta` (consult current METAPAT for consequential conceptual distinctions),
   `char-compress` (context compression preserving flesh, frozen bones, transforms, `hmmm`),
   `visitor-intro` (repo onboarding tour), `adaptive-elicitation` (one neutral
   question per turn after harvesting context), `plain-lens` (subordinate
@@ -121,6 +126,9 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
   `skill-build` (authoring/compliance/tests), `skill-usage` (record material skill
   use; `hmmm` on unknown outcome), `website-builder-journal` (`The-Interdependency.github.io`
   builder records).
+- **Interactive apps**: `app-build` (decide persistence/auth before styling;
+  signed-out gates need a real sign-in control; excludes skill authoring and
+  interdependentway.org file edits).
 - **Infrastructure & data**: `vm-mcp` (keep credentials out of model path; choose
   bounded vs `personal-console` explicitly), `ssh-automation` (host trust, stdin/PTY
   boundaries, child-shell isolation), `sql-queries`, `statistical-analysis`,

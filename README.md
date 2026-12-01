@@ -28,6 +28,46 @@ into [`llms.txt`](llms.txt) from self-declared `LLMS` blocks.
 
 Narrative maintenance: see the [reviewed compression inventory and preservation checks](docs/narrative-migration/README.md).
 
+## Run skill-lib as an MCP server
+
+From this checkout, install with `python -m pip install .` in a Python 3.10+
+environment. The wheel includes the canonical catalog, skill instructions and
+indexed supporting files. An MCP client can launch the installed server over
+stdio with this configuration. Use the executable's absolute path if the client
+runs with a different `PATH`.
+
+```json
+{
+  "mcpServers": {
+    "skill-lib": { "command": "skill-lib-mcp", "args": [] }
+  }
+}
+```
+
+The server also accepts local Streamable HTTP connections. Run
+`skill-lib-mcp --transport streamable-http` and connect to
+`http://127.0.0.1:8000/mcp`. Use `--port` to select another port.
+
+| MCP tool | What the client receives |
+|---|---|
+| `list_skills` | Names, descriptions and instruction hashes. An optional `query` filters the list. |
+| `activate_skills` | For the requested `roots`, each skill in the declared dependency and co-load closure appears once, with its inclusion reasons. Hard prerequisites come first. |
+| `read_skill` | The exact Markdown and SHA-256 of one named skill. |
+| `list_skill_files` | The skill's indexed supporting files and their revision-specific resource URIs. |
+| `read_skill_file` | The text of a listed file. |
+
+Clients that use resources can read `skill-lib://catalog/index`,
+`skill-lib://catalog/skills/msdmd`, or a URI returned by `list_skill_files`.
+To restrict disclosure, repeat `--allow-skill NAME` for every permitted skill.
+Activation fails if a required dependency falls outside that scope.
+
+On first activation, send just the roots, for example
+`{"roots":["typed-meta-frontend","distributed-publication"]}`. On later calls,
+the client can send a `retained` object mapping skill names to the SHA-256 of
+the instructions still present in the current model context. The server omits
+those bodies and resends missing or changed ones. After compaction, omit any
+revision whose full text the client can no longer confirm.
+
 ## What's inside
 
 | Skill | Purpose |
@@ -67,6 +107,7 @@ Narrative maintenance: see the [reviewed compression inventory and preservation 
 | [`agent-ops/`](agent-ops/SKILL.md) | Vendor-neutral procedure for tool-using bots and agents: permissions, human approval, untrusted content, idempotent lifecycle, evals, partitioned memory, redacted logs, and preflight. Installs with `loop-eng`, `risk-boundary-build`, and `action-calibration` (`risk-boundary-build` still brings `msdmd`). Cross-loads `github-tests` in prose; that skill is not an install dependency. |
 | [`pstack-orchestration/`](pstack-orchestration/SKILL.md) | Evidence-bound GitHub repo and code-task orchestration distilled from Lauren Tan's pstack: task contract, demonstrated-need skill dispatch, baseline reproduction, PASS/FAIL/NOT_RUN evidence, bounded repair, and autonomy gates (no merge without the owner's explicit go-ahead). Independent of msdmd. Cross-loads `agent-ops` and `github-tests` in prose. |
 | [`fresh-making/`](fresh-making/SKILL.md) | Deterministic restoration of derived-artifact consistency from exact inputs. Computes minimal affected closure, verifies outputs independently of executors, records replayable receipts, and keeps unknown freshness visible as `hmmm`. Independent of msdmd. |
+| [`app-build/`](app-build/SKILL.md) | Interactive app and web-surface sequence. Loads `msdmd`. Data that must survive a wipe does not live in the preview in-memory store. |
 | [`action-calibration/`](action-calibration/SKILL.md) | Chooses the smallest decisive action versus the maximal coherent program, with complete cost vectors, three-outcome branching, frozen escalation rules, and explicit prerequisite/containment boundaries. Independent of msdmd. |
 | [`wdll/`](wdll/SKILL.md) | Executive task selection and falsifiable completion for spawned or newly-scoped work under uncertainty and constraint. Chooses the consequential job, bounds it by required state transition, and returns changed/proof/next/hmmm. Independent of msdmd. |
 | [`repo-audit-repair/`](repo-audit-repair/SKILL.md) | Evidence-led repository auditing and authorized repair from exact starting identity through classified findings, truthful gates, owning-layer fixes, and authoritative terminal verification. Independent of msdmd. |

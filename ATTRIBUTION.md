@@ -23,7 +23,7 @@ Third-party skills vendored into this library, with provenance and license.
     `data/skills/data-visualization/` contains no other file at `94e1a08`)
 
 Local modifications to imported files: frontmatter trigger phrasing
-normalized to skill-lib convention (`Use this when`), Cowork-only
+normalized to skill-lib convention (`Use this when`), host-specific
 frontmatter keys removed, and a Workflow/Anti-patterns/Provenance/hmmm
 bookend appended per `skill-build` compliance. The narrative compression
 migration removes redundant opening summaries and consolidates the explore-data

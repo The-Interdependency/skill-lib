@@ -395,7 +395,8 @@ Output:
 ## Provenance
 
 Imported from `anthropics/knowledge-work-plugins` @ `94e1a08` (`data/skills/validate-data/`), Apache-2.0.
-Local modifications: trigger phrasing normalized; Cowork-only frontmatter and broken relative link removed; anti-patterns, provenance and
+Local modifications: trigger phrasing normalized; host-specific `argument-hint`
+frontmatter and broken relative link removed; anti-patterns, provenance and
 hmmm added; duplicate workflow consolidated into the main workflow under the
 narrative compression invariant. See `ATTRIBUTION.md` at repo root.
 

@@ -1,4 +1,4 @@
-# ratios: loc_comments=314:6 imports_exports=9:8 calls_definitions=94:17
+# ratios: loc_comments=322:6 imports_exports=9:8 calls_definitions=95:17
 from __future__ import annotations
 
 import argparse
@@ -250,7 +250,14 @@ def _repo_name_from_slug_or_url(raw: str) -> str | None:
     if not cleaned or cleaned == "hmmm":
         return None
     if "://" in cleaned:
-        path = urlparse(cleaned).path.strip("/")
+        try:
+            parsed = urlparse(cleaned)
+            if parsed.scheme != "file" and not parsed.hostname:
+                return None
+            _ = parsed.port  # Validate malformed or out-of-range ports.
+            path = parsed.path.strip("/")
+        except ValueError:
+            return None
         if not path:
             return None
         cleaned = path
@@ -290,7 +297,7 @@ def _repo_name_from_git(root: Path) -> str | None:
                 text=True,
                 check=False,
             )
-        except OSError:
+        except (OSError, UnicodeError):
             return None
         if proc.returncode != 0:
             return None
@@ -332,7 +339,8 @@ def resolve_repo_name(root: Path, *, repo: str | None = None) -> str:
         explicit = _repo_name_from_slug_or_url(repo)
         if explicit:
             return explicit
-    for candidate in (_repo_name_from_skills_json(resolved_root), _repo_name_from_git(resolved_root)):
+    for resolver in (_repo_name_from_skills_json, _repo_name_from_git):
+        candidate = resolver(resolved_root)
         if candidate:
             return candidate
     return resolved_root.name
@@ -377,4 +385,4 @@ def main(argv: Sequence[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-# ratios: loc_comments=314:6 imports_exports=9:8 calls_definitions=94:17
+# ratios: loc_comments=322:6 imports_exports=9:8 calls_definitions=95:17

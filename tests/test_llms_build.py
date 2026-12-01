@@ -3,6 +3,7 @@ from __future__ import annotations
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import contextlib
 import io
@@ -144,6 +145,99 @@ class LlmsBuildTest(unittest.TestCase):
             sub.mkdir()
             self.assertEqual("nested-dir", resolve_repo_name(sub))
             self.assertEqual("override", resolve_repo_name(sub, repo="The-Interdependency/override"))
+
+    def test_invalid_manifest_and_remote_fall_through_to_usable_source(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "fallback-name"
+            root.mkdir()
+            (root / "skills.json").write_text('{"repo": "https://[invalid/repo"}\n', encoding="utf-8")
+            subprocess.run(["git", "init", str(root)], check=True, capture_output=True)
+            for remote, url in (
+                ("origin", "https://[invalid/remote"),
+                ("upstream", "https://github.com/owner/upstream-repo.git"),
+            ):
+                subprocess.run(
+                    ["git", "-C", str(root), "remote", "add", remote, url],
+                    check=True,
+                    capture_output=True,
+                )
+            self.assertEqual("upstream-repo", resolve_repo_name(root))
+            subprocess.run(
+                ["git", "-C", str(root), "remote", "remove", "upstream"],
+                check=True,
+                capture_output=True,
+            )
+            self.assertEqual("fallback-name", resolve_repo_name(root))
+
+    def test_authoritative_name_does_not_query_git(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "skills.json").write_text('{"repo": "owner/manifest-repo"}\n', encoding="utf-8")
+            with patch("llms.build.subprocess.run", side_effect=AssertionError("Git must not run")):
+                self.assertEqual("manifest-repo", resolve_repo_name(root))
+                self.assertEqual("explicit-repo", resolve_repo_name(root, repo="owner/explicit-repo"))
+                self.assertEqual("manifest-repo", resolve_repo_name(root, repo="https://[invalid/repo"))
+
+    def test_invalid_network_remote_falls_through_to_upstream_or_folder(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "fallback-name"
+            root.mkdir()
+            subprocess.run(["git", "init", str(root)], check=True, capture_output=True)
+            subprocess.run(
+                ["git", "-C", str(root), "remote", "add", "upstream", "https://github.com/owner/usable.git"],
+                check=True, capture_output=True,
+            )
+            for origin in (
+                "https:///owner/bad.git",
+                "ssh://git@/owner/bad.git",
+                "https://github.com:invalid/owner/bad.git",
+            ):
+                with self.subTest(origin=origin):
+                    subprocess.run(
+                        ["git", "-C", str(root), "config", "remote.origin.url", origin],
+                        check=True, capture_output=True,
+                    )
+                    self.assertEqual("usable", resolve_repo_name(root))
+            subprocess.run(
+                ["git", "-C", str(root), "remote", "remove", "upstream"],
+                check=True, capture_output=True,
+            )
+            self.assertEqual("fallback-name", resolve_repo_name(root))
+
+    def test_file_ssh_and_local_path_remotes_remain_usable(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            subprocess.run(["git", "init", str(root)], check=True, capture_output=True)
+            for origin in (
+                "file:///srv/repo.git",
+                "git@github.com:owner/repo.git",
+                "/srv/repo.git",
+                "../repo.git",
+            ):
+                with self.subTest(origin=origin):
+                    subprocess.run(
+                        ["git", "-C", str(root), "config", "remote.origin.url", origin],
+                        check=True, capture_output=True,
+                    )
+                    self.assertEqual("repo", resolve_repo_name(root))
+
+    def test_non_utf8_remote_falls_through_to_upstream_or_folder(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "fallback-name"
+            root.mkdir()
+            subprocess.run(["git", "init", str(root)], check=True, capture_output=True)
+            subprocess.run(
+                ["git", "-C", str(root), "remote", "add", "upstream", "https://github.com/owner/usable.git"],
+                check=True, capture_output=True,
+            )
+            with (root / ".git" / "config").open("ab") as config:
+                config.write(b'\n[remote "origin"]\n\turl = https://github.com/owner/\xffrepo.git\n')
+            self.assertEqual("usable", resolve_repo_name(root))
+            subprocess.run(
+                ["git", "-C", str(root), "remote", "remove", "upstream"],
+                check=True, capture_output=True,
+            )
+            self.assertEqual("fallback-name", resolve_repo_name(root))
 
     def test_repo_llms_txt_matches_named_skill_lib_byte_for_byte(self) -> None:
         repo_root = Path(__file__).resolve().parents[1]

@@ -145,10 +145,7 @@ propagate from here.
   `visitor-intro/SKILL.md` and follow its output rubric.
 - If a task requires recovering several missing user-supplied facts, especially when prior context or source material may already answer some of them, load
   `adaptive-elicitation/SKILL.md`; harvest known context first, ask exactly one highest-value unresolved question per turn, consume volunteered facts, and recompute the remaining gaps before asking again.
-- If you are instantiating, forking, merging, or retiring an agent or
-  sub-agent in `a0` / `a0ucns`, load `agent-instantiation/SKILL.md` and
-  follow its instantiation sequence. For `a0-betatest` (a0p), whose model
-  diverges, load `a0p-instancing/SKILL.md` instead.
+- For A0 Forge agent creation, PTCNA state forks, or historical Python sub-agent execution, load `agent-instantiation/SKILL.md`. For the archived a0-betatest per-user agent backend, load `a0p-instancing/SKILL.md`.
 - If you are making a dense document approachable — a plain-language or
   multi-lens companion view, a progressive-disclosure reader, or a dynamic
   page that must keep a static fallback — load `plain-lens/SKILL.md`; keep the

@@ -40,8 +40,8 @@ dependency graphs fail; unrelated unvendored skills remain outside the subset.
 * `visitor-intro/` — onboarding tour for newcomers landing at any org repo
 * `adaptive-elicitation/` — context-first, one-question-at-a-time interviewing for missing task information
 * `char-compress/` — skill-lib-owned bone/flesh context compression for handoffs and skill writing; historical notation is not current UCNS mathematics
-* `agent-instantiation/` — a0/a0ucns agent spawn/fork/merge lifecycle methodology
-* `a0p-instancing/` — a0-betatest (a0p) per-user CRUD + native-ZFAE instancing methodology
+* `agent-instantiation/` — current A0 Forge creation and PTCNA state forks, archived Python task execution, and recursive spawning evidence
+* `a0p-instancing/` — archived a0-betatest (a0p) per-user CRUD + native-ZFAE instancing methodology
 * `manifest/` — living-spec generation
 * `llms-build/` — root llms.txt generation from LLMS blocks
 * `typed-meta-frontend/` — TypeScript self-building frontend generation from backend module metadata

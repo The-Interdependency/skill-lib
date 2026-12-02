@@ -1,6 +1,6 @@
 ---
 name: action-calibration
-description: Action sizing and escalation doctrine. Load this when choosing between the smallest decisive experiment and a maximal coherent program; when asked for the highest-leverage action, minimal versus maximal action, what to do next under time, attention, money, compute, or coordination constraints; when deciding whether to run a bounded falsifier before a full build; or when a task risks scope sprawl. Do not load for a trivial fixed-scope task, immediate emergency containment, or ordinary prioritization that has no evidence or escalation decision.
+description: Action sizing and escalation doctrine. Load this when choosing between the smallest decisive experiment and a maximal coherent program; when asked for the highest-leverage action, minimal versus maximal action, what to do next under time, attention, money, compute, or coordination constraints; when deciding whether to run a bounded falsifier before a full build; when asking whether recurring structure distinguishes competing rules or has reached critical mass; or when a task risks scope sprawl. Do not load for a trivial fixed-scope task, immediate emergency containment, or ordinary prioritization that has no evidence or escalation decision.
 ---
 
 # action-calibration — spend only enough to change the decision
@@ -76,6 +76,10 @@ layer without importing unrelated ambitions.
    stop, redirect, repair a prerequisite, or enter the maximal program.
 11. **Carry `hmmm`.** Unknown cost, coupling, interpretation, authority, and completion
     feasibility boundaries remain visible.
+
+## When several rules explain the same observations
+
+Use the [rule identification method](references/rule-identification.md) to find a case on which the candidates disagree, test the survivor on held-out behavior, and check the governing source for a missing or incorrect relation. Report critical mass relative to the candidates, observable and scale.
 
 ## The action record
 

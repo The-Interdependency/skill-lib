@@ -3,8 +3,11 @@
   "skills": {
     "action-calibration": {
       "examples/cases.json": "e1e6268e5b1b3187fb4d7d870d7e0a0e2c2f0615d1a035edbcdfff5a86910aa4",
+      "examples/rule-identification.json": "723845e81f83a2eb918896ceed02d369699c5290f817ad261d80bf98935fb77d",
+      "references/rule-identification.md": "e881df8d630352db0c547b0404ccd7a7b48eb56f5ce87b8a5417982c22a36b62",
       "references/savings-skill-audit.md": "74f5494de0153e37e65f10abc06512e6fbfc327c77862720cc9707e3c2d1b6c4",
-      "references/thread-derived-criteria.md": "1be4c8be7d75114b06c3df800508f6c294db7bff3c865f60a3da0f568f01a54c"
+      "references/thread-derived-criteria.md": "1be4c8be7d75114b06c3df800508f6c294db7bff3c865f60a3da0f568f01a54c",
+      "scripts/identify_rules.py": "6a160a7a96a0eb4d94b366a7de596468b57d05cda5060d1d1cd449f1af18f4da"
     },
     "agent-ops": {
       "references/authoring.md": "bc84bae4c149f30789657643dec3c949c605db2e04bda04d98ace5c1a085a452",

@@ -1,4 +1,4 @@
-# ratios: loc_comments=103:1 imports_exports=6:1 calls_definitions=59:10
+# ratios: loc_comments=133:1 imports_exports=6:2 calls_definitions=80:13
 """Exercise the canonical skill catalog in memory, including incomplete declarations."""
 
 import hashlib
@@ -115,6 +115,39 @@ class CatalogTests(unittest.TestCase):
                 catalog.activate(roots, retained)
 
 
+class CanonicalCatalogTests(unittest.TestCase):
+    def test_app_build_activates_its_installed_metadata_prerequisite(self):
+        root = Path(__file__).resolve().parents[1]
+        skills = SkillCatalog(root).activate(["app-build"])["skills"]
+        self.assertEqual([row["name"] for row in skills], ["msdmd", "app-build"])
+        self.assertEqual(skills[0]["reasons"], [{"kind": "depends_on", "source": "app-build"}])
+        restricted = SkillCatalog(root, allowed=["app-build"])
+        with self.assertRaisesRegex(CatalogError, "^a required skill is unavailable in this catalog scope$"):
+            restricted.activate(["app-build"])
+
+    def test_required_companions_are_directed_and_graduation_is_conditional(self):
+        root = Path(__file__).resolve().parents[1]
+        catalog = SkillCatalog(root)
+        owner = "stack-update"
+        companions = ("interdependent-work-graph", "the-interdependency")
+        graduation = "project-incubation-graduation"
+        plan = catalog.activate([owner])["skills"]
+        reasons = {row["name"]: row["reasons"] for row in plan}
+        self.assertNotIn(graduation, reasons)
+        for companion in companions:
+            with self.subTest(companion=companion):
+                self.assertIn({"kind": "load_with", "source": owner}, reasons.get(companion, []))
+                reverse = catalog.activate([companion])["skills"]
+                self.assertNotIn(owner, [row["name"] for row in reverse])
+                allowed = [name for name in reasons if name != companion]
+                restricted = SkillCatalog(root, allowed=allowed)
+                with self.assertRaisesRegex(CatalogError, "^a required skill is unavailable in this catalog scope$"):
+                    restricted.activate([owner])
+        release = catalog.activate([owner, graduation])["skills"]
+        graduate = next(row for row in release if row["name"] == graduation)
+        self.assertEqual(graduate["reasons"], [{"kind": "requested", "source": graduation}])
+
+
 if __name__ == "__main__":
     unittest.main()
-# ratios: loc_comments=103:1 imports_exports=6:1 calls_definitions=59:10
+# ratios: loc_comments=133:1 imports_exports=6:2 calls_definitions=80:13

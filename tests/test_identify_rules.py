@@ -1,7 +1,8 @@
-# ratios: loc_comments=108:1 imports_exports=7:1 calls_definitions=54:11
+# ratios: loc_comments=119:1 imports_exports=8:1 calls_definitions=61:12
 """Behavioral checks for the finite rule scorer and its normal CLI."""
 from copy import deepcopy
 import json
+import os
 from pathlib import Path
 import runpy
 import subprocess
@@ -38,6 +39,17 @@ class RuleIdentificationTest(unittest.TestCase):
         self.assertEqual(run.returncode, 0, run.stderr)
         result = json.loads(run.stdout)
         self.assertEqual((result["status"], result["discovery_survivors"]), ("IDENTIFIED", ["strict-utf8"]))
+
+    def test_unicode_study_on_ascii_streams(self):
+        text = EXAMPLE.read_text(encoding="utf-8").replace("strict-utf8", "α")
+        for escaped in (False, True):
+            with self.subTest(escaped=escaped):
+                body = json.dumps(json.loads(text), ensure_ascii=escaped).encode("utf-8")
+                run = subprocess.run([sys.executable, str(SCRIPT), "-"], input=body, capture_output=True,
+                                     env={**os.environ, "PYTHONIOENCODING": "ascii:strict"})
+                self.assertEqual(run.returncode, 0, run.stderr)
+                result = json.loads(run.stdout.decode("utf-8"))
+                self.assertEqual((result["status"], result["discovery_survivors"]), ("IDENTIFIED", ["α"]))
 
     def test_single_declared_rule_can_be_falsified_but_never_distinguished(self):
         self.study["hypotheses"] = ["strict-utf8"]
@@ -123,4 +135,4 @@ class RuleIdentificationTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-# ratios: loc_comments=108:1 imports_exports=7:1 calls_definitions=54:11
+# ratios: loc_comments=119:1 imports_exports=8:1 calls_definitions=61:12

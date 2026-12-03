@@ -4,7 +4,7 @@
 Run from the repository root:
     python action-calibration/scripts/identify_rules.py action-calibration/examples/rule-identification.json
 
-Pass '-' to read a JSON study from stdin. Case IDs identify experimental contexts.
+Pass '-' to read a UTF-8 JSON study from stdin. Case IDs identify experimental contexts.
 The caller supplies the predictions, observations and independence of held-out
 contexts, fresh holdouts and tests of rules outside the declared family.
 A repeated observation within its split must agree with its original.
@@ -116,11 +116,11 @@ def main():
     parser.add_argument("study", help="JSON study path, or '-' for stdin")
     args = parser.parse_args()
     try:
-        raw = sys.stdin.read() if args.study == "-" else Path(args.study).read_text(encoding="utf-8")
-        report = identify(json.loads(raw, object_pairs_hook=_unique_fields))
+        raw = sys.stdin.buffer.read() if args.study == "-" else Path(args.study).read_bytes()
+        report = identify(json.loads(raw.decode("utf-8"), object_pairs_hook=_unique_fields))
     except (OSError, ValueError) as exc:
         parser.exit(2, f"Invalid study: {exc}\n")
-    print(json.dumps(report, indent=2, ensure_ascii=False))
+    sys.stdout.buffer.write((json.dumps(report, indent=2) + "\n").encode("ascii"))
     return {"IDENTIFIED": 0, "FALSIFIED": 1, "UNRESOLVED": 3}[report["status"]]
 
 

@@ -36,6 +36,6 @@ jobs:
       - name: Install qualification inputs
         run: |
           rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal
-          python -m pip install --require-hashes --no-deps -r char-compress/references/compression-proof-requirements.txt
+          python -m pip install --require-hashes --no-deps -r char-compress/references/requirements-compression-proof.txt
       - name: Replay both truth tables and the compression controls
         run: python tests/test_compression_predicate.py -v

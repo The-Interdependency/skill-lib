@@ -19,7 +19,7 @@ The Linux CI run uses CPython 3.12.16, rustc 1.100.1 (edition 2021), UCHC 0.2.0a
 rustup toolchain install 1.100.1 --profile minimal
 export RUSTUP_TOOLCHAIN=1.100.1
 python3.12 -m venv /tmp/skill-lib-compression-proof
-/tmp/skill-lib-compression-proof/bin/python -m pip install --require-hashes --no-deps -r char-compress/references/compression-proof-requirements.txt
+/tmp/skill-lib-compression-proof/bin/python -m pip install --require-hashes --no-deps -r char-compress/references/requirements-compression-proof.txt
 /tmp/skill-lib-compression-proof/bin/python tests/test_compression_predicate.py -v
 ```
 

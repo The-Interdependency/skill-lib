@@ -1,4 +1,4 @@
-# ratios: loc_comments=119:1 imports_exports=8:1 calls_definitions=61:12
+# ratios: loc_comments=126:1 imports_exports=8:1 calls_definitions=64:13
 """Behavioral checks for the finite rule scorer and its normal CLI."""
 from copy import deepcopy
 import json
@@ -88,6 +88,14 @@ class RuleIdentificationTest(unittest.TestCase):
         self.assertEqual(result["status"], "UNRESOLVED")
         self.assertEqual(self.cli(json.dumps(self.study)).returncode, 3)
 
+    def test_distinct_contexts_can_share_a_discovery_signature(self):
+        ordinary, separating, held = self.study["cases"]
+        second_ascii = {**ordinary, "id": "42"}
+        self.study["cases"] = [ordinary, second_ascii, separating, held]
+        result = identify(self.study)
+        self.assertEqual(result["discovery_contexts"], 3)
+        self.assertEqual(result["discovery_signatures"], 2)
+
     def test_failed_heldout_has_an_observable_counterexample(self):
         self.study["cases"][-1]["observed"] = "decoded"
         run = self.cli(json.dumps(self.study))
@@ -135,4 +143,4 @@ class RuleIdentificationTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-# ratios: loc_comments=119:1 imports_exports=8:1 calls_definitions=61:12
+# ratios: loc_comments=126:1 imports_exports=8:1 calls_definitions=64:13

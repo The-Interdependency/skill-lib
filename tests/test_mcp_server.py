@@ -1,4 +1,4 @@
-# ratios: loc_comments=153:1 imports_exports=13:2 calls_definitions=98:9
+# ratios: loc_comments=206:1 imports_exports=15:2 calls_definitions=131:12
 """Exercise the installed skill-lib service across real MCP transports."""
 
 import asyncio
@@ -137,6 +137,64 @@ class McpServerTests(unittest.IsolatedAsyncioTestCase):
             with self.assertRaises(MCPError):
                 await client.read_resource("skill-lib://support/msdmd/" + "0" * 64)
 
+    async def test_qualification_requires_visible_scorer_and_operator_roots(self):
+        roots = ["--scorer-roots", *(str(self.cwd / name) for name in ("stack", "uchc", "ucns", "edcm"))]
+        async with self.client(*roots, "--allow-skill", "msdmd") as client:
+            self.assertEqual({t.name for t in (await client.list_tools()).tools}, TOOLS)
+            self.assertTrue((await client.call_tool("qualify_rule_scorer", {})).is_error)
+
+        async with self.client(*roots, "--allow-skill", "action-calibration") as client:
+            tools = {t.name: t for t in (await client.list_tools()).tools}
+            self.assertEqual(set(tools), TOOLS | {"qualify_rule_scorer"})
+            tool = tools["qualify_rule_scorer"]
+            self.assertFalse(tool.input_schema.get("properties"))
+            self.assertTrue(tool.annotations.read_only_hint)
+            unresolved = await client.call_tool("qualify_rule_scorer", {})
+            self.assertTrue(unresolved.is_error)
+
+    async def test_qualification_passes_exact_asset_and_returns_owner_receipt(self):
+        from skill_lib.mcp_data import catalog_root
+        from skill_lib.mcp_server import create_server
+
+        roots = tuple(self.cwd / name for name in ("stack", "uchc", "ucns", "edcm"))
+        expected = {"status": "counterexample", "witness": "held-out context"}
+        source = (SOURCE / "action-calibration/scripts/identify_rules.py").read_bytes().decode("utf-8")
+        with patch("skill_lib.qualification.qualify_scorer", return_value=expected) as owner:
+            server = create_server(catalog_root(), allowed=["action-calibration"], scorer_roots=roots)
+            async with Client(server) as client:
+                self.assertEqual(payload(await client.call_tool("qualify_rule_scorer", {})), expected)
+        owner.assert_called_once_with(*roots, source)
+
+    async def test_obligation_planner_returns_scoped_candidates_from_supplied_json(self):
+        async with self.client("--enable-obligation-plan", "--allow-skill", "msdmd") as client:
+            self.assertEqual({t.name for t in (await client.list_tools()).tools}, TOOLS)
+            self.assertTrue((await client.call_tool("plan_obligation_tests", {})).is_error)
+        async with self.client("--enable-obligation-plan", "--allow-skill", "test-build") as client:
+            self.assertEqual({t.name for t in (await client.list_tools()).tools}, TOOLS | {"plan_obligation_tests"})
+            identity = {"repository": "fixture", "revision": "snapshot:fixture"}
+            origin = {**identity, "file": "item.py", "content_sha256": "a" * 64}
+            collection = {
+                "schema": "the-interdependency.msdmd-collection", "schema_version": "2.0.0",
+                "source": identity, "coverage": {"block_adoption": {"CONTRACTS": {}}},
+                "discovery": [{**origin, "status": "supported"}],
+                "declarations": [{"file": "item.py", "block": "CONTRACTS", "id": "dedup",
+                                  "address": "item.py#dedup", "fields": {"given": "repeat", "then": "one"},
+                                  "source": origin}],
+                "edges": [], "requirements": [], "diagnostics": [], "conflicts": [],
+            }
+            request = {"collection": collection, "required_fields": ["item.py::CONTRACTS::dedup::given"]}
+            plan = payload(await client.call_tool("plan_obligation_tests", request))
+            self.assertEqual(plan["execution"], "not-run")
+            self.assertEqual([(c["given"], c["then"]) for c in plan["candidates"]], [("repeat", "one")])
+            self.assertEqual(plan["required_fields"][0]["status"], "declared")
+            request["required_fields"] = ["bad selector"]
+            refused = await client.call_tool("plan_obligation_tests", request)
+            self.assertTrue(refused.is_error)
+            self.assertIn("FILE::BLOCK::ID::FIELD", str(refused.content))
+            invalid = await client.call_tool("plan_obligation_tests", {"collection": {**collection, "schema_version": "1.0.0"}})
+            self.assertTrue(invalid.is_error)
+            self.assertIn("schema", str(invalid.content).lower())
+
     async def test_streamable_http_loopback(self):
         with socket.socket() as sock:
             sock.bind(("127.0.0.1", 0))
@@ -168,4 +226,4 @@ class McpServerTests(unittest.IsolatedAsyncioTestCase):
             except subprocess.TimeoutExpired:
                 process.kill()
                 process.wait()
-# ratios: loc_comments=153:1 imports_exports=13:2 calls_definitions=98:9
+# ratios: loc_comments=206:1 imports_exports=15:2 calls_definitions=131:12

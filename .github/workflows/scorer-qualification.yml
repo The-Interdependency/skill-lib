@@ -1,0 +1,76 @@
+name: Skill-lib scorer qualification
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/scorer-qualification.yml'
+      - 'skill_lib/**'
+      - 'action-calibration/**'
+      - 'tests/test_qualification.py'
+      - 'tests/test_identify_rules.py'
+      - 'tests/fixtures/**'
+      - 'pyproject.toml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/scorer-qualification.yml'
+      - 'skill_lib/**'
+      - 'action-calibration/**'
+      - 'tests/test_qualification.py'
+      - 'tests/test_identify_rules.py'
+      - 'tests/fixtures/**'
+      - 'pyproject.toml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      SKILL_LIB_QUALIFICATION_ROOTS: ${{ github.workspace }}/producers
+    steps:
+      - name: Check out skill-lib
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: skill-lib
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.12.16'
+      - name: Check out the qualified Stack evaluator
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: The-Interdependency/stack
+          ref: bd4d1d09b1e8fa0e8d21b620bbc2e98017d5ea88
+          path: producers/stack
+          persist-credentials: false
+      - name: Check out UCHC
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: The-Interdependency/uchc
+          ref: 18d055c690fa4552420ab3732b140486441f907c
+          path: producers/uchc
+          persist-credentials: false
+      - name: Check out UCNS
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: The-Interdependency/ucns
+          ref: ee8addc0af36f02b64b42cb355734cb72a126ea5
+          path: producers/ucns
+          persist-credentials: false
+      - name: Check out EDCM
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: The-Interdependency/edcm
+          ref: 39a8bbe49560291c516dc79ae84984eb80b029c6
+          path: producers/edcm
+          persist-credentials: false
+      - name: Check the scorer and its qualification controls
+        working-directory: skill-lib
+        run: |
+          test -s tests/test_qualification.py
+          python -m unittest discover -s tests -p 'test_identify_rules.py' -v
+          python -m unittest discover -s tests -p 'test_qualification.py' -v

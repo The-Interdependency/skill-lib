@@ -1,4 +1,4 @@
-# ratios: loc_comments=76:15 imports_exports=10:2 calls_definitions=37:12
+# ratios: loc_comments=104:19 imports_exports=12:2 calls_definitions=52:12
 """Serve the skill library over MCP. Run skill-lib-mcp or python -m skill_lib.mcp_server."""
 from __future__ import annotations
 
@@ -28,7 +28,9 @@ def _catalog_call(function, *args, error=ToolError):
         raise error(str(exc)) from exc
 
 
-def create_server(root: Path, *, allowed: list[str] | None = None) -> MCPServer:
+def create_server(root: Path, *, allowed: list[str] | None = None,
+                  scorer_roots: tuple[Path, Path, Path, Path] | None = None,
+                  enable_obligation_plan: bool = False) -> MCPServer:
     """Load one library snapshot and expose its admitted skills and supporting text."""
     catalog = SkillCatalog(root, allowed=allowed)
     assets = SkillAssets(root, catalog)
@@ -75,6 +77,34 @@ def create_server(root: Path, *, allowed: list[str] | None = None) -> MCPServer:
         """Read the exact supporting text at a path returned by list_skill_files."""
         return _json_text(_catalog_call(assets.read_file, name, path))
 
+    visible = {row["name"] for row in catalog.discover()}
+    if scorer_roots is not None and "action-calibration" in visible:
+        from .qualification import qualify_scorer
+
+        @server.tool(annotations=readonly, structured_output=False)
+        def qualify_rule_scorer() -> str:
+            """Evaluate the packaged rule scorer against fixed UCHC/EDCM obligations."""
+            asset = _catalog_call(assets.read_file, "action-calibration", "scripts/identify_rules.py")
+            try:
+                receipt = qualify_scorer(*scorer_roots, asset["text"])
+            except ValueError as exc:
+                raise ToolError(str(exc)) from exc
+            return _json_text(receipt)
+
+    if enable_obligation_plan and "test-build" in visible:
+        from .obligation_plan import obligation_plan
+
+        @server.tool(annotations=readonly, structured_output=False)
+        def plan_obligation_tests(collection: dict, required_fields: list[str] | None = None) -> str:
+            """Plan test candidates from a supplied MSDMD schema-2 JSON collection.
+            Optional field selectors use FILE::BLOCK::ID::FIELD.
+            """
+            try:
+                report = obligation_plan(collection, required_fields or [])
+            except ValueError as exc:
+                raise ToolError(str(exc)) from exc
+            return _json_text(report)
+
     @server.resource("skill-lib://catalog/index", mime_type="application/json")
     def skill_index() -> str:
         """Discover visible skills and their instruction revisions."""
@@ -100,10 +130,16 @@ def main() -> None:
     parser.add_argument("--catalog-root", type=Path, help="use the catalog at this local directory")
     parser.add_argument("--allow-skill", dest="allowed", action="append", metavar="NAME",
                         help="admit this skill (repeat for every member of the permitted scope)")
+    parser.add_argument("--scorer-roots", type=Path, nargs=4, metavar=("STACK", "UCHC", "UCNS", "EDCM"),
+                        help="enable the fixed rule-scorer replay using these four local checkouts")
+    parser.add_argument("--enable-obligation-plan", action="store_true",
+                        help="expose the test-build planner for caller-supplied MSDMD collections")
     args = parser.parse_args()
     if not 1 <= args.port <= 65535:
         parser.error("--port must be between 1 and 65535")
-    server = create_server(args.catalog_root or catalog_root(), allowed=args.allowed)
+    server = create_server(args.catalog_root or catalog_root(), allowed=args.allowed,
+                           scorer_roots=tuple(args.scorer_roots) if args.scorer_roots else None,
+                           enable_obligation_plan=args.enable_obligation_plan)
     if args.transport == "streamable-http":
         server.run(transport="streamable-http", host="127.0.0.1", port=args.port,
                    streamable_http_path="/mcp", stateless_http=True, json_response=True)
@@ -113,4 +149,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# ratios: loc_comments=76:15 imports_exports=10:2 calls_definitions=37:12
+# ratios: loc_comments=104:19 imports_exports=12:2 calls_definitions=52:12

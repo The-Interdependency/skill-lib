@@ -46,6 +46,10 @@ set -euo pipefail
 #   given: a first-launch CLI exits immediately or retention/log setup fails
 #   then: configure retention and logging before dispatch; retain fast-failure diagnostics and remove an unlaunched staging window after setup failure
 #   class: correctness
+# id: ai_launcher_discovery_diagnostics
+#   given: a remote executable lookup misses, returns a non-executable file, or cannot complete
+#   then: describe the checked environment or lookup failure without claiming installation absence; preserve transport errors and stop before credential preflight
+#   class: correctness
 # === END CONTRACTS ===
 
 HOST="${A0_AI_HOST:-a0}"
@@ -302,14 +306,26 @@ prepare_launch() {
   require_plain_command "$name" "$command_line" || return
   resolve_vault_helper || return
   binary="${command_line%% *}"
-  if ! launch_env="$(remote "resolved=\$(type -P $(q "$binary")) || exit 127; printf '%s\\n%s' \"\$resolved\" \"\$PATH\"")"; then
-    printf 'ERROR: %s is not installed on %s\n' "$binary" "$HOST" >&2
-    return 127
+  if launch_env="$(remote "resolved=\$(type -P $(q "$binary")) || { printf '%s' lookup-missing; exit 0; }
+if [[ ! -f \"\$resolved\" || ! -x \"\$resolved\" ]]; then printf '%s' lookup-not-executable; exit 0; fi
+printf '%s\\n%s' \"\$resolved\" \"\$PATH\"")"; then
+    case "$launch_env" in
+      lookup-missing)
+        printf 'ERROR: %s not found in the noninteractive SSH login shell PATH on %s; installation status unverified. Compare type -a in ai.sh shell.\n' "$binary" "$HOST" >&2
+        return 127 ;;
+      lookup-not-executable)
+        printf 'ERROR: %s resolved on %s but is not executable; check file type and permissions.\n' "$binary" "$HOST" >&2
+        return 126 ;;
+    esac
+  else
+    local lookup_status=$?
+    printf 'ERROR: executable lookup for %s failed on %s (status %s); installation status unverified.\n' "$binary" "$HOST" "$lookup_status" >&2
+    return "$lookup_status"
   fi
   resolved_binary="${launch_env%%$'\n'*}"
   runtime_path="${launch_env#*$'\n'}"
-  [[ "$resolved_binary" == /* && -n "$runtime_path" && "$runtime_path" != *$'\n'* ]] || {
-    printf 'ERROR: remote CLI executable/PATH could not be resolved safely\n' >&2; return 127;
+  [[ "$launch_env" == *$'\n'* && "$resolved_binary" == /* && -n "$runtime_path" && "$runtime_path" != *$'\n'* ]] || {
+    printf 'ERROR: remote CLI executable/PATH could not be resolved safely; installation status unverified\n' >&2; return 127;
   }
   # Resolve login-shell tools (including nvm runtimes) before credentials enter
   # the child. A long-lived tmux server may have an older PATH.

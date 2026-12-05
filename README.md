@@ -68,6 +68,32 @@ the instructions still present in the current model context. The server omits
 those bodies and resends missing or changed ones. After compaction, omit any
 revision whose full text the client can no longer confirm.
 
+### Qualify the rule scorer and plan tests
+
+Add `--scorer-roots STACK UCHC UCNS EDCM` to the server command to expose
+`qualify_rule_scorer` for a visible `action-calibration` skill. The server reads
+the installed scorer by digest. Stack reconstructs it through UCHC, interprets
+its process behavior and uses EDCM to compare it with a separately authored
+expected result. Two discovery IDs with the same predictions must count as one
+signature. The receipt identifies the program, contract, reconstruction and
+failed observations. The [qualification workflow](.github/workflows/scorer-qualification.yml)
+lists the four exact revisions and supported replay runtime.
+
+For a local replay with the same four checkouts:
+
+```sh
+python -m skill_lib.qualification --stack "$STACK" --uchc "$UCHC" --ucns "$UCNS" --edcm "$EDCM"
+```
+
+Exit 0 means the scorer met this contract, 1 means a counterexample was
+observed, and 2 means the evaluation could not establish a result.
+
+Add `--enable-obligation-plan` to expose `plan_obligation_tests` for a visible
+`test-build` skill. It accepts a schema-2 collection and optional required-field
+selectors and returns candidate tests with their source and declared witnesses.
+The [planning guide](test-build/SKILL.md#planning-candidates-from-a-collection)
+also covers the checkout CLI and its exit codes.
+
 ## What's inside
 
 | Skill | Purpose |

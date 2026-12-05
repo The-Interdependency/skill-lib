@@ -3,6 +3,12 @@
 Notable changes to shipped skill behaviour that consumers must act on. Newest
 first. Propagation PRs cite the skill-lib commit; this file explains why.
 
+## Unreleased: test planning and UCHC/EDCM qualification
+
+- The standalone MCP server can replay a fixed rule-scorer obligation and plan tests from a supplied MSDMD collection. See the [setup and CLI](README.md#qualify-the-rule-scorer-and-plan-tests) for the two opt-in tools.
+- Propagating `test-build` also brings the obligation planner through its existing `msdmd` dependency.
+- `char-compress` records each standalone AND/OR occurrence with its token position. The [audit decision replay](char-compress/references/compression-predicate.md) covers both the original and mutated decisions.
+
 ## Unreleased: vm-mcp, manifest and ratios review fixes
 
 Fixes for review findings raised on the 1d47146 consumer syncs. Consumers pick

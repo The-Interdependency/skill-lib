@@ -16,7 +16,9 @@
       "references/sources.md": "09f55c2c02a81eb93db8187af7ca9c68d6a8e8b870d9c66f53f1b296843897bf"
     },
     "char-compress": {
-      "fixtures.json": "999f567ba66107c5077992c5a3682ee2d6151dcf33589c5ef02bb8e5fdf62474"
+      "fixtures.json": "999f567ba66107c5077992c5a3682ee2d6151dcf33589c5ef02bb8e5fdf62474",
+      "references/compression-predicate.md": "ba75265b19b67f54d818806da44cf23bf13b571e8c10f675080a7b7f60e4a2a3",
+      "references/requirements-compression-proof.txt": "c291b367b91426ee737b628d19b607cf255e9f4aa1f8c695e53a009efd4b9e28"
     },
     "data-visualization": {
       "examples/information-design-manifest.json": "c92106fe2317f42e3757201b6a93e4ab58675c5ee3c7c5f7b58aa36f759924a6",

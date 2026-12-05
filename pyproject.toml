@@ -19,7 +19,7 @@ Repository = "https://github.com/The-Interdependency/skill-lib"
 skill-lib-mcp = "skill_lib.mcp_server:main"
 
 [tool.setuptools]
-packages = ["skill_lib"]
+packages = ["skill_lib", "msdmd.obligations", "msdmd.parsers"]
 include-package-data = false
 
 [tool.setuptools.package-data]

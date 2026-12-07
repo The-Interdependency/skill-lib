@@ -84,12 +84,7 @@ requires = ["hatchling"]
         self.assertNotIn("do-not-publish", serialized)
         self.assertNotIn("user:token", serialized)
         self.assertIn("sensitive_fields_redacted", {item["code"] for item in collection["diagnostics"]})
-        # A source template is intentionally inert until the public renderer
-        # produces a consumer's Markdown. Keep that boundary visible in coverage.
-        unsupported = [entry for entry in collection["discovery"] if entry["status"] == "unsupported"]
-        self.assertEqual(["exports/visitor-intro/files/SKILL.md.tmpl"], [entry["file"] for entry in unsupported])
-        self.assertEqual([], unsupported[0]["reader_ids"])
-        self.assertEqual(len(unsupported), collection["coverage"]["unsupported_files"])
+        self.assertEqual(0, collection["coverage"]["unsupported_files"])
         self.assertEqual("not-evaluated", collection["coverage"]["verified_behavior"])
 
     def test_qualified_sources_and_duplicate_identity_diagnostics(self) -> None:
@@ -227,7 +222,12 @@ requires = ["hatchling"]
         self.assertIn("json.schema", {fact["convention"]["namespace"] for fact in collection["facts"]})
         applied = {run["reader_id"] for run in collection["reader_runs"] if run["status"] == "applied"}
         self.assertTrue({"python-ast", "json-stdlib", "markdown-frontmatter", "yaml-core", "typescript-compiler", "shell-static", "systemd-unit", "gitignore-lines", "python-requirements", "license-text", "svg-metadata", "llms-text"}.issubset(applied))
-        self.assertEqual(0, collection["coverage"]["unsupported_files"])
+        # A source template is intentionally inert until the public renderer
+        # produces a consumer's Markdown. Keep that boundary visible in coverage.
+        unsupported = [entry for entry in collection["discovery"] if entry["status"] == "unsupported"]
+        self.assertEqual(["exports/visitor-intro/files/SKILL.md.tmpl"], [entry["file"] for entry in unsupported])
+        self.assertEqual([], unsupported[0]["reader_ids"])
+        self.assertEqual(len(unsupported), collection["coverage"]["unsupported_files"])
         self.assertFalse(any(item["id"] == "project_overview" and item["file"] == "tests/test_llms_build.py" for item in collection["declarations"]))
 
 

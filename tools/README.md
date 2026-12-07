@@ -71,6 +71,24 @@ splits them into argv before a0-vault runs, so values containing `$`, `` ` ``,
 `~`, a tab or a newline, or that `bash -n` cannot parse (such as an unbalanced
 quote), are refused locally before any SSH, with an error naming the variable. Put wrappers in a script on the VM PATH instead.
 
+Executable lookup happens on the remote VM in a noninteractive SSH login
+shell, not on the phone or the local proot Ubuntu installation. A lookup
+miss means installation is unverified, not that a CLI is uninstalled.
+If the CLI works in the recovery shell but lookup fails, compare discovery
+in these two environments (without starting the CLIs):
+
+```bash
+# In the Termux client; substitute the configured A0_AI_HOST if needed.
+ssh -o StrictHostKeyChecking=yes -o ForwardAgent=no "${A0_AI_HOST:-a0}" 'bash -lc "type -a codex deepcodei"'
+ai.sh shell
+# Inside the remote tmux shell:
+type -a codex deepcodei
+```
+
+Different results identify a shell environment discrepancy. A path lookup
+does not establish that a CLI can run or authenticate; transport failures,
+non-executable files and lookup misses are reported separately.
+
 After deploying A0's vault administration tools, use `ai.sh vault install`,
 `ai.sh vault setup`, and `ai.sh keys`. The separate `a0-cli` policy reads only
 the four provider paths; an hourly VM timer renews scoped credentials.
@@ -171,8 +189,8 @@ directories with the canonical ones), so no per-repo config is needed. It:
   subset, so an empty vendored set is itself a regression.
 
 Read-only: it never writes to the consumer repo. The scheduled workflow
-`.github/workflows/consumer-drift.yml` runs it against every consumer repo
-weekly (and on demand); the consumer repos are public, so it checks them out
+`.github/workflows/consumer-drift.yml` runs it against every active vendoring
+consumer in the `ORG_DISTRIBUTION.md` matrix weekly (and on demand); the consumer repos are public, so it checks them out
 with the default `GITHUB_TOKEN` — no extra secret required.
 
 ## Org recommendation aggregator
@@ -258,8 +276,8 @@ compliance, ratios strict gate, llms-build drift, RepoLOTO audit, and RepoLOTO
 checks.
 
 `.github/workflows/consumer-drift.yml` runs `check_consumer_drift.py` against
-every consumer repo on a weekly schedule (and on demand) to detect vendored-copy
-drift. The consumer repos are public, so it uses the default `GITHUB_TOKEN` — no
+every active vendoring consumer in the `ORG_DISTRIBUTION.md` matrix on a weekly
+schedule (and on demand) to detect vendored-copy drift. The consumer repos are public, so it uses the default `GITHUB_TOKEN` — no
 extra secret required.
 
 ## hmmm

@@ -85,12 +85,14 @@ When creating or revising any skill narrative, load `skill-build/SKILL.md` and a
    modules declare inside their own source files. Other skills (currently
    `canon`, `domain-claims`, `char-compress`, `visitor-intro`, `adaptive-elicitation`, `agent-instantiation`,
    `a0p-instancing`, `plain-lens`, `thought-lens`, `gonol-build`, `ucns-option-selection`, `epac-selection-display`, `meta`, `the-interdependency`,
-   `interdependent-work-graph`, `stack-update`, `project-incubation-graduation`, `distributed-publication`, `website-builder-journal`, `loop-eng`, `agent-ops`, `pstack-orchestration`, `fresh-making`, `action-calibration`, `wdll`, `repo-audit-repair`, `github-tests`, `skill-build`, `skill-usage`,
+   `interdependent-work-graph`, `stack-update`, `project-incubation-graduation`, `distributed-publication`, `website-builder-journal`, `loop-eng`, `agent-ops`, `pstack-orchestration`, `fresh-making`, `action-calibration`, `app-build`, `wdll`, `repo-audit-repair`, `github-tests`, `skill-build`, `skill-usage`,
    `ssh-automation`, `vm-mcp`, `sql-queries`, `statistical-analysis`, `explore-data`, `validate-data`, `data-visualization`) are procedural and
    define no block.
 
 A machine-readable index is also available at `skills.json` if you
-prefer not to walk the tree.
+prefer not to walk the tree. When a selected skill declares `load_with`,
+load each named skill first or alongside it. The declaration applies in
+the direction listed. Installation dependencies use `depends_on`.
 
 This repo ships the universal msdmd parser implementations plus skill
 specifications. Treat per-skill runner sections as contracts for consuming
@@ -143,10 +145,7 @@ propagate from here.
   `visitor-intro/SKILL.md` and follow its output rubric.
 - If a task requires recovering several missing user-supplied facts, especially when prior context or source material may already answer some of them, load
   `adaptive-elicitation/SKILL.md`; harvest known context first, ask exactly one highest-value unresolved question per turn, consume volunteered facts, and recompute the remaining gaps before asking again.
-- If you are instantiating, forking, merging, or retiring an agent or
-  sub-agent in `a0` / `a0ucns`, load `agent-instantiation/SKILL.md` and
-  follow its instantiation sequence. For `a0-betatest` (a0p), whose model
-  diverges, load `a0p-instancing/SKILL.md` instead.
+- For A0 Forge agent creation, PTCNA state forks, or historical Python sub-agent execution, load `agent-instantiation/SKILL.md`. For the archived a0-betatest per-user agent backend, load `a0p-instancing/SKILL.md`.
 - If you are making a dense document approachable — a plain-language or
   multi-lens companion view, a progressive-disclosure reader, or a dynamic
   page that must keep a static fallback — load `plain-lens/SKILL.md`; keep the
@@ -192,6 +191,7 @@ propagate from here.
   the authority profile explicitly. Shared or first-contact deployments should
   stay bounded; a single-owner `personal-console` may intentionally expose broad
   `user_exec` plus visibly separate root `admin_exec`.
+- If you are building, extending, or repairing an interactive app or web surface, load `app-build/SKILL.md`. Decide persistence and auth before styling. A signed-out gate must contain a real sign-in control. Do not load it to author a skill or to edit interdependentway.org.
 - If you are creating a new skill, revising an existing skill, bringing skills into compliance, or designing a skill-specific test suite, load `skill-build/SKILL.md` and answer its trigger, source-of-truth, workflow, validation, and `hmmm` question sets before patching.
 - If you are writing, reviewing, or troubleshooting SSH automation, non-interactive remote commands, deployment scripts over SSH, or Cloud Shell copy-paste SSH blocks, load `ssh-automation/SKILL.md`; fail closed on host trust and identity, preserve stdin and PTY boundaries, quote remote scripts, and keep bulk pastes inside a child shell.
 - If any skill-lib skill materially shapes a task, also load `skill-usage/SKILL.md` and record exactly one use after its contribution is observable. Record unknown outcomes as `hmmm`; do not infer success from silence.

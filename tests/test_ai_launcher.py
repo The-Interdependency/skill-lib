@@ -66,6 +66,11 @@ RATIO = "# ratios: loc_comments=hmmm imports_exports=hmmm calls_definitions=hmmm
 #   call: self::test_first_launch_stages_logging_and_cleans_failed_setup
 #   mutates: filesystem
 #   cleanup: tempdir_teardown
+# id: check_ai_launcher_discovery_diagnostics
+#   proves: ai_launcher_discovery_diagnostics
+#   call: self::test_cli_discovery_failure_reports_environment_not_installation
+#   mutates: filesystem
+#   cleanup: tempdir_teardown
 # === END CHECKS ===
 
 
@@ -263,6 +268,50 @@ printf 'MENU-RETURNED\\n'
                 self.assertIn('RECOVERY-STATUS', result.stdout)
                 self.assertIn('MENU-RETURNED', result.stdout)
                 self.assertIn('status 23', result.stderr)
+
+    def test_cli_discovery_failure_reports_environment_not_installation(self):
+        # Simulate the noninteractive SSH shell, independent of the local or
+        # interactive shell's PATH. No actual agent or vault helper is invoked.
+        for name, binary in (('codex', 'codex'), ('deepcode', 'deepcodei')):
+            for mode, expected, message in (
+                ('interactive-only', 127, 'not found in the noninteractive SSH login shell PATH'),
+                ('absent', 127, 'installation status unverified'),
+                ('malformed-response', 127, 'could not be resolved safely'),
+                ('non-executable', 126, 'not executable'),
+                ('transport-failure', 255, 'installation status unverified'),
+            ):
+                with self.subTest(name=name, mode=mode), tempfile.TemporaryDirectory() as temp:
+                    root = Path(temp)
+                    agent = root / binary
+                    agent.write_text('#!/bin/sh\nexit 0\n')
+                    agent.chmod(0o700 if mode != 'non-executable' else 0o600)
+                    if mode == 'absent':
+                        agent.unlink()
+                    result = self.shell('''
+remote() {
+  case "$1" in
+    resolved=*)
+      if [[ "$MODE" == transport-failure ]]; then return 255; fi
+      if [[ "$MODE" == malformed-response ]]; then printf /fixture/one-line; return 0; fi
+      if [[ "$MODE" == interactive-only || "$MODE" == absent ]]; then
+        PATH=/usr/bin:/bin bash -c "PATH=/nonexistent; $1"
+      else
+        PATH="$FIXTURE" /bin/bash -c "$1"
+      fi
+      ;;
+    *) printf 'UNEXPECTED FOLLOW-UP'; return 99 ;;
+  esac
+}
+# Local/interactive discovery succeeds, even though the remote lookup may not.
+if [[ "$MODE" == interactive-only ]]; then
+  PATH="$FIXTURE:$PATH" type -P "$BINARY" >/dev/null || exit 91
+fi
+if prepare_launch "$NAME" "$BINARY"; then exit 0; else exit "$?"; fi
+''', MODE=mode, FIXTURE=temp, NAME=name, BINARY=binary)
+                    self.assertEqual(result.returncode, expected, result.stderr)
+                    self.assertIn(message, result.stderr)
+                    self.assertNotIn('is not installed', result.stderr)
+                    self.assertEqual(result.stdout, '')
 
     def test_failed_vault_preflight_preserves_the_pane_and_its_environment(self):
         result = self.shell('''

@@ -7,6 +7,8 @@ on:
       - 'skill_lib/**'
       - 'action-calibration/**'
       - 'tests/test_qualification.py'
+      - 'tests/test_rust_qualification.py'
+      - 'tests/test_skill_qualification.py'
       - 'tests/test_identify_rules.py'
       - 'tests/fixtures/**'
       - 'pyproject.toml'
@@ -17,6 +19,8 @@ on:
       - 'skill_lib/**'
       - 'action-calibration/**'
       - 'tests/test_qualification.py'
+      - 'tests/test_rust_qualification.py'
+      - 'tests/test_skill_qualification.py'
       - 'tests/test_identify_rules.py'
       - 'tests/fixtures/**'
       - 'pyproject.toml'
@@ -68,9 +72,49 @@ jobs:
           ref: 39a8bbe49560291c516dc79ae84984eb80b029c6
           path: producers/edcm
           persist-credentials: false
+      - name: Check out the native translation forge
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: The-Interdependency/stack
+          ref: 3b724dfe31ea6af90d6ca09e51ed17dedc1d86be
+          path: producers-rust/stack
+          persist-credentials: false
+      - name: Check out UCHC ordinal halving for Rust
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: The-Interdependency/uchc
+          ref: 1033b382df599539befe8838f391a66645b93630
+          path: producers-rust/uchc
+          persist-credentials: false
+      - name: Check out UCNS geometry for Rust
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: The-Interdependency/ucns
+          ref: 1edfa593ae9d8c9ad394b5462638bcc717f99fbd
+          path: producers-rust/ucns
+          persist-credentials: false
+      - name: Select the qualified compilation runtime
+        run: |
+          rustup toolchain install 1.85.0 --profile minimal
+          echo "RUSTUP_TOOLCHAIN=1.85.0" >> "$GITHUB_ENV"
+          python -m pip install setuptools==84.2.1 wheel==0.48.0
       - name: Check the scorer and its qualification controls
         working-directory: skill-lib
         run: |
           test -s tests/test_qualification.py
           python -m unittest discover -s tests -p 'test_identify_rules.py' -v
           python -m unittest discover -s tests -p 'test_qualification.py' -v
+      - name: Qualify the registered Markdown/Python/Rust profile
+        working-directory: skill-lib
+        run: |
+          python -m skill_lib.skill_qualification rule-scorer/1 \
+            --python-roots ../producers/{stack,uchc,ucns,edcm} \
+            --rust-roots ../producers-rust/{stack,uchc,ucns} \
+            > "$RUNNER_TEMP/skill-qualification.json"
+      - name: Retain qualification receipt
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: skill-qualification-receipt
+          path: ${{ runner.temp }}/skill-qualification.json
+          if-no-files-found: error

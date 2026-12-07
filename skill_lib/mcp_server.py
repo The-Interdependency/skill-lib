@@ -1,4 +1,4 @@
-# ratios: loc_comments=104:19 imports_exports=12:2 calls_definitions=52:12
+# ratios: loc_comments=117:23 imports_exports=13:2 calls_definitions=58:12
 """Serve the skill library over MCP. Run skill-lib-mcp or python -m skill_lib.mcp_server."""
 from __future__ import annotations
 
@@ -30,7 +30,8 @@ def _catalog_call(function, *args, error=ToolError):
 
 def create_server(root: Path, *, allowed: list[str] | None = None,
                   scorer_roots: tuple[Path, Path, Path, Path] | None = None,
-                  enable_obligation_plan: bool = False) -> MCPServer:
+                  enable_obligation_plan: bool = False,
+                  rust_scorer_roots: tuple[Path, Path, Path] | None = None) -> MCPServer:
     """Load one library snapshot and expose its admitted skills and supporting text."""
     catalog = SkillCatalog(root, allowed=allowed)
     assets = SkillAssets(root, catalog)
@@ -91,6 +92,22 @@ def create_server(root: Path, *, allowed: list[str] | None = None,
                 raise ToolError(str(exc)) from exc
             return _json_text(receipt)
 
+    if scorer_roots is not None and rust_scorer_roots is not None and "action-calibration" in visible:
+        from .skill_qualification import qualify_skill as run_qualification
+
+        @server.tool(annotations=ToolAnnotations(readOnlyHint=True, idempotentHint=True, openWorldHint=True),
+                     structured_output=False)
+        def qualify_skill(profile: str) -> str:
+            """Run a registered skill qualification; currently rule-scorer/1 only.
+
+            Uses operator-configured producer checkouts and the installed skill,
+            not caller-supplied code, commands or expected outcomes.
+            """
+            try:
+                return _json_text(run_qualification(profile, scorer_roots, rust_scorer_roots, assets=assets))
+            except (ValueError, OSError) as exc:
+                raise ToolError(str(exc)) from exc
+
     if enable_obligation_plan and "test-build" in visible:
         from .obligation_plan import obligation_plan
 
@@ -132,6 +149,8 @@ def main() -> None:
                         help="admit this skill (repeat for every member of the permitted scope)")
     parser.add_argument("--scorer-roots", type=Path, nargs=4, metavar=("STACK", "UCHC", "UCNS", "EDCM"),
                         help="enable the fixed rule-scorer replay using these four local checkouts")
+    parser.add_argument("--rust-scorer-roots", type=Path, nargs=3, metavar=("STACK", "UCHC", "UCNS"),
+                        help="enable registered cross-language qualification with --scorer-roots")
     parser.add_argument("--enable-obligation-plan", action="store_true",
                         help="expose the test-build planner for caller-supplied MSDMD collections")
     args = parser.parse_args()
@@ -139,7 +158,8 @@ def main() -> None:
         parser.error("--port must be between 1 and 65535")
     server = create_server(args.catalog_root or catalog_root(), allowed=args.allowed,
                            scorer_roots=tuple(args.scorer_roots) if args.scorer_roots else None,
-                           enable_obligation_plan=args.enable_obligation_plan)
+                           enable_obligation_plan=args.enable_obligation_plan,
+                           rust_scorer_roots=tuple(args.rust_scorer_roots) if args.rust_scorer_roots else None)
     if args.transport == "streamable-http":
         server.run(transport="streamable-http", host="127.0.0.1", port=args.port,
                    streamable_http_path="/mcp", stateless_http=True, json_response=True)
@@ -149,4 +169,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# ratios: loc_comments=104:19 imports_exports=12:2 calls_definitions=52:12
+# ratios: loc_comments=117:23 imports_exports=13:2 calls_definitions=58:12

@@ -88,6 +88,41 @@ python -m skill_lib.qualification --stack "$STACK" --uchc "$UCHC" --ucns "$UCNS"
 Exit 0 means the scorer met this contract, 1 means a counterexample was
 observed, and 2 means the evaluation could not establish a result.
 
+### Qualify a declared skill across representations
+
+`rule-scorer/1` is the first registered qualification profile. The native
+Markdown frontmatter in [rule identification](action-calibration/references/rule-identification.md)
+binds three distinct source requirements to independent process cases. MSDMD
+collects that declaration, while the qualification consumes the exact packaged
+Markdown and scorer identities. The EDCM lane uses the pinned Stack Python
+interpreter; the separate native lane consumes Stack #157's Rust translation
+forge. CPython, Rust and reverse-generated Python independently execute the same
+inputs. The receipt requires exact observations, a targeted failing case for
+each seeded defect, unaffected passing cases and explicit unsupported-source /
+input refusals. No arbitrary Markdown interpretation, general language compiler,
+or native effect instrumentation is claimed.
+
+With the seven checkout roots at the exact revisions in
+[the qualification workflow](.github/workflows/scorer-qualification.yml),
+CPython 3.12.16, Rust/Cargo 1.85.0, local pip/setuptools/wheel, and the
+locked Cargo dependencies cached or network-accessible:
+
+```sh
+python -m skill_lib.skill_qualification rule-scorer/1 \
+  --python-roots "$STACK" "$UCHC" "$UCNS" "$EDCM" \
+  --rust-roots "$RUST_STACK" "$RUST_UCHC" "$RUST_UCNS"
+```
+
+Use separate producer checkouts for the interpreted and native profiles; their
+UCHC and UCNS revisions differ. The CLI returns 0 for qualified, 1 for failed
+observational/control obligations, and 2 for unavailable or unresolved scope.
+To use the registered profile over MCP, add both `--scorer-roots STACK UCHC UCNS EDCM`
+and `--rust-scorer-roots RUST_STACK RUST_UCHC RUST_UCNS`, then call
+`qualify_skill` with `{"profile":"rule-scorer/1"}`. The tool is absent unless
+both root sets are configured and `action-calibration` is visible. It accepts
+no caller-supplied source, commands, or expected results. The fixed legacy
+`qualify_rule_scorer` remains available for the interpreted lane alone.
+
 Add `--enable-obligation-plan` to expose `plan_obligation_tests` for a visible
 `test-build` skill. It accepts a schema-2 collection and optional required-field
 selectors and returns candidate tests with their source and declared witnesses.

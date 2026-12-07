@@ -347,7 +347,7 @@ decorators, docstrings, and structurally attached comments, using the versioned
 marked `implemented-subsets` with its exact supported scope. Cross-source
 semantic reconciliation, build/compiler context, arbitrary language completeness,
 and independent signature/evidence verification remain implementation work. See
-the [helper limitations](msdmd/SKILL.md#shipped-helper-limitations).
+the [helper limitations](msdmd/SKILL.md#hmmm).
 
 ## Supplemental block syntax (universal)
 

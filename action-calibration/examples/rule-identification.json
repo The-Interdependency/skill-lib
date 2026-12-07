@@ -1,0 +1,10 @@
+{
+  "observation_source": "Decode the case ID as hex bytes with Python bytes.fromhex(id).decode('utf-8'). Record UnicodeDecodeError as refused.",
+  "hypotheses": ["strict-utf8", "replace-invalid"],
+  "outcomes": ["decoded", "refused"],
+  "cases": [
+    {"id": "41", "split": "discovery", "predictions": {"strict-utf8": "decoded", "replace-invalid": "decoded"}, "observed": "decoded"},
+    {"id": "80", "split": "discovery", "predictions": {"strict-utf8": "refused", "replace-invalid": "decoded"}, "observed": "refused"},
+    {"id": "e282", "split": "validation", "predictions": {"strict-utf8": "refused", "replace-invalid": "decoded"}, "observed": "refused"}
+  ]
+}

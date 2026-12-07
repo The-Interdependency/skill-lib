@@ -117,6 +117,11 @@ safe to regenerate inside the declared grammar/domain.
 
 See [references/text-stack-and-channels.md](references/text-stack-and-channels.md) for full channel examples.
 
+The fixture checker retains each standalone English `and` and `or` with its
+zero-based token ordinal and spelling. A unique word inventory alone loses
+which condition a repeated connective joins. An ordinal records position;
+recovering nested scope requires its own evidence. The [audit predicate replay](references/compression-predicate.md) compares both readings on every input pair.
+
 ## Suppression sort
 
 Second-instance suppression on a string keeps the first occurrence of each

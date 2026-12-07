@@ -42,6 +42,8 @@ Skill prose is executable context. Compress by semantic ownership, not by deleti
 
 A skill narrative fails this invariant when the agent must read multiple phrasings of the same concept to discover whether anything changed.
 
+When extracting one rule from repeated skill instructions, apply the [rule identification method](../action-calibration/references/rule-identification.md). Reserve prompts whose expected actions are independently specified. Compare the full and shortened instructions on those prompts, including a refusal and any conditional exception. For a required companion, exercise public activation in both directions and with the companion unavailable. Keep the original distinction wherever the proposed rule changes the required behavior.
+
 ## Required question set
 
 Ask or answer these before writing a new skill or compliance patch:

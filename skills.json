@@ -218,6 +218,10 @@
       "name": "stack-update",
       "path": "stack-update/SKILL.md",
       "kind": "procedural",
+      "load_with": [
+        "interdependent-work-graph",
+        "the-interdependency"
+      ],
       "description": "Fail-closed update protocol for The-Interdependency/stack. Load this when a stack change adds, moves, extracts, graduates, renames, removes, or changes the authority, relation, source identity, or placement of a participant, research workspace, libs pin, BASE record, stack manifest entry, or architecture description; when stack-manifest.json, STACK_MANIFEST.md, README.md, or research BASE.json files may drift from one another; or when validating that a structural stack change is complete before commit or merge."
     },
     {
@@ -274,12 +278,15 @@
       "name": "action-calibration",
       "path": "action-calibration/SKILL.md",
       "kind": "procedural",
-      "description": "Action sizing and escalation doctrine. Load this when choosing between the smallest decisive experiment and a maximal coherent program; when asked for the highest-leverage action, minimal versus maximal action, what to do next under time, attention, money, compute, or coordination constraints; when deciding whether to run a bounded falsifier before a full build; or when a task risks scope sprawl. Do not load for a trivial fixed-scope task, immediate emergency containment, or ordinary prioritization that has no evidence or escalation decision."
+      "description": "Action sizing and escalation doctrine. Load this when choosing between the smallest decisive experiment and a maximal coherent program; when asked for the highest-leverage action, minimal versus maximal action, what to do next under time, attention, money, compute, or coordination constraints; when deciding whether to run a bounded falsifier before a full build; when asking whether recurring structure distinguishes competing rules or has reached critical mass; or when a task risks scope sprawl. Do not load for a trivial fixed-scope task, immediate emergency containment, or ordinary prioritization that has no evidence or escalation decision."
     },
     {
       "name": "app-build",
       "path": "app-build/SKILL.md",
       "kind": "procedural",
+      "depends_on": [
+        "msdmd"
+      ],
       "description": "Load this when building, extending, or repairing an interactive app or web surface \u2014 a desk, form, dashboard, page, or sign-in path. Load msdmd and generate the docs from the metadata at the code. Data that must survive a wipe does not live in the preview in-memory store. Do not load to author or revise a skill; use skill-build. Do not load for interdependentway.org file edits; use website-builder-journal. Do not load for a static document or a skill-only module declaration."
     },
     {

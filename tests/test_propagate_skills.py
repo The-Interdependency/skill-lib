@@ -1,3 +1,4 @@
+# ratios: loc_comments=125:1 imports_exports=7:1 calls_definitions=75:10
 from __future__ import annotations
 
 import importlib.util
@@ -17,6 +18,14 @@ _spec.loader.exec_module(ps)
 
 
 class PropagateDoctrineTest(unittest.TestCase):
+    def test_installing_app_build_carries_the_metadata_tools_it_runs(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(ps.main([tmp, "--skills", "app-build", "--apply"]), 0)
+            installed = Path(tmp) / ".agents/skills"
+            for path in ("app-build/SKILL.md", "msdmd/SKILL.md", "msdmd/collect.py", "msdmd/visualize.py"):
+                self.assertTrue((installed / path).is_file(), path)
+                self.assertEqual((installed / path).read_bytes(), (ROOT / path).read_bytes())
+
     def test_partial_refresh_preserves_local_skill_index_and_description(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             target = Path(tmp)
@@ -135,3 +144,4 @@ class PropagateDoctrineTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+# ratios: loc_comments=125:1 imports_exports=7:1 calls_definitions=75:10

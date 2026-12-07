@@ -68,6 +68,67 @@ the instructions still present in the current model context. The server omits
 those bodies and resends missing or changed ones. After compaction, omit any
 revision whose full text the client can no longer confirm.
 
+### Qualify the rule scorer and plan tests
+
+Add `--scorer-roots STACK UCHC UCNS EDCM` to the server command to expose
+`qualify_rule_scorer` for a visible `action-calibration` skill. The server reads
+the installed scorer by digest. Stack reconstructs it through UCHC, interprets
+its process behavior and uses EDCM to compare it with a separately authored
+expected result. Two discovery IDs with the same predictions must count as one
+signature. The receipt identifies the program, contract, reconstruction and
+failed observations. The [qualification workflow](.github/workflows/scorer-qualification.yml)
+lists the four exact revisions and supported replay runtime.
+
+For a local replay with the same four checkouts:
+
+```sh
+python -m skill_lib.qualification --stack "$STACK" --uchc "$UCHC" --ucns "$UCNS" --edcm "$EDCM"
+```
+
+Exit 0 means the scorer met this contract, 1 means a counterexample was
+observed, and 2 means the evaluation could not establish a result.
+
+### Qualify a declared skill across representations
+
+`rule-scorer/1` is the first registered qualification profile. The native
+Markdown frontmatter in [rule identification](action-calibration/references/rule-identification.md)
+binds three distinct source requirements to independent process cases. MSDMD
+collects that declaration, while the qualification consumes the exact packaged
+Markdown and scorer identities. The EDCM lane uses the pinned Stack Python
+interpreter; the separate native lane consumes Stack #157's Rust translation
+forge. CPython, Rust and reverse-generated Python independently execute the same
+inputs. The receipt requires exact observations, a targeted failing case for
+each seeded defect, unaffected passing cases and explicit unsupported-source /
+input refusals. No arbitrary Markdown interpretation, general language compiler,
+or native effect instrumentation is claimed.
+
+With the seven checkout roots at the exact revisions in
+[the qualification workflow](.github/workflows/scorer-qualification.yml),
+CPython 3.12.16, Rust/Cargo 1.85.0, local pip/setuptools/wheel, and the
+locked Cargo dependencies cached or network-accessible:
+
+```sh
+python -m skill_lib.skill_qualification rule-scorer/1 \
+  --python-roots "$STACK" "$UCHC" "$UCNS" "$EDCM" \
+  --rust-roots "$RUST_STACK" "$RUST_UCHC" "$RUST_UCNS"
+```
+
+Use separate producer checkouts for the interpreted and native profiles; their
+UCHC and UCNS revisions differ. The CLI returns 0 for qualified, 1 for failed
+observational/control obligations, and 2 for unavailable or unresolved scope.
+To use the registered profile over MCP, add both `--scorer-roots STACK UCHC UCNS EDCM`
+and `--rust-scorer-roots RUST_STACK RUST_UCHC RUST_UCNS`, then call
+`qualify_skill` with `{"profile":"rule-scorer/1"}`. The tool is absent unless
+both root sets are configured and `action-calibration` is visible. It accepts
+no caller-supplied source, commands, or expected results. The fixed legacy
+`qualify_rule_scorer` remains available for the interpreted lane alone.
+
+Add `--enable-obligation-plan` to expose `plan_obligation_tests` for a visible
+`test-build` skill. It accepts a schema-2 collection and optional required-field
+selectors and returns candidate tests with their source and declared witnesses.
+The [planning guide](test-build/SKILL.md#planning-candidates-from-a-collection)
+also covers the checkout CLI and its exit codes.
+
 ## What's inside
 
 | Skill | Purpose |
@@ -99,7 +160,7 @@ revision whose full text the client can no longer confirm.
 | [`epac-selection-display/`](epac-selection-display/SKILL.md) | Evidence-bound EPAC target selection and display. Resolves an exact provisional source, target, receipt, and available renderer; preserves standing, `selection_effect`, nonclaims, sealed-comparison boundaries, and `hmmm`; and keeps the WebMCP surface a read-only repository-and-skill handoff rather than an EPAC executor. Independent of msdmd. |
 | [`the-interdependency/`](the-interdependency/SKILL.md) | Workflow and protocol for code building, researching, GitHub maintenance and updates, EDCM transcript assembly for analysis, and anything that touches The Interdependency organization or The Interdependent Way projects. Enforces structure preservation (neurodivergence-compatible), mandatory usage guidance in all artifacts, framework-aligned EDCM analysis, and org-standard GitHub hygiene. Independent of msdmd. |
 | [`interdependent-work-graph/`](interdependent-work-graph/SKILL.md) | Cross-repository coordination doctrine. Resolves exact participating commits, authority roles, work relations, non-transfer boundaries, shared stack manifests, and validation/materialization order before a stack-level task is reduced to one repository. Independent of msdmd. |
-| [`stack-update/`](stack-update/SKILL.md) | Fail-closed structural update protocol for `The-Interdependency/stack`. Makes participant, authority, relation, lifecycle, placement, manifest, and BASE changes one coherent transaction and requires a deterministic consistency gate before merge. Independent of msdmd. |
+| [`stack-update/`](stack-update/SKILL.md) | Fail-closed structural update protocol for `The-Interdependency/stack`. Makes participant, authority, relation, lifecycle, placement, manifest, and BASE changes one coherent transaction and requires a deterministic consistency gate before merge. Co-loads `interdependent-work-graph` and `the-interdependency`. |
 | [`project-incubation-graduation/`](project-incubation-graduation/SKILL.md) | Incubation-to-independent-project graduation doctrine. Qualifies emergent candidates, preserves provenance through extraction, creates a new implementation-authority boundary, releases the artifact, and requires the former forge to reconsume the release before graduation is complete. Independent of msdmd. |
 | [`distributed-publication/`](distributed-publication/SKILL.md) | Provenance-bearing publication from distributed source owners. Builds ordered textbooks, reports, standards, corpora, archives, and public reading surfaces from exact source identities while preserving source-local licenses and statuses, fail-closed production retrieval, explicit fallback, correction routing, and public build provenance. Loads with `interdependent-work-graph`. Independent of msdmd. |
 | [`website-builder-journal/`](website-builder-journal/SKILL.md) | Append-only builder-journal contract for `interdependentway.org`. Every website modification transaction reserves the independent diary research allowance in the skill and adds a model-authored entry with date, time and truthful model provenance; subject and length remain discretionary, and the public journal remains a collapsible tree. Independent of msdmd. |
@@ -107,8 +168,8 @@ revision whose full text the client can no longer confirm.
 | [`agent-ops/`](agent-ops/SKILL.md) | Vendor-neutral procedure for tool-using bots and agents: permissions, human approval, untrusted content, idempotent lifecycle, evals, partitioned memory, redacted logs, and preflight. Installs with `loop-eng`, `risk-boundary-build`, and `action-calibration` (`risk-boundary-build` still brings `msdmd`). Cross-loads `github-tests` in prose; that skill is not an install dependency. |
 | [`pstack-orchestration/`](pstack-orchestration/SKILL.md) | Evidence-bound GitHub repo and code-task orchestration distilled from Lauren Tan's pstack: task contract, demonstrated-need skill dispatch, baseline reproduction, PASS/FAIL/NOT_RUN evidence, bounded repair, and autonomy gates (no merge without the owner's explicit go-ahead). Independent of msdmd. Cross-loads `agent-ops` and `github-tests` in prose. |
 | [`fresh-making/`](fresh-making/SKILL.md) | Deterministic restoration of derived-artifact consistency from exact inputs. Computes minimal affected closure, verifies outputs independently of executors, records replayable receipts, and keeps unknown freshness visible as `hmmm`. Independent of msdmd. |
-| [`app-build/`](app-build/SKILL.md) | Interactive app and web-surface sequence. Loads `msdmd`. Data that must survive a wipe does not live in the preview in-memory store. |
-| [`action-calibration/`](action-calibration/SKILL.md) | Chooses the smallest decisive action versus the maximal coherent program, with complete cost vectors, three-outcome branching, frozen escalation rules, and explicit prerequisite/containment boundaries. Independent of msdmd. |
+| [`app-build/`](app-build/SKILL.md) | Interactive app and web-surface sequence. Installs and loads `msdmd`. Data that must survive a wipe does not live in the preview in-memory store. |
+| [`action-calibration/`](action-calibration/SKILL.md) | Chooses the smallest decisive action versus the maximal coherent program, with complete cost vectors, three-outcome branching, frozen escalation rules, and explicit prerequisite/containment boundaries. Includes a [method for identifying rules from repeated structure](action-calibration/references/rule-identification.md). |
 | [`wdll/`](wdll/SKILL.md) | Executive task selection and falsifiable completion for spawned or newly-scoped work under uncertainty and constraint. Chooses the consequential job, bounds it by required state transition, and returns changed/proof/next/hmmm. Independent of msdmd. |
 | [`repo-audit-repair/`](repo-audit-repair/SKILL.md) | Evidence-led repository auditing and authorized repair from exact starting identity through classified findings, truthful gates, owning-layer fixes, and authoritative terminal verification. Independent of msdmd. |
 | [`github-tests/`](github-tests/SKILL.md) | Behavioral test strategy and GitHub CI audits: discovery, failure-sensitive assertions, exact run evidence, required gates, release artifacts, isolation, security, and resource cost. |

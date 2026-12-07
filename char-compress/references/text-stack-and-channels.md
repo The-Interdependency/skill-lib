@@ -142,4 +142,3 @@ bone/flesh boundary, security uncertainty, domain grammar mismatch
 ```
 
 `hmmm` is not deleted. It is carried as an operative object.
-

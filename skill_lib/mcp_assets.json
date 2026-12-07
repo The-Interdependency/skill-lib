@@ -18,7 +18,8 @@
     "char-compress": {
       "fixtures.json": "999f567ba66107c5077992c5a3682ee2d6151dcf33589c5ef02bb8e5fdf62474",
       "references/compression-predicate.md": "ba75265b19b67f54d818806da44cf23bf13b571e8c10f675080a7b7f60e4a2a3",
-      "references/requirements-compression-proof.txt": "c291b367b91426ee737b628d19b607cf255e9f4aa1f8c695e53a009efd4b9e28"
+      "references/requirements-compression-proof.txt": "c291b367b91426ee737b628d19b607cf255e9f4aa1f8c695e53a009efd4b9e28",
+      "references/text-stack-and-channels.md": "9167887240182ae38074eff4f8dc040eb3ba08c493f96e19abb09341e51a1e68"
     },
     "data-visualization": {
       "examples/information-design-manifest.json": "c92106fe2317f42e3757201b6a93e4ab58675c5ee3c7c5f7b58aa36f759924a6",
@@ -56,6 +57,11 @@
     },
     "thought-lens": {
       "fixtures.json": "97518234e1d6ff442262d993f5d1393f64540bb4cb256ecc31a7421e05b82eda"
+    },
+    "vm-mcp": {
+      "references/installer-and-upgrade.md": "e5467bc47a8a7c007612bf02bb33a870f38fc85047f4524272d6ae017049364b",
+      "references/security-and-auth.md": "3b07298bda2a5086a04f942e1776f7cf704c08901885c90ef50bd10cf35be8f6",
+      "references/validation-and-examples.md": "dde200b48088bebabed4d8bd1c9c10aae6d169493cbbbbf48a14d64adcc33924"
     },
     "website-builder-journal": {
       "README.md": "45a2bf60e3b8fdc8f9b06e57549732f23e3fbf33644c73181543d5d64be514f8"

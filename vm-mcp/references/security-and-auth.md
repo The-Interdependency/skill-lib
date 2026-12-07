@@ -50,4 +50,3 @@ environment or descriptors to steal caller credentials. Children receive only
 the sanitized execution environment. Root remains outside this protection.
 The broker queries systemd for the live main-process identity on every request;
 standalone personal-console launches without the managed service are refused.
-

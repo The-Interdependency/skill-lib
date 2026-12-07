@@ -52,4 +52,3 @@ The shipped suite must cover at least:
 Actual VM acceptance must additionally exercise a real non-root `user_exec`, a
 real root `admin_exec`, journald evidence, service restart, and rollback on the
 target host.
-

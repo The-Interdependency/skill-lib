@@ -73,4 +73,3 @@ secure configuration; (4) verify an unauthenticated request returns `401` and an
 authenticated `vm_info` succeeds; (5) delete or keep the token file under the
 operator's own secret handling. Recovery while the MCP path is down uses the same
 human path; never restore an unauthenticated listener to regain access.
-

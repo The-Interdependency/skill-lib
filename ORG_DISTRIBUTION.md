@@ -227,7 +227,7 @@ projections — agents should read:
 .agents/skills/stack-update/SKILL.md
 ```
 
-Load `interdependent-work-graph` with it. Treat the mutation as one coherent
+Load `interdependent-work-graph` and `the-interdependency` with it. Treat the mutation as one coherent
 transaction: update every affected authority/provenance projection, remove superseded
 claims, recompute the work-graph digest, and require the stack consistency checker to
 pass before merge.

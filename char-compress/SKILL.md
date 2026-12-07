@@ -194,6 +194,10 @@ secret, experimental, defended, implemented, test-backed
 
 Frozen bones are carried explicitly. They are bone-shaped but flesh-critical.
 Dropping them creates the exact failures this skill exists to prevent.
+The fixture checker retains each standalone English `and` and `or` with its
+zero-based token ordinal and spelling. A unique word inventory alone loses
+which condition a repeated connective joins. An ordinal records position;
+recovering nested scope requires its own evidence. The [audit predicate replay](references/compression-predicate.md) compares both readings on every input pair.
 
 ### REGENERABLE_BONE channel
 

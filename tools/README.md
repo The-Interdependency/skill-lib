@@ -71,6 +71,24 @@ splits them into argv before a0-vault runs, so values containing `$`, `` ` ``,
 `~`, a tab or a newline, or that `bash -n` cannot parse (such as an unbalanced
 quote), are refused locally before any SSH, with an error naming the variable. Put wrappers in a script on the VM PATH instead.
 
+Executable lookup happens on the remote VM in a noninteractive SSH login
+shell, not on the phone or the local proot Ubuntu installation. A lookup
+miss means installation is unverified, not that a CLI is uninstalled.
+If the CLI works in the recovery shell but lookup fails, compare discovery
+in these two environments (without starting the CLIs):
+
+```bash
+# In the Termux client; substitute the configured A0_AI_HOST if needed.
+ssh -o StrictHostKeyChecking=yes -o ForwardAgent=no "${A0_AI_HOST:-a0}" 'bash -lc "type -a codex deepcodei"'
+ai.sh shell
+# Inside the remote tmux shell:
+type -a codex deepcodei
+```
+
+Different results identify a shell environment discrepancy. A path lookup
+does not establish that a CLI can run or authenticate; transport failures,
+non-executable files and lookup misses are reported separately.
+
 After deploying A0's vault administration tools, use `ai.sh vault install`,
 `ai.sh vault setup`, and `ai.sh keys`. The separate `a0-cli` policy reads only
 the four provider paths; an hourly VM timer renews scoped credentials.

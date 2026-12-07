@@ -1,10 +1,17 @@
-# ratios: loc_comments=87:4 imports_exports=12:2 calls_definitions=30:3
-"""Check the packaged rule scorer against a separately authored process obligation."""
+# ratios: loc_comments=175:18 imports_exports=13:3 calls_definitions=81:7
+"""Check bounded Python programs against separately authored process obligations.
+
+`qualify_python_contract` is a local Python API for consumers with an explicit
+contract. `python -m skill_lib.qualification` runs the fixed packaged scorer.
+The pinned Stack interpreter is the execution authority; the target program
+is not run natively by this module.
+"""
 import argparse
 from hashlib import sha256
 from io import BytesIO
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -20,8 +27,18 @@ INSTRUMENT = "research/edcm/python_contracts"
 ASSET = "scripts/identify_rules.py"
 
 
+def _case(identifier, requirement, study, expected, exit_code=0):
+    """Construct a process obligation from independently specified values."""
+    stdout = (json.dumps(expected, indent=2) + "\n").encode("ascii")
+    return {"id": identifier, "requirement": requirement,
+            "environment": {"argv": ["identify_rules.py", "-"], "cwd": "/work", "files": {},
+                            "stdin_hex": json.dumps(study).encode("ascii").hex()},
+            "expected": {"exit_code": exit_code, "stdout_hex": stdout.hex(), "stderr_hex": "",
+                         "effects": ["read:stdin", "write:stdout", "flush:stdout", "flush:stderr", "exit"]}}
+
+
 def _contract():
-    """Two distinct discovery contexts have one signature. A third case is held out."""
+    """Specify complete reports for repeated evidence, novel evidence and ambiguity."""
     predictions = {"A": "yes", "B": "no"}
     study = {"hypotheses": ["A", "B"], "outcomes": ["yes", "no"], "cases": [
         {"id": name, "split": split, "predictions": predictions, "observed": "yes"}
@@ -35,26 +52,124 @@ def _contract():
         "discovery_observations": 2, "discovery_contexts": 2, "discovery_signatures": 1,
         "validation_contexts": 1, "repeat_invariant": True,
     }
-    stdout = (json.dumps(expected, indent=2) + "\n").encode("ascii")
+    first, second, held = study["cases"]
+    both = {**first, "predictions": {"A": "yes", "B": "yes"}}
+    distinct = {**study, "cases": [both, second, held]}
+    distinct_expected = {**expected,
+                         "discovery_trace": [{"case": "first", "remaining": 2, "eliminated": []},
+                                             {"case": "second", "remaining": 1, "eliminated": ["B"]}],
+                         "discovery_signatures": 2}
+    ambiguous = {**study, "cases": [both, held]}
+    ambiguous_expected = {**expected, "status": "UNRESOLVED",
+                          "reason": "Discovery did not distinguish a single candidate.",
+                          "discovery_trace": [{"case": "first", "remaining": 2, "eliminated": []}],
+                          "discovery_survivors": ["A", "B"],
+                          "validation_failures": [{"case": "held", "hypothesis": "B", "predicted": "no",
+                                                   "observed": "yes"}],
+                          "discovery_observations": 1, "discovery_contexts": 1}
     return {"schema": "the-interdependency.python-program-contract", "version": "1.0.0",
-            "obligation_source": "skill-lib action-calibration rule identification: context ID and prediction signature",
-            "cases": [{"id": "distinct-contexts-same-signature",
-                       "requirement": "Retain two discovery IDs and count their identical predictions and observation once.",
-                       "environment": {"argv": ["identify_rules.py", "-"], "cwd": "/work", "files": {},
-                                       "stdin_hex": json.dumps(study).encode("ascii").hex()},
-                       "expected": {"exit_code": 0, "stdout_hex": stdout.hex(), "stderr_hex": "",
-                                    "effects": ["read:stdin", "write:stdout", "flush:stdout", "flush:stderr", "exit"]}}]}
+            "obligation_source": "skill-lib action-calibration rule identification: context ID, prediction signature and holdout",
+            "cases": [
+                _case("distinct-contexts-same-signature",
+                      "Retain two discovery IDs and count their identical predictions and observation once.",
+                      study, expected),
+                _case("distinct-signatures",
+                      "Distinct prediction signatures remain distinct and their discovery elimination order is preserved.",
+                      distinct, distinct_expected),
+                _case("ambiguous-discovery",
+                      "A unique validation survivor does not resolve ambiguity in discovery.",
+                      ambiguous, ambiguous_expected, exit_code=3),
+            ]}
 
 
-def qualify_scorer(stack: Path, uchc: Path, ucns: Path, edcm: Path, source: str) -> dict:
-    """Run Stack's pinned interpreting checker. Return its evidence, including counterexamples."""
+def _contract_cases(contract):
+    """Fail before replay if the declared observation identities are absent or ambiguous."""
+    if not isinstance(contract, dict) or not isinstance(contract.get("cases"), list) or not contract["cases"]:
+        raise ValueError("qualification contract requires nonempty cases")
+    cases = contract["cases"]
+    if any(not isinstance(case, dict) or not isinstance(case.get("id"), str) or not case["id"].strip()
+           or not isinstance(case.get("requirement"), str) or not case["requirement"].strip()
+           or not isinstance(case.get("expected"), dict) for case in cases):
+        raise ValueError("qualification cases require an ID, requirement and expected observation")
+    if len({case["id"] for case in cases}) != len(cases):
+        raise ValueError("qualification contract case IDs must be unique")
+    return cases
+
+
+def _validate_receipt(receipt, returncode, contract, program_sha256, contract_sha256):
+    """Require exact contract linkage, case coverage and truthful aggregate standing."""
+    if not isinstance(receipt, dict):
+        raise ValueError("checker receipt is not an object")
+    standing = receipt.get("standing")
+    if (standing, returncode) in (("UNRESOLVED", 2), ("ERROR", 2)):
+        rows = receipt.get("cases", [])
+        details = [row["reason"] for row in rows if isinstance(row, dict) and isinstance(row.get("reason"), str)] \
+            if isinstance(rows, list) else []
+        raise ValueError(receipt.get("reason") or ", ".join(details) or "unresolved program")
+    if (standing, returncode) not in (("PASS", 0), ("FAIL", 1)):
+        raise ValueError("inconsistent checker exit and standing")
+    if (receipt.get("schema"), receipt.get("version"), receipt.get("execution")) != (
+        "the-interdependency.python-program-observation", "1.0.0",
+        "interpreted-program-with-declared-native-library-adapters",
+    ):
+        raise ValueError("unsupported checker receipt schema or execution profile")
+    if (receipt.get("program_sha256") != program_sha256 or receipt.get("contract_sha256") != contract_sha256
+            or receipt.get("obligation_source") != contract.get("obligation_source")
+            or not isinstance(receipt.get("program_receipt"), str)
+            or not re.fullmatch(r"[0-9a-f]{64}", receipt["program_receipt"])):
+        raise ValueError("checker receipt does not identify the supplied program and contract")
+    cases = _contract_cases(contract)
+    rows = receipt.get("cases")
+    if (not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows)
+            or [row.get("id") for row in rows] != [case["id"] for case in cases]):
+        raise ValueError("checker receipt does not cover the exact declared case sequence")
+    statuses = set()
+    for row, case in zip(rows, cases):
+        if (row.get("requirement") != case["requirement"]
+                or json.dumps(row.get("expected"), sort_keys=True) != json.dumps(case["expected"], sort_keys=True)):
+            raise ValueError(f"checker case {case['id']} does not identify the supplied obligation")
+        status = row.get("standing")
+        if status in ("PASS", "FAIL"):
+            failures = row.get("failures")
+            observed = row.get("observed")
+            similarity = row.get("observation_jaccard")
+            if (not isinstance(failures, list) or not all(isinstance(item, str) and item for item in failures)
+                    or bool(failures) != (status == "FAIL")
+                    or not isinstance(observed, dict)
+                    or set(observed) != {"stdout", "stderr", "exit_code", "termination", "effects", "provenance"}
+                    or type(similarity) not in (int, float) or not 0 <= similarity <= 1
+                    or (status == "PASS" and similarity != 1)):
+                raise ValueError(f"inconsistent checker case {case['id']} observation and standing")
+        elif status != "UNRESOLVED" or not isinstance(row.get("reason"), str) or not row["reason"].strip():
+            raise ValueError(f"incomplete checker case {case['id']} standing")
+        statuses.add(status)
+    aggregate = "FAIL" if "FAIL" in statuses else "PASS" if statuses == {"PASS"} else "UNRESOLVED"
+    if aggregate != standing:
+        raise ValueError("checker aggregate standing is inconsistent with case observations")
+    return {**receipt, "stack_revision": STACK}
+
+
+def qualify_python_contract(paths, source: str, contract: dict, *, source_name: str = "program.py") -> dict:
+    """Run Stack's pinned interpreter on a complete, independently authored contract.
+
+    Supply four checkout roots (Stack, UCHC, UCNS, EDCM), UTF-8 source text and
+    the Stack process-contract JSON object. Never pass a native executable or
+    command. Return the bound PASS/FAIL receipt; unavailable/refused checks and
+    invalid or incomplete receipts raise ValueError.
+    """
+    stack, uchc, ucns, edcm = paths
+    _contract_cases(contract)
+    if not isinstance(source_name, str) or not re.fullmatch(r"[A-Za-z0-9_-][A-Za-z0-9_.-]*\.py", source_name):
+        raise ValueError("source_name must be a portable Python file basename")
+    program_bytes = source.encode("utf-8")
+    contract_bytes = json.dumps(contract, ensure_ascii=True, allow_nan=False).encode("ascii")
     roots = [str(Path(path).resolve()) for path in (uchc, ucns, edcm)]
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
-        contract = work / "contract.json"
-        program = work / "identify_rules.py"
-        program.write_bytes(source.encode("utf-8"))
-        contract.write_bytes(json.dumps(_contract(), ensure_ascii=True).encode("ascii"))
+        declaration = work / "contract.json"
+        program = work / source_name
+        program.write_bytes(program_bytes)
+        declaration.write_bytes(contract_bytes)
         try:
             # Use committed instrument bytes even when the operator has another branch checked out.
             archive = subprocess.run(["git", "-C", str(stack), "archive", "--format=zip", STACK, INSTRUMENT],
@@ -62,7 +177,7 @@ def qualify_scorer(stack: Path, uchc: Path, ucns: Path, edcm: Path, source: str)
             with ZipFile(BytesIO(archive.stdout)) as snapshot:
                 snapshot.extractall(work)
             command = [sys.executable, "-E", "-s", "-S", "-B", "-m", "research.edcm.python_contracts",
-                       "check-program", "--contract", str(contract), "--program", str(program),
+                       "check-program", "--contract", str(declaration), "--program", str(program),
                        "--uchc", roots[0], "--ucns", roots[1], "--edcm", roots[2]]
             checked = subprocess.run(command, cwd=work, capture_output=True)
         except (OSError, subprocess.CalledProcessError) as exc:
@@ -71,16 +186,13 @@ def qualify_scorer(stack: Path, uchc: Path, ucns: Path, edcm: Path, source: str)
             receipt = json.loads(checked.stdout)
         except ValueError as exc:
             raise ValueError(f"checker produced no JSON receipt (exit {checked.returncode})") from exc
-        standing = receipt.get("standing")
-        if standing in ("UNRESOLVED", "ERROR"):
-            details = [row.get("reason") for row in receipt.get("cases", []) if row.get("reason")]
-            raise ValueError(receipt.get("reason") or ", ".join(details) or "unresolved program")
-        if (standing, checked.returncode) not in (("PASS", 0), ("FAIL", 1)):
-            raise ValueError("inconsistent checker exit and standing")
-        if (receipt.get("program_sha256") != sha256(program.read_bytes()).hexdigest()
-                or receipt.get("contract_sha256") != sha256(contract.read_bytes()).hexdigest()):
-            raise ValueError("checker receipt does not identify the supplied program and contract")
-        return {**receipt, "stack_revision": STACK}
+        return _validate_receipt(receipt, checked.returncode, contract, sha256(program_bytes).hexdigest(),
+                                 sha256(contract_bytes).hexdigest())
+
+
+def qualify_scorer(stack: Path, uchc: Path, ucns: Path, edcm: Path, source: str) -> dict:
+    """Retain the fixed scorer CLI/MCP contract as a consumer of the local checker."""
+    return qualify_python_contract((stack, uchc, ucns, edcm), source, _contract(), source_name="identify_rules.py")
 
 
 def main():
@@ -101,4 +213,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-# ratios: loc_comments=87:4 imports_exports=12:2 calls_definitions=30:3
+# ratios: loc_comments=175:18 imports_exports=13:3 calls_definitions=81:7

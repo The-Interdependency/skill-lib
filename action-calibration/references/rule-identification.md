@@ -1,3 +1,11 @@
+---
+{"qualification": {"profile": "rule-scorer/1", "requirements": [
+  {"id": "signature-equivalence", "case": "distinct-contexts-same-signature", "excerpt": "Retain two discovery IDs and count their identical predictions and observation once."},
+  {"id": "distinct-signatures", "case": "distinct-signatures", "excerpt": "Distinct prediction signatures remain distinct and their discovery elimination order is preserved."},
+  {"id": "ambiguous-survivors", "case": "ambiguous-discovery", "excerpt": "A unique validation survivor does not resolve ambiguity in discovery."}
+]}}
+---
+
 # Identify a rule from recurring structure
 
 Use this method when several explanations fit the same observed behavior and selecting one would change a prediction, a check, or a repair. It applies to deterministic predictions over a stated domain. For noisy measurements, establish an error model and an acceptance criterion before counting disagreements.
@@ -28,3 +36,20 @@ python action-calibration/scripts/identify_rules.py action-calibration/examples/
 The helper lists which rules each discovery case eliminates, freezes the survivors, and checks their held-out predictions. The example measures a UTF-8 decoder using valid, invalid and truncated input. Keep the source of each observation with the experiment. Choosing credible rivals, recognizing equivalent shapes and obtaining independent observations remain the experimenter's work.
 
 **hmmm** What plausible rule would pass every case collected so far and make a different prediction on the next one?
+
+## Executable qualification
+
+The following observable requirements constrain the scorer:
+
+- Retain two discovery IDs and count their identical predictions and observation once.
+- Distinct prediction signatures remain distinct and their discovery elimination order is preserved.
+- A unique validation survivor does not resolve ambiguity in discovery.
+
+The native frontmatter maps these three source-owned requirements to independent
+process observations in the `rule-scorer/1` profile. This mapping is declared,
+not inferred from unrestricted English. The observation contract owns expected
+values independently of the implementation and compares the same cases across
+interpreted Python (UCHC/EDCM), CPython, native Rust, and reverse-generated
+Python. An unaffected case must survive a controlled semantic edit; a refused
+source or unavailable evaluator never counts as a passing run. See the root
+README for the pinned producer roles and invocation.

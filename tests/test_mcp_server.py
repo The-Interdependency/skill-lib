@@ -1,4 +1,4 @@
-# ratios: loc_comments=206:1 imports_exports=15:2 calls_definitions=131:12
+# ratios: loc_comments=219:1 imports_exports=15:2 calls_definitions=143:13
 """Exercise the installed skill-lib service across real MCP transports."""
 
 import asyncio
@@ -165,6 +165,20 @@ class McpServerTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(payload(await client.call_tool("qualify_rule_scorer", {})), expected)
         owner.assert_called_once_with(*roots, source)
 
+    async def test_registered_qualification_requires_both_roots_and_visible_skill(self):
+        python_roots = ["--scorer-roots", *(str(self.cwd / name) for name in ("stack", "uchc", "ucns", "edcm"))]
+        rust_roots = ["--rust-scorer-roots", *(str(self.cwd / name) for name in ("rust-stack", "rust-uchc", "rust-ucns"))]
+        async with self.client(*rust_roots, "--allow-skill", "action-calibration") as client:
+            self.assertEqual({t.name for t in (await client.list_tools()).tools}, TOOLS)
+        async with self.client(*python_roots, *rust_roots, "--allow-skill", "msdmd") as client:
+            self.assertEqual({t.name for t in (await client.list_tools()).tools}, TOOLS)
+        async with self.client(*python_roots, *rust_roots, "--allow-skill", "action-calibration") as client:
+            tools = {t.name: t for t in (await client.list_tools()).tools}
+            self.assertEqual(set(tools), TOOLS | {"qualify_rule_scorer", "qualify_skill"})
+            self.assertEqual(set(tools["qualify_skill"].input_schema["properties"]), {"profile"})
+            invalid = await client.call_tool("qualify_skill", {"profile": "unknown"})
+            self.assertTrue(invalid.is_error)
+
     async def test_obligation_planner_returns_scoped_candidates_from_supplied_json(self):
         async with self.client("--enable-obligation-plan", "--allow-skill", "msdmd") as client:
             self.assertEqual({t.name for t in (await client.list_tools()).tools}, TOOLS)
@@ -226,4 +240,4 @@ class McpServerTests(unittest.IsolatedAsyncioTestCase):
             except subprocess.TimeoutExpired:
                 process.kill()
                 process.wait()
-# ratios: loc_comments=206:1 imports_exports=15:2 calls_definitions=131:12
+# ratios: loc_comments=219:1 imports_exports=15:2 calls_definitions=143:13

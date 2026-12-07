@@ -1,5 +1,15 @@
 # skill-lib
 
+Start here for canonical agent skills and the [installable MCP server](#run-skill-lib-as-an-mcp-server).
+For a CLI that inspects a repository and writes findings, start at [pubskill-lib](https://github.com/The-Interdependency/pubskill-lib#quickstart).
+
+| What are you changing? | Where does it belong? |
+|---|---|
+| Skill instructions, MSDMD readers or their contracts | Here in the owning skill. |
+| Public CLI behavior, fixtures or packaging | [pubskill-lib](https://github.com/The-Interdependency/pubskill-lib). |
+| Hosted inspection or deployment | [pubskill-lib's hosted integration](https://github.com/The-Interdependency/pubskill-lib/blob/main/HOSTED.md). |
+| Organization doctrine or a proposed portable adaptation | Here first. See [public distribution](ORG_DISTRIBUTION.md#public-templates). |
+
 A portable library of agent skills built on **msdmd** — Module Self-
 Declared Metadata in Markdown. MSDMD consumes metadata already expressed in
 native code, documentation, manifests, schemas, tooling, and evidence formats;

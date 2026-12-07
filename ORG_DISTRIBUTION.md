@@ -135,10 +135,12 @@ repository map. The organization's repository names, project relationships,
 founding documents and default recommendations stay in the original skill.
 
 Edit the portable template here. The public distribution pins a merged commit
-and copies the three template files unchanged. Its fill command validates the
-field schema, checks for leaked organization terms and renders a consumer's
-copy. The source template lives outside the MCP catalog and ordinary skill
-propagation. Only the filled copy belongs in a consumer's active skill tree.
+and copies the three template files unchanged. Its CI runs `fill --verify` to
+check template sources against its organization-term denylist and verify the
+locked template and example output. A normal fill validates the consumer's
+fields and renders their copy. The source template lives outside the MCP
+catalog and ordinary skill propagation. Only the filled copy belongs in a
+consumer's active skill tree.
 
 ## Collection points
 

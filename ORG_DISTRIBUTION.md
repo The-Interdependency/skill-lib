@@ -40,8 +40,8 @@ dependency graphs fail; unrelated unvendored skills remain outside the subset.
 * `visitor-intro/` — onboarding tour for newcomers landing at any org repo
 * `adaptive-elicitation/` — context-first, one-question-at-a-time interviewing for missing task information
 * `char-compress/` — skill-lib-owned bone/flesh context compression for handoffs and skill writing; historical notation is not current UCNS mathematics
-* `agent-instantiation/` — a0/a0ucns agent spawn/fork/merge lifecycle methodology
-* `a0p-instancing/` — a0-betatest (a0p) per-user CRUD + native-ZFAE instancing methodology
+* `agent-instantiation/` — current A0 Forge creation and PTCNA state forks, archived Python task execution, and recursive spawning evidence
+* `a0p-instancing/` — archived a0-betatest (a0p) per-user CRUD + native-ZFAE instancing methodology
 * `manifest/` — living-spec generation
 * `llms-build/` — root llms.txt generation from LLMS blocks
 * `typed-meta-frontend/` — TypeScript self-building frontend generation from backend module metadata
@@ -124,6 +124,23 @@ misreport them, so they stay off the matrix until the reason below changes):
 
 Add a repo to the active list — and the drift matrix — once it carries a
 canonical `.agents/skills/` subset.
+
+## Public templates
+
+The [organization's visitor tour](visitor-intro/SKILL.md) owns the onboarding
+procedure. Its approved [portable visitor-intro template](exports/visitor-intro/)
+keeps the landing-repository tour, reading order and explicit unknowns. Each
+consumer supplies its own display name and pointers to its overview and
+repository map. The organization's repository names, project relationships,
+founding documents and default recommendations stay in the original skill.
+
+Edit the portable template here. The public distribution pins a merged commit
+and copies the three template files unchanged. Its CI runs `fill --verify` to
+check template sources against its organization-term denylist and verify the
+locked template and example output. A normal fill validates the consumer's
+fields and renders their copy. The source template lives outside the MCP
+catalog and ordinary skill propagation. Only the filled copy belongs in a
+consumer's active skill tree.
 
 ## Collection points
 

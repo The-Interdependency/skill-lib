@@ -1,15 +1,13 @@
 ---
 name: a0p-instancing
-description: Agent instancing in a0-betatest backend (a0p). Load this when creating, addressing, training, running, governing, persisting, or changing AgentInstance/CharacterSheet CRUD, native ZFAE weight banks, teacher distillation, inference modes, sentinel evaluation, pending overrides, per-agent safetensors checkpoints, Mongo metadata, FIQ events, or volatile sub-context memory. Do not load for ordinary LLM-prompt work that creates no instance. For a0, a0ucns, or a0-betatest/_legacy_a0 use agent-instantiation/SKILL.md.
+description: Archived agent instancing in a0-betatest/archive/backend (a0p). Load this when creating, addressing, training, running, governing, persisting, or changing AgentInstance/CharacterSheet CRUD, native ZFAE weight banks, teacher distillation, inference modes, sentinel evaluation, pending overrides, per-agent safetensors checkpoints, Mongo metadata, FIQ events, or volatile sub-context memory. Do not load for ordinary LLM-prompt work that creates no instance. For current a0 Forge, archived a0ucns, or a0-betatest/archive/_legacy_a0 use agent-instantiation/SKILL.md.
 ---
 
 # a0p-instancing — How a0-betatest brings agents into being
 
 ## Scope and source boundary
 
-The **canonical source is `a0-betatest/backend/`** (the a0p package per its
-`CLAUDE.md`). `a0-betatest/_legacy_a0/` is a **reference copy of canonical a0**
-and follows `agent-instantiation`, not this skill — keep that boundary. This is
+The [a0-betatest archive](https://github.com/The-Interdependency/a0-betatest/tree/d30b25c9dcfdcce87dfbe3de9bf72fb3ac309a5d/archive) preserves this retired architecture. Resolve all `backend/` paths below relative to that archive. Its sibling `_legacy_a0/` preserves an earlier Python worker covered by `agent-instantiation`. This is
 **repo-specific runtime doctrine**: it transfers no UCNS / PCNA / ZFAE theorem
 status. The constants below (core shape, scalar counts, readiness thresholds,
 sentinel count) are a0p's **current** values — read them from source, don't

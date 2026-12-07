@@ -116,7 +116,8 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
   `distributed-publication` (multi-source books/reports/archives).
 - **Agents, orchestration & verification**: `the-interdependency` (org-wide
   protocol, EDCM transcripts, mandatory usage guidance), `agent-instantiation`
-  (`a0`/`a0ucns` lifecycle; use `a0p-instancing` for `a0-betatest`),
+  (current A0 Forge creation, PTCNA state forks, archived Python worker execution;
+  use `a0p-instancing` for the archived `a0-betatest` backend),
   `loop-eng` (closed Verify→Iterate loops), `agent-ops` (bot permissions,
   approvals, untrusted data, evals, memory, budgets), `pstack-orchestration`
   (bound repo contracts & PASS/FAIL/NOT_RUN evidence), `wdll` (job selection &

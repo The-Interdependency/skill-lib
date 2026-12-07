@@ -45,13 +45,18 @@ class NarrativeMigrationTests(unittest.TestCase):
         for name, guards in fixture["skills"].items():
             with self.subTest(skill=name):
                 text = (ROOT / name / "SKILL.md").read_text()
-                self.assertTrue(set(guards["fenced_and_table_sha256"]).issubset(fragments(text)))
+                found = fragments(text)
+                refs_dir = ROOT / name / "references"
+                if refs_dir.is_dir():
+                    for ref in sorted(refs_dir.glob("*.md")):
+                        found |= fragments(ref.read_text())
+                self.assertTrue(set(guards["fenced_and_table_sha256"]).issubset(found))
                 if guards["hmmm_tail"]:
                     self.assertIn(guards["hmmm_tail"], text)
 
     def test_discovery_preserves_less_obvious_activation_and_exclusions(self):
         expected = {
-            "agent-instantiation": ["spawn executor", "ordinary LLM-call", "a0-betatest", "_legacy_a0"],
+            "agent-instantiation": ["A0 Forge", "archived Python", "spawn executor", "ordinary LLM-call", "a0-betatest", "_legacy_a0"],
             "a0p-instancing": ["ordinary LLM-prompt", "pending overrides", "Mongo", "FIQ", "a0ucns"],
             "the-interdependency": ["Harrison Hovel", "interdependentway.org"],
             "visitor-intro": ["pre-task", "Do not load for in-task work by an existing contributor"],

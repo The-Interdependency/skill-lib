@@ -73,6 +73,27 @@ Preserve exact source identity, occurrence order, multiplicity, relation identit
 
 If required UCNS geometry is unresolved, preserve that boundary as `hmmm`; do not fill it with an invented rule.
 
+## Performance attribution invariant
+
+Every claimed function of a construct must be performed by its declared construction.
+
+```text
+declared construction produces the intermediate geometric objects
+that carry the transformation
+-> claimed function
+```
+
+External mechanisms (tokenizers, statistical comparators, dependency parsers, graph retrievers, conventional interpreters, game logic, measurement proxies, adapters, witnesses) may observe, serialize, verify, or report. They may not inherit credit for the function.
+
+A geometrically well-formed object whose claimed operation is executed by an external routine is a substitution, not a construction. Output tests that pass while the locus of computation is elsewhere do not establish the construct.
+
+Audit question for any claimed geometric function:
+
+- Trace the intermediate geometric objects. Do they carry the transformation, or do they label a transformation performed by another substrate?
+- If the geometric step is unresolved, the function remains `hmmm`. Do not fill the gap with a conventional pathway and attribute the result to the geometry.
+
+This rule is local to each operation. It does not prohibit external tools. It prohibits attribution transfer.
+
 ## Candidate boundary
 
 An unresolved constructor or geometry operation permits named, bounded candidate work where the declared evidence permits it. It does not block declared experimentation. It blocks promotion beyond the evidence.
@@ -116,6 +137,8 @@ bash tools/check_gonol_authority.sh
 - Imposing an adjacent-scale ladder or inventing an eligible relation without the owning workspace's authority.
 - Letting pronunciation alter gonol identity, closure, ordering, or relations unless an explicit construction admits it.
 - Normalizing, deduplicating, inferring relations, or substituting tokens, AST nodes, embeddings, hashes, or metadata for gonol identity unless explicitly authorized.
+- Performing a claimed geometric function with an external conventional mechanism and attributing the result to the geometric construction.
+- Accepting a passing output test as evidence that the declared construction performed the work when the computation occurred elsewhere.
 - Adding arbitrary wall-clock limits to a healthy admitted run.
 - Treating replay as semantic quality, measurement validity, cognition, or extra-scope canon.
 
@@ -123,4 +146,5 @@ bash tools/check_gonol_authority.sh
 
 - exact UCNS geometric operations that remain unresolved in current implementation;
 - future repository/package placement for graduated language-gonol artifacts where no repository presently exists;
-- any recursive relation whose governing source or geometry is not yet established.
+- any recursive relation whose governing source or geometry is not yet established;
+- verification procedures that confirm construction performance without themselves becoming a new external witness that re-opens the substitution channel.

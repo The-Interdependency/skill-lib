@@ -126,7 +126,8 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
   `interdependent-work-graph` (multi-repo authority/provenance before choosing an
   edit workspace), `stack-update` (coherent `The-Interdependency/stack` mutations),
   `project-incubation-graduation` (qualify, extract, reconsumption, sever),
-  `distributed-publication` (multi-source books/reports/archives).
+  `distributed-publication` (multi-source books/reports/archives),
+  `construction-recovery` (organization-wide recovery for construction-performance substitutions; discrepancy ledger; SURVIVED/FALSIFIED/UNRESOLVED/BLOCKED/DEPRECATED classification).
 - **Agents, orchestration & verification**: `the-interdependency` (org-wide
   protocol, EDCM transcripts, mandatory usage guidance), `agent-instantiation`
   (current A0 Forge creation, PTCNA state forks, archived Python worker execution;

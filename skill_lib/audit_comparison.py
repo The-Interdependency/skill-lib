@@ -1,4 +1,4 @@
-# ratios: loc_comments=122:2 imports_exports=3:1 calls_definitions=52:3
+# ratios: loc_comments=120:2 imports_exports=3:1 calls_definitions=52:3
 """Compare independent source observations with a fresh MSDMD collection."""
 
 from collections import defaultdict
@@ -35,7 +35,7 @@ def _import_candidates(file, value, modules, files):
     return sorted(files.intersection(choices))
 
 
-def compare(graphs, collection):
+def compare(graphs, collection, replayed_calls):
     """Compare like evidence at function, module-pair and declared call scope."""
     functions = {fn["id"]: fn for fn in graphs["functions"]}
     files = set(graphs["coverage"]["analyzed"])
@@ -58,14 +58,11 @@ def compare(graphs, collection):
     calls = {"intrafile": [], "interfile": []}
     by_target = defaultdict(list)
     file_pairs = defaultdict(int)
-    for edge in graphs["consumes"]:
-        if edge["kind"] not in {"call_target", "call"}:
-            continue
-        caller, callee = edge["to"], edge["from"]
+    for site in replayed_calls:
+        caller, callee = site["caller"], site["callee"]
         file = functions[caller]["file"]
         other = functions[callee]["file"]
-        call = {"caller": caller, "callee": callee, "file": file, "line": edge["line"],
-                "declarations": []}
+        call = {**site, "file": file, "declarations": []}
         calls["intrafile" if file == other else "interfile"].append(call)
         by_target[file, callee].append(call)
         file_pairs[file, other] += 1
@@ -129,9 +126,10 @@ def compare(graphs, collection):
                 checked.append(row)
     return calls, {
         "functions": [{"function": fn, "declarations": declarations.get(fn, [])} for fn in functions],
+        "unmatched_functions": {fn: declarations[fn] for fn in sorted(declarations.keys() - functions.keys())},
         "native_dependencies": native_imports, "dependency_declarations": checked,
         "coverage": collection["coverage"], "reader_runs": collection["reader_runs"],
         "discovery": collection["discovery"], "diagnostics": collection["diagnostics"],
         "conflicts": collection["conflicts"], "source": collection["source"],
     }
-# ratios: loc_comments=122:2 imports_exports=3:1 calls_definitions=52:3
+# ratios: loc_comments=120:2 imports_exports=3:1 calls_definitions=52:3

@@ -35,7 +35,7 @@ jobs:
           git archive HEAD | tar -x -C "$RUNNER_TEMP/skill-mcp-src"
           python -m pip wheel --no-deps "$RUNNER_TEMP/skill-mcp-src" --wheel-dir "$RUNNER_TEMP/skill-mcp-dist"
           wheel=("$RUNNER_TEMP"/skill-mcp-dist/*.whl)
-          python -m pip install "${wheel[0]}[repo-audit]"
+          python -m pip install "${wheel[0]}"
           cd "$RUNNER_TEMP"
           reader=$(python -c 'from msdmd import collect; from pathlib import Path; print(Path(collect.__file__).parent)')
           npm ci --prefix "$reader" --ignore-scripts --no-audit

@@ -1,4 +1,4 @@
-# ratios: loc_comments=100:2 imports_exports=3:1 calls_definitions=46:5
+# ratios: loc_comments=122:2 imports_exports=3:1 calls_definitions=60:5
 """Render the source graph and declaration evidence as navigable offline HTML."""
 
 from collections import Counter, defaultdict
@@ -46,10 +46,23 @@ def render(model):
         'code,a{overflow-wrap:anywhere}small{color:#405165}ul{padding-left:1.25rem}'
         'a{color:#074f89}.diagram{overflow:auto}svg{font:13px system-ui}svg a{fill:#074f89}section{border-top:1px solid #bbb}</style><main>',
         '<h1>Repository dependency graph</h1>',
-        f'<p>{e(checkout["url"])}<br><code>{e(checkout["commit"])}</code></p>',
+        f'<p>{e(checkout["url"])}<br><code>{e(checkout["commit"] or "commit unavailable")}</code></p>',
         '<p>Arrows show direction. Expand a function to see its callers, inputs and outputs. '
         'Line numbers identify static source observations.</p>',
     ]
+    uchc = model["uchc"]
+    replayed = sum(row["status"] == "source_replayed" for row in uchc["files"].values())
+    sections.append(f'<p>Audit <strong>{e(model["status"])}</strong> · UCHC {e(uchc["status"])} · '
+                    f'MSDMD {e(check["status"])}</p>')
+    if model["failures"]:
+        sections.append('<h2>Failed stages</h2>')
+        for failure in model["failures"]:
+            location = " · ".join(str(failure[key]) for key in ("file", "line", "caller", "callee", "site")
+                                  if key in failure)
+            sections.append(f'<p><b>{e(failure["stage"])}</b> · {e(location)} · '
+                            f'{e(failure["error_type"])} · {e(failure["reason"])}</p>')
+    sections.append(f'<p>UCHC {e(uchc["version"] or "unavailable")} replayed {replayed} source files. '
+                    'Each resolved call carries an ordered-tree receipt.</p>')
     by_file = defaultdict(list)
     fn_file = {}
     for fn in graph["functions"]:
@@ -70,7 +83,7 @@ def render(model):
             if scope == "interfile":
                 file_counts[call["file"], fn_file[callee]] += 1
             tag = "declared and observed" if call["declarations"] else "source observation"
-            call_rows[caller].append(f'calls → {link(callee)} · L{call["line"]} · {scope} · {tag}')
+            call_rows[caller].append(f'calls → {link(callee)} · L{call["line"]} · {scope} · {tag} · <code>{e(call["uchc_root"])}</code>')
             call_rows[callee].append(f'called by ← {link(caller)} · {e(call["file"])} L{call["line"]}')
     sections.append('<h2>Calls between files</h2>')
     if file_counts:
@@ -83,11 +96,17 @@ def render(model):
             if edge["kind"] in {"call", "call_target"}:
                 continue
             expr = " · " + e(edge["expression"]) if edge.get("expression") else ""
+            if "value" in edge:
+                expr += f' · evaluated value {edge["value"]}'
             ports[edge[owner]].append(f'{side} {arrow} {link(edge[endpoint])} · {e(edge["kind"])} · {e(edge["scope"])} · L{edge["line"]}{expr}')
     native_symbols = {row["function"]: row["declarations"] for row in check["functions"]}
     sections.append('<h2>Functions</h2>')
     for file, functions in sorted(by_file.items()):
         sections.append(f'<section><h3>{e(file)}</h3>')
+        evidence = uchc["files"].get(file, {})
+        profile = evidence.get("binding_profile") or evidence.get("profile")
+        if profile:
+            sections.append(f'<p>UCHC · {e(profile)}</p>')
         for fn in functions:
             name = fn["id"]
             label = e(name.removeprefix(file + "::"))
@@ -100,16 +119,19 @@ def render(model):
     sections.append('<h2>MSDMD cross-check</h2>')
     for row in check["dependency_declarations"]:
         sections.append(f'<p>{e(row["file"])} · {e(row["field"])} → {e(row["target"])} · {e(row["status"])}</p>')
+    if check["unmatched_functions"]:
+        sections.append('<details><summary>MSDMD symbols without a source graph match</summary>')
+        sections.append(_list(e(name) for name in check["unmatched_functions"]) + '</details>')
     sections.append('<details><summary>Native dependency declarations</summary>')
     sections.append(_list(f'{e(row["file"])} · {e(str(row["value"]))} · {e(row["status"])}'
                           for row in check["native_dependencies"]) + '</details>')
     gaps = graph["coverage"]["unresolved"]
     sections.append(f'<h2>Coverage</h2><p>{len(graph["coverage"]["analyzed"])} files read for function bodies. '
                     f'{len(gaps)} unresolved source observations. MSDMD covered '
-                    f'{check["coverage"]["denominator"]["count"]} discovered files.</p>')
+                    f'{check["coverage"].get("denominator", {}).get("count", "unknown")} discovered files.</p>')
     sections.append('<details><summary>Unresolved observations and MSDMD diagnostics</summary>')
     sections.append(_list([f'{e(g["file"])} · {e(g["reason"])}' for g in gaps] +
                           [f'{e(d["source"]["file"])} · {e(d["code"])}' for d in check["diagnostics"]]))
     sections.append('</details></main></html>')
     return "\n".join(sections)
-# ratios: loc_comments=100:2 imports_exports=3:1 calls_definitions=46:5
+# ratios: loc_comments=122:2 imports_exports=3:1 calls_definitions=60:5

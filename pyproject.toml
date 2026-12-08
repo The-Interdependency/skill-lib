@@ -5,13 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "interdependency-skill-lib-mcp"
 version = "0.1.0"
-dynamic = ["optional-dependencies"]
+dynamic = ["dependencies"]
 description = "The Interdependency's canonical agent skills served through MCP"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 license = "MPL-2.0 AND Apache-2.0"
 license-files = ["LICENSE", "ATTRIBUTION.md", "LICENSES/*.txt"]
-dependencies = ["mcp==2.3.0"]
 
 [project.urls]
 Repository = "https://github.com/The-Interdependency/skill-lib"
@@ -27,5 +26,5 @@ include-package-data = false
 skill_lib = ["mcp_assets.json"]
 msdmd = ["*.json", "*.cjs", "requirements.txt"]
 
-[tool.setuptools.dynamic.optional-dependencies]
-repo-audit = {file = ["msdmd/requirements.txt", "requirements-repo-audit.txt"]}
+[tool.setuptools.dynamic]
+dependencies = {file = ["msdmd/requirements.txt", "requirements-repo-audit.txt"]}

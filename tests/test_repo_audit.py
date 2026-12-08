@@ -1,4 +1,4 @@
-# ratios: loc_comments=111:1 imports_exports=11:1 calls_definitions=67:6
+# ratios: loc_comments=203:1 imports_exports=13:1 calls_definitions=128:12
 """A declared call can survive in metadata after its source call is removed."""
 
 from contextlib import contextmanager
@@ -15,11 +15,12 @@ from skill_lib.repo_audit import graph_file, read_page, write_audit
 
 try:
     from pubskill_lib.checkout import public_checkout
+    from uchc_construction.ordered_tree import close_tree, recover_tree
 except ImportError:
     public_checkout = None
 
 
-@unittest.skipUnless(public_checkout, "install the repo-audit extra")
+@unittest.skipUnless(public_checkout or os.environ.get("SKILL_LIB_REQUIRE_MCP") == "1", "install the auditor dependencies")
 class RepositoryAuditTest(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()
@@ -121,8 +122,107 @@ class RepositoryAuditTest(unittest.TestCase):
         self.assertEqual(model["msdmd"]["native_dependencies"][0]["status"], "observed_file_pair")
         self.assertEqual(model["function_graphs"]["coverage"]["excluded_generated_outputs"], ["example_msdmd.ts"])
 
+    def test_uchc_native_bindings_select_actual_write_in_four_languages(self):
+        samples = {
+            "add.c": "unsigned int add(void) {\n unsigned int x = 4U;\n x = 9U;\n return x;\n}\n",
+            "add.cpp": "int main() {\n int x = 4;\n x = 9;\n return x;\n}\n",
+            "Add.java": "class Add { static int add() {\n int x = 4;\n x = 9;\n return x;\n} }\n",
+            "add.rs": "fn add() -> u32 {\n let mut x: u32 = 4;\n x = 9;\n x\n}\n",
+        }
+        for file, data in samples.items():
+            (self.root / file).write_text(data)
+        receipt, model = self.run_audit()
+        for file in samples:
+            with self.subTest(file=file):
+                info = model["uchc"]["files"][file]
+                self.assertIn("binding_receipt", info, model["function_graphs"]["coverage"])
+                reads = [e for e in model["function_graphs"]["consumes"]
+                         if e["file"] == file and e["kind"] == "reaching_write"]
+                read, = reads
+                self.assertEqual(read["line"], 4)
+                self.assertNotEqual(read["declaration_token"], read["write_token"])
+                writes = [e for e in model["function_graphs"]["emits"]
+                          if e["file"] == file and e["kind"] == "binding_write"]
+                self.assertEqual([e["line"] for e in writes if e["to"] == read["from"]], [3])
+                self.assertIn(info["binding_profile"],
+                              graph_file(self.reports, receipt["id"], "human.html").read_text())
+
+        (self.root / "add.c").write_text(samples["add.c"].replace(" x = 9U;", ""))
+        _, changed = self.run_audit()
+        read, = [e for e in changed["function_graphs"]["consumes"] if e["file"] == "add.c"]
+        self.assertEqual(read["declaration_token"], read["write_token"])
+
+    def test_call_replay_is_load_bearing_and_reproducible_from_public_graph(self):
+        (self.root / "use.py").write_bytes(b"# coding: latin-1\r\ndef caf\xe9(): return 1\r\n"
+                                          b"def run(): return caf\xe9() + caf\xe9()\r\n")
+        _, model = self.run_audit()
+        index = model["uchc"]["call_index"]
+        first, second = model["dependencies"]["intrafile"]
+        self.assertNotEqual(first["uchc_root"], second["uchc_root"])
+        self.assertEqual(first["callee"], "use.py::caf\xe9")
+        row = (index["symbols"].index(first["caller"]), index["symbols"].index(first["callee"]),
+               first["line"], first["site"])
+        packet = close_tree(row, index["profile"])
+        self.assertEqual(packet["closed_receipt"], first["uchc_root"])
+        self.assertEqual(recover_tree(packet, index["profile"]), row)
+
+        self.reports = self.reports.parent / "refused"
+        (self.root / "use.py").write_bytes((self.root / "use.py").read_bytes() + b"# changed\r\n")
+        def reverse_first_call(row, profile):
+            return close_tree((row[1], row[0], *row[2:]) if row[3] == 0 else row, profile)
+        with patch("uchc_construction.ordered_tree.close_tree", side_effect=reverse_first_call):
+            receipt, damaged = self.run_audit()
+        remaining, = damaged["dependencies"]["intrafile"]
+        self.assertEqual(remaining["site"], 1)
+        failure, = damaged["failures"]
+        self.assertEqual((failure["stage"], failure["file"], failure["site"]), ("call_replay", "use.py", 0))
+        self.assertEqual(receipt["uchc_status"], "partial")
+        self.assertIn("call_replay", graph_file(self.reports, receipt["id"], "human.html").read_text())
+
+    def test_source_replay_failure_preserves_other_file_and_msdmd(self):
+        from pubskill_lib.audit_uchc import _replayed_text
+        (self.root / "bad.py").write_text("def damaged(): return 1\n")
+        (self.root / "good.py").write_text("def leaf(): return 2\ndef run(): return leaf()\n")
+        def damaged(runtime, data, encoding, language):
+            if b"damaged" in data:
+                raise ValueError("damaged source occurrence")
+            return _replayed_text(runtime, data, encoding, language)
+        with patch("pubskill_lib.audit_uchc._replayed_text", side_effect=damaged):
+            receipt, report = self.run_audit()
+        self.assertEqual(report["uchc"]["files"]["bad.py"]["status"], "source_failed")
+        self.assertEqual(report["dependencies"]["intrafile"][0]["callee"], "good.py::leaf")
+        self.assertIn("bad.py::damaged", report["msdmd"]["unmatched_functions"])
+        self.assertIn("damaged source occurrence", graph_file(self.reports, receipt["id"], "human.html").read_text())
+
+    def test_unavailable_runtime_emits_pair_with_independent_declarations(self):
+        (self.root / "one.py").write_text("def x(): return 1\ndef y(): return x()\n")
+        with patch("pubskill_lib.audit_uchc.probe_runtime", side_effect=ImportError("missing producer")):
+            receipt, report = self.run_audit()
+        self.assertEqual((receipt["status"], receipt["uchc_status"], receipt["msdmd_status"]),
+                         ("partial", "failed", "complete"))
+        self.assertEqual(report["function_graphs"]["functions"], [])
+        self.assertIn("one.py::y", report["msdmd"]["unmatched_functions"])
+        self.assertEqual(report["uchc"]["files"]["one.py"]["status"], "runtime_unavailable")
+        self.assertIn("missing producer", graph_file(self.reports, receipt["id"], "human.html").read_text())
+
+    def test_msdmd_failure_preserves_uchc_graph(self):
+        (self.root / "one.py").write_text("def x(): return 1\ndef y(): return x()\n")
+        with patch("msdmd.collect.collect", side_effect=RuntimeError("reader unavailable")):
+            receipt, report = self.run_audit()
+        self.assertEqual((receipt["uchc_status"], receipt["msdmd_status"]), ("complete", "failed"))
+        self.assertEqual(report["dependencies"]["intrafile"][0]["callee"], "one.py::x")
+        self.assertIn("reader unavailable", graph_file(self.reports, receipt["id"], "human.html").read_text())
+
+    def test_clone_failure_publishes_both_views_with_unknown_revision(self):
+        with patch("pubskill_lib.checkout.public_checkout", side_effect=OSError("unavailable")):
+            receipt = write_audit(self.url, self.reports)
+        self.assertIsNone(receipt["checkout"]["commit"])
+        self.assertEqual(receipt["status"], "failed")
+        for name in ("human.html", "model.json"):
+            self.assertIn("checkout", graph_file(self.reports, receipt["id"], name).read_text())
+
     def test_invalid_url_does_not_publish_graphs(self):
         with self.assertRaises(ValueError):
             write_audit("file:///tmp/repository", self.reports)
         self.assertFalse(self.reports.exists())
-# ratios: loc_comments=111:1 imports_exports=11:1 calls_definitions=67:6
+# ratios: loc_comments=203:1 imports_exports=13:1 calls_definitions=128:12

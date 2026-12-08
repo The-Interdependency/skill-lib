@@ -50,6 +50,19 @@ not invent a wall-clock cutoff merely to make a healthy computation bounded or
 falsifiable; runtime is a stopping criterion only when it is actually
 load-bearing to the claim, safety boundary, or an externally imposed hard limit.
 
+## Construction-performance invariant — binding
+
+Read [`CONSTRUCTION_PERFORMANCE_INVARIANT.md`](CONSTRUCTION_PERFORMANCE_INVARIANT.md)
+before attributing any claimed function to a geometric, structural, or
+computational construct.
+
+**Every construct must perform its declared function through its declared
+construction. Measurements, witnesses, adapters, and external implementations
+cannot inherit credit for that function.** Trace the intermediate objects
+produced by the declared construction. If they do not carry the transformation,
+the function remains unestablished. Unresolved steps stay `hmmm`; do not fill
+them with conventional pathways and attribute the result to the construction.
+
 ## How to load and maintain skills
 
 1. Walk the skills root (repo root here; `.agents/skills/` in consumers) for
@@ -140,5 +153,6 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
 - [`README.md`](README.md) — human overview, skill table, Codex plugin install, launchers, `msdmd` block syntax.
 - [`ORG_DISTRIBUTION.md`](ORG_DISTRIBUTION.md) — target repos, `.agents/skills/` install rule, propagation workflow.
 - [`RESOURCE_RUN_INVARIANT.md`](RESOURCE_RUN_INVARIANT.md) — binding preflight-and-finish compute doctrine.
+- [`CONSTRUCTION_PERFORMANCE_INVARIANT.md`](CONSTRUCTION_PERFORMANCE_INVARIANT.md) — binding rule that claimed functions are performed by declared constructions, not external mechanisms.
 - [`skills.json`](skills.json) — machine-readable skill index; [`llms.txt`](llms.txt) — generated root LLM instructions.
 - [`tools/README.md`](tools/README.md), [`tools/WORK.md`](tools/WORK.md), [`tools/A0-VAULT.md`](tools/A0-VAULT.md) — helper CLIs, `ai.sh`/`work.sh`/`install_ai.sh`, OpenBao vault setup.

@@ -1,8 +1,10 @@
-# ratios: loc_comments=117:23 imports_exports=13:2 calls_definitions=58:12
+# ratios: loc_comments=147:27 imports_exports=16:2 calls_definitions=75:12
 """Serve the skill library over MCP. Run skill-lib-mcp or python -m skill_lib.mcp_server."""
 from __future__ import annotations
 
 import argparse
+import asyncio
+import subprocess
 import json
 from pathlib import Path
 
@@ -30,7 +32,7 @@ def _catalog_call(function, *args, error=ToolError):
 
 def create_server(root: Path, *, allowed: list[str] | None = None,
                   scorer_roots: tuple[Path, Path, Path, Path] | None = None,
-                  enable_obligation_plan: bool = False,
+                  enable_obligation_plan: bool = False, repo_audit_dir: Path | None = None,
                   rust_scorer_roots: tuple[Path, Path, Path] | None = None) -> MCPServer:
     """Load one library snapshot and expose its admitted skills and supporting text."""
     catalog = SkillCatalog(root, allowed=allowed)
@@ -79,6 +81,42 @@ def create_server(root: Path, *, allowed: list[str] | None = None,
         return _json_text(_catalog_call(assets.read_file, name, path))
 
     visible = {row["name"] for row in catalog.discover()}
+    if repo_audit_dir is not None and {"repo-audit-repair", "msdmd"} <= visible:
+        from .repo_audit import graph_file, read_page, write_audit
+
+        @server.tool(annotations=ToolAnnotations(readOnlyHint=False, destructiveHint=False, openWorldHint=True),
+                     structured_output=False)
+        async def audit_repository(url: str) -> str:
+            """Clone a public Git URL and produce an offline human graph and model JSON at the observed commit."""
+            try:
+                return _json_text(await asyncio.to_thread(write_audit, url, repo_audit_dir))
+            except (ValueError, OSError, subprocess.SubprocessError) as exc:
+                raise ToolError(str(exc)) from exc
+
+        @server.tool(annotations=readonly, structured_output=False)
+        def read_audit_graph(audit_id: str, name: str, offset: int = 0, limit: int = 8192) -> str:
+            """Page through human.html or model.json. Resume at next_offset until it is null."""
+            try:
+                return _json_text(read_page(repo_audit_dir, audit_id, name, offset, limit))
+            except (ValueError, OSError) as exc:
+                raise ToolError(str(exc)) from exc
+
+        @server.resource("skill-lib://repo-audit/{audit_id}/human.html", mime_type="text/html")
+        def human_audit(audit_id: str) -> str:
+            """Read the complete offline graph for a human."""
+            try:
+                return graph_file(repo_audit_dir, audit_id, "human.html").read_text(encoding="utf-8")
+            except (ValueError, OSError) as exc:
+                raise ResourceNotFoundError(str(exc)) from exc
+
+        @server.resource("skill-lib://repo-audit/{audit_id}/model.json", mime_type="application/json")
+        def model_audit(audit_id: str) -> str:
+            """Read the complete source graph and declaration comparison."""
+            try:
+                return graph_file(repo_audit_dir, audit_id, "model.json").read_text(encoding="utf-8")
+            except (ValueError, OSError) as exc:
+                raise ResourceNotFoundError(str(exc)) from exc
+
     if scorer_roots is not None and "action-calibration" in visible:
         from .qualification import qualify_scorer
 
@@ -153,12 +191,13 @@ def main() -> None:
                         help="enable registered cross-language qualification with --scorer-roots")
     parser.add_argument("--enable-obligation-plan", action="store_true",
                         help="expose the test-build planner for caller-supplied MSDMD collections")
+    parser.add_argument("--repo-audit-dir", type=Path, help="enable URL audits and retain graph pairs here")
     args = parser.parse_args()
     if not 1 <= args.port <= 65535:
         parser.error("--port must be between 1 and 65535")
     server = create_server(args.catalog_root or catalog_root(), allowed=args.allowed,
                            scorer_roots=tuple(args.scorer_roots) if args.scorer_roots else None,
-                           enable_obligation_plan=args.enable_obligation_plan,
+                           enable_obligation_plan=args.enable_obligation_plan, repo_audit_dir=args.repo_audit_dir,
                            rust_scorer_roots=tuple(args.rust_scorer_roots) if args.rust_scorer_roots else None)
     if args.transport == "streamable-http":
         server.run(transport="streamable-http", host="127.0.0.1", port=args.port,
@@ -169,4 +208,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# ratios: loc_comments=117:23 imports_exports=13:2 calls_definitions=58:12
+# ratios: loc_comments=147:27 imports_exports=16:2 calls_definitions=75:12

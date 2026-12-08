@@ -1,0 +1,3 @@
+mcp==2.3.0
+pubskill-lib @ git+https://github.com/The-Interdependency/pubskill-lib.git@97c7c051e79285007697e2bfaf76d802b6cb94c2
+uchc[construction] @ https://github.com/The-Interdependency/uchc/releases/download/uchc-v0.2.0a13/uchc-0.2.0a13-py3-none-any.whl#sha256=b30cccf35828fdc02db684e2e20e1aa6c2f01d5f8e62fd8aec8bada7537a88aa

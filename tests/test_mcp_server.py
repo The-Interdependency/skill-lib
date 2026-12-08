@@ -1,4 +1,4 @@
-# ratios: loc_comments=219:1 imports_exports=15:2 calls_definitions=143:13
+# ratios: loc_comments=229:1 imports_exports=15:2 calls_definitions=151:14
 """Exercise the installed skill-lib service across real MCP transports."""
 
 import asyncio
@@ -79,6 +79,17 @@ class McpServerTests(unittest.IsolatedAsyncioTestCase):
             item = payload(result)
             self.assertEqual(item["sha256"], sha256(source).hexdigest())
             self.assertEqual(item["instructions"], text)
+
+    async def test_repo_audit_tool_scope_and_resource_templates(self):
+        args = ("--repo-audit-dir", str(self.cwd / "outputs"))
+        async with self.client(*args, "--allow-skill", "msdmd") as client:
+            self.assertEqual({t.name for t in (await client.list_tools()).tools}, TOOLS)
+        async with self.client(*args) as client:
+            self.assertEqual({t.name for t in (await client.list_tools()).tools},
+                             TOOLS | {"audit_repository", "read_audit_graph"})
+            self.assertTrue((await client.call_tool("audit_repository", {"url": "file:///bad"})).is_error)
+            templates = {r.uri_template for r in (await client.list_resource_templates()).resource_templates}
+            self.assertIn("skill-lib://repo-audit/{audit_id}/model.json", templates)
 
     async def test_full_retained_changed_and_reset(self):
         roots = ["typed-meta-frontend", "distributed-publication"]
@@ -240,4 +251,4 @@ class McpServerTests(unittest.IsolatedAsyncioTestCase):
             except subprocess.TimeoutExpired:
                 process.kill()
                 process.wait()
-# ratios: loc_comments=219:1 imports_exports=15:2 calls_definitions=143:13
+# ratios: loc_comments=229:1 imports_exports=15:2 calls_definitions=151:14

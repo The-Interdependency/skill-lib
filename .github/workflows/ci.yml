@@ -34,9 +34,15 @@ jobs:
           mkdir -p "$RUNNER_TEMP/skill-mcp-src" "$RUNNER_TEMP/skill-mcp-dist"
           git archive HEAD | tar -x -C "$RUNNER_TEMP/skill-mcp-src"
           python -m pip wheel --no-deps "$RUNNER_TEMP/skill-mcp-src" --wheel-dir "$RUNNER_TEMP/skill-mcp-dist"
-          python -m pip install "$RUNNER_TEMP"/skill-mcp-dist/*.whl
+          wheel=("$RUNNER_TEMP"/skill-mcp-dist/*.whl)
+          python -m pip install "${wheel[0]}"
           cd "$RUNNER_TEMP"
+          reader=$(python -c 'from msdmd import collect; from pathlib import Path; print(Path(collect.__file__).parent)')
+          npm ci --prefix "$reader" --ignore-scripts --no-audit
+          export PUBSKILL_TYPESCRIPT="$reader/node_modules/typescript/lib/typescript.js"
+          export PUBSKILL_NODE="$(command -v node)"
           python -m unittest discover -s "$GITHUB_WORKSPACE/tests" -p 'test_mcp_server.py' -v
+          python -m unittest discover -s "$GITHUB_WORKSPACE/tests" -p 'test_repo_audit.py' -v
       - name: Unit tests
         env:
           A0_REQUIRE_REAL_TMUX: "1"

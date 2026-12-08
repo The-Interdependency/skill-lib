@@ -78,6 +78,28 @@ the instructions still present in the current model context. The server omits
 those bodies and resends missing or changed ones. After compaction, omit any
 revision whose full text the client can no longer confirm.
 
+### Repository audit by URL
+
+In a Python 3.11+ POSIX environment with Git, install the audit extra and start the server:
+
+```sh
+python -m pip install '.[repo-audit]'
+skill-lib-mcp --repo-audit-dir ./audits
+```
+
+For JavaScript and TypeScript, install the locked compiler beside the installed MSDMD worker and point the source reader at the same compiler before starting the server:
+
+```sh
+reader=$(python -c 'from msdmd import collect; from pathlib import Path; print(Path(collect.__file__).parent)')
+npm ci --prefix "$reader" --ignore-scripts --no-audit
+export PUBSKILL_TYPESCRIPT="$reader/node_modules/typescript/lib/typescript.js"
+export PUBSKILL_NODE="$(command -v node)"
+```
+
+Call `audit_repository` with `{"url":"https://github.com/OWNER/REPO"}`. Humans can run `pubskill-inspect https://github.com/OWNER/REPO --out ./audits`. Both clone the default branch once. The HTML and JSON identify the commit and are written together under the returned audit ID. Open `human.html` in a browser. MCP clients can read either graph URI or call `read_audit_graph` with the audit ID, filename as `name`, and the previous page’s `next_offset`. With a skill allowlist, include `repo-audit-repair` and `msdmd`.
+
+The source pass resolves static calls within and between files and preserves separate consumes/emits edges, including source locations. The comparison runs the canonical MSDMD schema-2 collector on the same checkout. A native import can corroborate a file pair. A supplemental `DEPENDENCIES.calls` claim can corroborate a call from its declaring file. Use `path/to/file.py::qualified.name` for an exact target. The report keeps declaration-only observations, ambiguous targets, skipped files and unavailable readers visible. Python and JS/TS have function-body readers. Other native readers can contribute declarations.
+
 ### Qualify the rule scorer and plan tests
 
 Add `--scorer-roots STACK UCHC UCNS EDCM` to the server command to expose

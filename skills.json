@@ -17,7 +17,7 @@
       "path": "msdmd/SKILL.md",
       "kind": "metadata-block",
       "status": "runnable",
-      "description": "Module Self-Declared Metadata in Markdown \u2014 native-first collection of metadata already expressed by code, documentation, manifests, schemas, tooling, and evidence formats, with MSDMD blocks only for otherwise unexpressed information. Load this when creating or revising metadata-driven skills, collecting repository metadata, integrating a metadata convention, building parsers or collection consumers, or auditing metadata coverage and provenance.",
+      "description": "Module Self-Declared Metadata in Markdown — native-first collection of metadata already expressed by code, documentation, manifests, schemas, tooling, and evidence formats, with MSDMD blocks only for otherwise unexpressed information. Load this when creating or revising metadata-driven skills, collecting repository metadata, integrating a metadata convention, building parsers or collection consumers, or auditing metadata coverage and provenance.",
       "runner": "msdmd/collect.py",
       "runner_scope": "native-and-supplemental",
       "native_ingestion": {
@@ -100,7 +100,7 @@
       "depends_on": [
         "msdmd"
       ],
-      "description": "Self-declaring module composition ratios on msdmd \u2014 one comment line at a file's opening and closing source boundaries (never a fenced block), with a valid interpreter shebang allowed before the opening seal. The canonical seal is `The-Interdependency/a0`'s compact positional `N:M C:D I:O` annotation (code:comment \u00b7 consumed:declared \u00b7 fan-in:fan-out), computed by a0's `scripts/annotate.py`; the named `loc_comments=\u2026 imports_exports=\u2026 calls_definitions=\u2026` line is a portable, per-file adaptation for standalone libraries, verified by the stdlib `ratios_check.py` (drift/misplacement failures, visible gaps). JSON/Markdown are out of scope. Load this when recording a module's composition ratios, when authoring or extending the ratio registry, or when wiring ratio verification into CI."
+      "description": "Self-declaring module composition ratios on msdmd — one comment line at a file's opening and closing source boundaries (never a fenced block), with a valid interpreter shebang allowed before the opening seal. The canonical seal is `The-Interdependency/a0`'s compact positional `N:M C:D I:O` annotation (code:comment · consumed:declared · fan-in:fan-out), computed by a0's `scripts/annotate.py`; the named `loc_comments=… imports_exports=… calls_definitions=…` line is a portable, per-file adaptation for standalone libraries, verified by the stdlib `ratios_check.py` (drift/misplacement failures, visible gaps). JSON/Markdown are out of scope. Load this when recording a module's composition ratios, when authoring or extending the ratio registry, or when wiring ratio verification into CI."
     },
     {
       "name": "canon",
@@ -121,7 +121,7 @@
       "depends_on": [
         "msdmd"
       ],
-      "description": "Living-spec generator. Derives the mechanical, observable facts of a repo (package name, version, description, license, authors, repository, build backend, development status, supported Python versions, keywords, runtime dependencies, optional extras, top-level layout, CI workflows) from pyproject.toml + the file tree and splices them into a machine-owned, marked block inside CLAUDE.md \u2014 keeping the doc from silently drifting from the code. Ships a stdlib-only generator with --write (refresh), --check (CI drift gate), and --print modes. Load this when: setting up or maintaining a CLAUDE.md / AGENTS.md so its factual half is generated rather than hand-typed; wiring a CI check that fails when docs drift from pyproject/version/deps/layout; deciding which parts of a doc to generate vs. hand-author; or onboarding a new org repo to the living-spec convention."
+      "description": "Living-spec generator. Derives the mechanical, observable facts of a repo (package name, version, description, license, authors, repository, build backend, development status, supported Python versions, keywords, runtime dependencies, optional extras, top-level layout, CI workflows) from pyproject.toml + the file tree and splices them into a machine-owned, marked block inside CLAUDE.md — keeping the doc from silently drifting from the code. Ships a stdlib-only generator with --write (refresh), --check (CI drift gate), and --print modes. Load this when: setting up or maintaining a CLAUDE.md / AGENTS.md so its factual half is generated rather than hand-typed; wiring a CI check that fails when docs drift from pyproject/version/deps/layout; deciding which parts of a doc to generate vs. hand-author; or onboarding a new org repo to the living-spec convention."
     },
     {
       "name": "llms-build",
@@ -170,7 +170,7 @@
       "name": "plain-lens",
       "path": "plain-lens/SKILL.md",
       "kind": "procedural",
-      "description": "Building a plain-language, multi-lens companion view of dense canonical text \u2014 an easier on-ramp that does not replace or talk down to the source. Load this when you are asked to make an informationally dense document (canon, spec, articles, legal/normative text) easier to approach for newcomers; when building an \"explain it through the lens of X\" selector (domain, audience, or role); when designing progressive-disclosure or layered ELI-not-stupid reading UX; when a dynamic, data-driven site must keep its existing static page as a graceful fallback; or when you need an EDCM-style two-speaker tension reading between a body text and its footnotes/caveats. Use this when the risk is either drowning readers in density or insulting them with oversimplification. Do not load to edit canon itself. Lenses may follow a work domain, audience, or role; footnotes, caveats, and dissent may act as the second speaker."
+      "description": "Building a plain-language, multi-lens companion view of dense canonical text — an easier on-ramp that does not replace or talk down to the source. Load this when you are asked to make an informationally dense document (canon, spec, articles, legal/normative text) easier to approach for newcomers; when building an \"explain it through the lens of X\" selector (domain, audience, or role); when designing progressive-disclosure or layered ELI-not-stupid reading UX; when a dynamic, data-driven site must keep its existing static page as a graceful fallback; or when you need an EDCM-style two-speaker tension reading between a body text and its footnotes/caveats. Use this when the risk is either drowning readers in density or insulting them with oversimplification. Do not load to edit canon itself. Lenses may follow a work domain, audience, or role; footnotes, caveats, and dissent may act as the second speaker."
     },
     {
       "name": "thought-lens",
@@ -189,6 +189,12 @@
       "path": "gonol-build/SKILL.md",
       "kind": "procedural",
       "description": "Construction, closure, and replay discipline for active gonol-language research. Load this when building or reviewing language constructions made from UCNS gonol objects in The-Interdependency/stack, or when checking closure, atomic participation, provenance, replay, and unresolved geometry boundaries. UCNS owns gonol objects, constructors, and geometry; Stack owns active construction research; EDCM owns measurement/evaluation only. Closed gonols participate atomically at admissible consuming scales; no universal adjacent-scale ladder is required. Pronunciation is not required unless an explicitly declared construction makes it part of the build. Do not load for unrelated geometry, ordinary prose editing, or measurement over already-closed gonols."
+    },
+    {
+      "name": "construction-recovery",
+      "path": "construction-recovery/SKILL.md",
+      "kind": "procedural",
+      "description": "Organization-wide recovery process for constructs whose claimed functions were performed by external mechanisms rather than their declared constructions. Load this when auditing skill-lib, UCNS, UCHC, Stack, EDCM, Weave, AHBG, A0, or related repositories for construction-performance substitutions; when producing an architectural discrepancy ledger; when classifying existing work as SURVIVED, FALSIFIED, UNRESOLVED, BLOCKED, or DEPRECATED; or when establishing independent verification that fails on substitution. Do not load for ordinary feature work, routine refactors under already-closed constructions, or measurement of already-verified outputs."
     },
     {
       "name": "ucns-option-selection",
@@ -249,7 +255,7 @@
       "name": "loop-eng",
       "path": "loop-eng/SKILL.md",
       "kind": "procedural",
-      "description": "Loop engineering for designing closed feedback cycles (Discover\u2192Plan\u2192Execute\u2192Verify\u2192Iterate), single-agent and fleet loops with subagent maker/checker separation, and automated verify-iterate workflows. Load this when building or orchestrating agent systems (a0p, AIMMH), EDCM analysis pipelines, repeatable AI workflows, or any The-Interdependency project that benefits from structured loops instead of manual prompting. Cross-load with the-interdependency for org workflow context. This includes design, implementation and review of research, coding or content loops, Emergent App workflows, single-agent versus fleet selection, and replacing a manual human feedback loop. Also load when routed from the-interdependency or either agent lifecycle skill."
+      "description": "Loop engineering for designing closed feedback cycles (Discover→Plan→Execute→Verify→Iterate), single-agent and fleet loops with subagent maker/checker separation, and automated verify-iterate workflows. Load this when building or orchestrating agent systems (a0p, AIMMH), EDCM analysis pipelines, repeatable AI workflows, or any The-Interdependency project that benefits from structured loops instead of manual prompting. Cross-load with the-interdependency for org workflow context. This includes design, implementation and review of research, coding or content loops, Emergent App workflows, single-agent versus fleet selection, and replacing a manual human feedback loop. Also load when routed from the-interdependency or either agent lifecycle skill."
     },
     {
       "name": "agent-ops",
@@ -287,7 +293,7 @@
       "depends_on": [
         "msdmd"
       ],
-      "description": "Load this when building, extending, or repairing an interactive app or web surface \u2014 a desk, form, dashboard, page, or sign-in path. Load msdmd and generate the docs from the metadata at the code. Data that must survive a wipe does not live in the preview in-memory store. Do not load to author or revise a skill; use skill-build. Do not load for interdependentway.org file edits; use website-builder-journal. Do not load for a static document or a skill-only module declaration."
+      "description": "Load this when building, extending, or repairing an interactive app or web surface — a desk, form, dashboard, page, or sign-in path. Load msdmd and generate the docs from the metadata at the code. Data that must survive a wipe does not live in the preview in-memory store. Do not load to author or revise a skill; use skill-build. Do not load for interdependentway.org file edits; use website-builder-journal. Do not load for a static document or a skill-only module declaration."
     },
     {
       "name": "wdll",

@@ -198,6 +198,7 @@ class SkillTriggerEvalTests(unittest.TestCase):
             "fresh-making": "Compute the minimum rebuild closure to make stale derived projections provably fresh",
             "action-calibration": "Decide between a minimal bounded falsifier and a maximal coherent build under budget constraints",
             "wdll": "Select consequential work and falsifiable completion criteria for a newly scoped spawn",
+            "construction-recovery": "Audit construction-performance substitutions and produce an architectural discrepancy ledger",
             "repo-audit-repair": "Audit and repair an existing repository checking if green CI hides placeholder gates",
             "github-tests": "Audit GitHub Actions workflows and test strategy for flaky tests and required gates",
             "skill-build": "Author a new SKILL.md and bring it into skill-lib compliance with tests",

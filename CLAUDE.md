@@ -33,7 +33,7 @@ Every skill in [`skills.json`](skills.json) (see `README.md` for descriptions an
   `interdependent-work-graph`, `stack-update`, `project-incubation-graduation`,
   `distributed-publication`, `website-builder-journal`, `loop-eng`, `agent-ops`,
   `pstack-orchestration`, `fresh-making`, `action-calibration`, `app-build`, `wdll`,
-  `repo-audit-repair`, `github-tests`, `skill-build`, `skill-usage`,
+  `construction-recovery`, `repo-audit-repair`, `github-tests`, `skill-build`, `skill-usage`,
   `ssh-automation`, `vm-mcp`, `sql-queries`, `statistical-analysis`,
   `explore-data`, `validate-data`, `data-visualization`.
 

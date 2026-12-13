@@ -64,6 +64,7 @@ dependency graphs fail; unrelated unvendored skills remain outside the subset.
 * `app-build/` — interactive app and web-surface sequence; durable store before rebuild, msdmd generates the docs from the metadata at the code
 * `action-calibration/` — action sizing doctrine for minimal decisive experiments, maximal coherent programs, prerequisite repair, and immediate containment
 * `wdll/` — executive job selection, state-transition scope, falsifiable completion, and strategic advancement for spawned work
+* `construction-recovery/` — classify construction-performance substitutions and verify repairs
 * `repo-audit-repair/` — evidence-led repository audit, classified findings, authorized repair, and terminal verification
 * `github-tests/` — behavioral tests and GitHub CI evidence, exact-revision audits, truthful gates, reproducibility, security, and resource cost
 * `skill-build/` — skill authoring, compliance, and individualized test-suite question workflow

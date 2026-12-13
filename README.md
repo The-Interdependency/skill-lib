@@ -181,6 +181,7 @@ also covers the checkout CLI and its exit codes.
 | [`app-build/`](app-build/SKILL.md) | Interactive app and web-surface sequence. Installs and loads `msdmd`. Data that must survive a wipe does not live in the preview in-memory store. |
 | [`action-calibration/`](action-calibration/SKILL.md) | Chooses the smallest decisive action versus the maximal coherent program, with complete cost vectors, three-outcome branching, frozen escalation rules, and explicit prerequisite/containment boundaries. Includes a [method for identifying rules from repeated structure](action-calibration/references/rule-identification.md). |
 | [`wdll/`](wdll/SKILL.md) | Executive task selection and falsifiable completion for spawned or newly-scoped work under uncertainty and constraint. Chooses the consequential job, bounds it by required state transition, and returns changed/proof/next/hmmm. Independent of msdmd. |
+| [`construction-recovery/`](construction-recovery/SKILL.md) | Trace construction-performance substitutions and verify repairs independently. |
 | [`repo-audit-repair/`](repo-audit-repair/SKILL.md) | Evidence-led repository auditing and authorized repair from exact starting identity through classified findings, truthful gates, owning-layer fixes, and authoritative terminal verification. Independent of msdmd. |
 | [`github-tests/`](github-tests/SKILL.md) | Behavioral test strategy and GitHub CI audits: discovery, failure-sensitive assertions, exact run evidence, required gates, release artifacts, isolation, security, and resource cost. |
 | [`skill-build/`](skill-build/SKILL.md) | Skill authoring and compliance workflow. Guides agents through the question set for creating or revising skills, choosing metadata-block vs procedural shape, designing individualized test suites, and bringing existing skills into a shared compliance pattern. Independent of msdmd. |
@@ -393,7 +394,7 @@ example for a metadata-block skill that also ships a stdlib command module.
 block (`canon`, `domain-claims`, `visitor-intro`, `char-compress`, `agent-instantiation`,
 `a0p-instancing`, `plain-lens`, `thought-lens`, `gonol-build`, `ucns-option-selection`, `epac-selection-display`, `meta`, `the-interdependency`,
 `interdependent-work-graph`, `stack-update`, `project-incubation-graduation`, `distributed-publication`, `loop-eng`, `agent-ops`, `pstack-orchestration`, `fresh-making`, `action-calibration`,
-`repo-audit-repair`, `skill-build`, `skill-usage`, `ssh-automation`, and `vm-mcp`
+`construction-recovery`, `repo-audit-repair`, `skill-build`, `skill-usage`, `ssh-automation`, and `vm-mcp`
 are the existing examples). To add one:
 
 1. Define when the skill loads (the `description` field in the YAML

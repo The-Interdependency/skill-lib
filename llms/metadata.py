@@ -1,4 +1,4 @@
-# ratios: loc_comments=0:24 imports_exports=0:0 calls_definitions=0:0
+# ratios: loc_comments=0:25 imports_exports=0:0 calls_definitions=0:0
 """Self-declared LLMS metadata for skill-lib."""
 
 # === LLMS ===
@@ -15,6 +15,7 @@
 #   content: - Skills live as root directories with SKILL.md files and optional helpers.
 #     - Metadata skills consume native owning conventions first; supplemental blocks include DOCS, CAPABILITIES, DEPENDENCIES, OWNERS, CONTRACTS, CHECKS, MODULE_BUILD, BOUNDARIES and LLMS. RATIOS keeps its separate non-block boundary syntax.
 #     - Procedural skills define agent behavior without adding a metadata block.
+#     - Use licensing with msdmd for rights and compatibility reviews. Detection alone cannot authorize relicensing.
 #     - Pure-stdlib helpers live under tools; the llms package provides the python -m llms.build runner.
 #
 # id: usage_rules
@@ -24,4 +25,4 @@
 #     - Write unresolved or missing values as hmmm; unsupported readers and unvalidated identities do not establish complete coverage.
 #     - Edit source LLMS blocks before regenerating llms.txt.
 # === END LLMS ===
-# ratios: loc_comments=0:24 imports_exports=0:0 calls_definitions=0:0
+# ratios: loc_comments=0:25 imports_exports=0:0 calls_definitions=0:0

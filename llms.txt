@@ -13,6 +13,7 @@ It provides msdmd-based metadata skills, procedural skills, pure-stdlib helper t
 - Skills live as root directories with SKILL.md files and optional helpers.
 - Metadata skills consume native owning conventions first; supplemental blocks include DOCS, CAPABILITIES, DEPENDENCIES, OWNERS, CONTRACTS, CHECKS, MODULE_BUILD, BOUNDARIES and LLMS. RATIOS keeps its separate non-block boundary syntax.
 - Procedural skills define agent behavior without adding a metadata block.
+- Use licensing with msdmd for rights and compatibility reviews. Detection alone cannot authorize relicensing.
 - Pure-stdlib helpers live under tools; the llms package provides the python -m llms.build runner.
 
 ## How to Use This Repo with LLMs / Agents

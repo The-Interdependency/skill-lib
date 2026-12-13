@@ -201,6 +201,7 @@ class SkillTriggerEvalTests(unittest.TestCase):
             "construction-recovery": "Audit construction-performance substitutions and produce an architectural discrepancy ledger",
             "repo-audit-repair": "Audit and repair an existing repository checking if green CI hides placeholder gates",
             "github-tests": "Audit GitHub Actions workflows and test strategy for flaky tests and required gates",
+            "licensing": "Review MIT versus MPL 2.0 compatibility and relicensing authorization",
             "skill-build": "Author a new SKILL.md and bring it into skill-lib compliance with tests",
             "skill-usage": "Record material skill usage and report experimental versus daily-use maturity counts",
             "ssh-automation": "Write a non-interactive OpenSSH bash script over Google Cloud IAP with ProxyJump and known_hosts",
@@ -223,7 +224,7 @@ class SkillTriggerEvalTests(unittest.TestCase):
             "agent-instantiation", "a0p-instancing", "adaptive-elicitation",
             "visitor-intro", "thought-lens", "plain-lens", "stack-update",
             "distributed-publication", "github-tests", "repo-audit-repair",
-            "skill-usage", "skill-build", "typed-meta-frontend",
+            "licensing", "skill-usage", "skill-build", "typed-meta-frontend",
         }
         for skill_name, query in prompts.items():
             with self.subTest(skill=skill_name):
@@ -235,6 +236,7 @@ class SkillTriggerEvalTests(unittest.TestCase):
 
     def test_boundary_disambiguation_and_non_triggers(self) -> None:
         disambiguation_cases = [
+            ("Collect repository metadata with native readers for metadata extraction alone", "msdmd", "licensing"),
             ("Connect ChatGPT to a GCE VM via MCP personal-console without SSH keys", "vm-mcp", "ssh-automation"),
             ("Write a bash scp/rsync deployment script over Google Cloud IAP SSH with host-key checks", "ssh-automation", "vm-mcp"),
             ("Create AgentInstance CharacterSheet with ZFAE weights in a0-betatest", "a0p-instancing", "agent-instantiation"),

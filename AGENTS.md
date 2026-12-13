@@ -138,6 +138,7 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
   falsifiable completion), `action-calibration` (minimal falsifier vs maximal
   build), `fresh-making` (rebuild stale derived artifacts), `repo-audit-repair`
   (evidence-led repo audits/repairs), `github-tests` (CI/test execution audits),
+  `licensing` (license discovery, compatibility and relicensing authority with `msdmd`),
   `skill-build` (authoring/compliance/tests), `skill-usage` (record material skill
   use; `hmmm` on unknown outcome), `website-builder-journal` (`The-Interdependency.github.io`
   builder records).

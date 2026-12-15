@@ -225,6 +225,16 @@ class RepositoryAuditTest(unittest.TestCase):
         self.assertNotEqual(receipt["status"], "complete")
         self.assertGreater(receipt["failure_count"], 0)
 
+    def test_address_only_msdmd_diagnostic_renders_with_its_address(self):
+        for name in ("a", "b"):
+            (self.root / f"{name}.py").write_text(f"# === DOCS ===\n# id: shared\n# === END DOCS ===\n{name} = 1\n")
+        (self.root / "c.py").write_text("# === DEPENDENCIES ===\n# id: user\n#   requires: shared\n"
+                                        "# === END DEPENDENCIES ===\nz = 1\n")
+        receipt, report = self.run_audit()
+        diagnostic, = [d for d in report["msdmd"]["diagnostics"] if d["code"] == "ambiguous_edge_target"]
+        self.assertNotIn("file", diagnostic["source"])
+        self.assertIn("c.py#block/DEPENDENCIES/user", graph_file(self.reports, receipt["id"], "human.html").read_text())
+
     def test_clone_failure_publishes_both_views_with_unknown_revision(self):
         with patch("pubskill_lib.checkout.public_checkout", side_effect=OSError("unavailable")):
             receipt = write_audit(self.url, self.reports)

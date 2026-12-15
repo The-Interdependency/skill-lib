@@ -1,4 +1,4 @@
-# ratios: loc_comments=122:2 imports_exports=3:1 calls_definitions=60:5
+# ratios: loc_comments=123:2 imports_exports=3:1 calls_definitions=60:5
 """Render the source graph and declaration evidence as navigable offline HTML."""
 
 from collections import Counter, defaultdict
@@ -131,7 +131,8 @@ def render(model):
                     f'{check["coverage"].get("denominator", {}).get("count", "unknown")} discovered files.</p>')
     sections.append('<details><summary>Unresolved observations and MSDMD diagnostics</summary>')
     sections.append(_list([f'{e(g["file"])} · {e(g["reason"])}' for g in gaps] +
-                          [f'{e(d["source"]["file"])} · {e(d["code"])}' for d in check["diagnostics"]]))
+                          [f'{e(d["source"].get("file") or d["source"].get("address", "unlocated"))} · {e(d["code"])}'
+                           for d in check["diagnostics"]]))
     sections.append('</details></main></html>')
     return "\n".join(sections)
-# ratios: loc_comments=122:2 imports_exports=3:1 calls_definitions=60:5
+# ratios: loc_comments=123:2 imports_exports=3:1 calls_definitions=60:5

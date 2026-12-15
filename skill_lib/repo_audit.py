@@ -1,4 +1,4 @@
-# ratios: loc_comments=126:3 imports_exports=14:3 calls_definitions=54:4
+# ratios: loc_comments=136:4 imports_exports=14:3 calls_definitions=59:4
 """Produce human and model views of the same commit-bound repository audit."""
 
 from __future__ import annotations
@@ -56,7 +56,7 @@ def _report(url, max_file_bytes, max_total_bytes):
                                           "reason": str(exc)})
             failures.extend(uchc["failures"])
             try:
-                from msdmd.collect import collect
+                from msdmd.collect import collect, collection_errors
                 measured = collect(root, repository, source_commit=revision,
                                    max_file_bytes=max_file_bytes, max_total_bytes=max_total_bytes)
                 if measured["source"]["git_head"] != revision or measured["source"]["dirty_worktree"] is not False:
@@ -66,7 +66,18 @@ def _report(url, max_file_bytes, max_total_bytes):
                     if source and item.get("content_sha256") and source["source_sha256"] != item["content_sha256"]:
                         raise ValueError("source digest differs for " + item["file"])
                 collection = measured
-                msdmd_status = "complete"
+                # collect() reports missing readers as data, not exceptions.
+                errors = collection_errors(measured)
+                unavailable = sorted(run["reader_id"] for run in measured["reader_runs"]
+                                     if run["status"] == "runtime-unavailable")
+                if errors or unavailable:
+                    msdmd_status = "partial"
+                    codes = sorted({str(item.get("code")) for item in errors})
+                    failures.append({"stage": "msdmd", "error_type": "IncompleteCollection",
+                                     "reason": f"{len(errors)} error diagnostics ({', '.join(codes) or 'none'}); "
+                                               f"runtime-unavailable readers: {', '.join(unavailable) or 'none'}"})
+                else:
+                    msdmd_status = "complete"
             except Exception as exc:
                 msdmd_status = "failed"
                 failures.append({"stage": "msdmd", "error_type": type(exc).__name__, "reason": str(exc)})
@@ -74,7 +85,7 @@ def _report(url, max_file_bytes, max_total_bytes):
     comparison["status"] = msdmd_status
     status = "complete"
     if failures:
-        status = "partial" if uchc["status"] in {"complete", "partial"} or msdmd_status == "complete" else "failed"
+        status = "partial" if uchc["status"] in {"complete", "partial"} or msdmd_status in {"complete", "partial"} else "failed"
     return {"schema": "skill-lib.repository-audit/2", "checkout": checkout, "status": status,
             "failures": failures, "uchc": uchc, "function_graphs": graphs,
             "dependencies": dependencies, "msdmd": comparison}
@@ -140,4 +151,4 @@ def read_page(directory, audit_id, name, offset=0, limit=8192):
         text = data.decode()
     cursor = offset + len(data)
     return {"text": text, "next_offset": cursor if cursor < size else None, "bytes": size}
-# ratios: loc_comments=126:3 imports_exports=14:3 calls_definitions=54:4
+# ratios: loc_comments=136:4 imports_exports=14:3 calls_definitions=59:4

@@ -213,6 +213,18 @@ class RepositoryAuditTest(unittest.TestCase):
         self.assertEqual(report["dependencies"]["intrafile"][0]["callee"], "one.py::x")
         self.assertIn("reader unavailable", graph_file(self.reports, receipt["id"], "human.html").read_text())
 
+    def test_unavailable_native_reader_is_not_reported_complete(self):
+        (self.root / "app.ts").write_text("export function f(){return 1}\n")
+        with patch("msdmd.native_code.run_node", side_effect=FileNotFoundError("node")):
+            receipt, report = self.run_audit()
+        self.assertTrue(any(r["status"] == "runtime-unavailable" for r in report["msdmd"]["reader_runs"]), report["msdmd"])
+        self.assertNotEqual(receipt["msdmd_status"], "complete")
+        self.assertEqual(report["msdmd"]["status"], receipt["msdmd_status"])
+        failure, = [f for f in report["failures"] if f["stage"] == "msdmd"]
+        self.assertIn("typescript-compiler", failure["reason"])
+        self.assertNotEqual(receipt["status"], "complete")
+        self.assertGreater(receipt["failure_count"], 0)
+
     def test_clone_failure_publishes_both_views_with_unknown_revision(self):
         with patch("pubskill_lib.checkout.public_checkout", side_effect=OSError("unavailable")):
             receipt = write_audit(self.url, self.reports)

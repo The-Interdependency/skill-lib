@@ -40,7 +40,7 @@ Narrative maintenance: see the [reviewed compression inventory and preservation 
 
 ## Run skill-lib as an MCP server
 
-From this checkout, install with `python -m pip install .` in a Python 3.10+
+From this checkout, install with `python -m pip install .` in a Python 3.12+
 environment. The wheel includes the canonical catalog, skill instructions and
 indexed supporting files. An MCP client can launch the installed server over
 stdio with this configuration. Use the executable's absolute path if the client
@@ -77,6 +77,31 @@ the client can send a `retained` object mapping skill names to the SHA-256 of
 the instructions still present in the current model context. The server omits
 those bodies and resends missing or changed ones. After compaction, omit any
 revision whose full text the client can no longer confirm.
+
+### Repository audit by URL
+
+In a Python 3.12+ POSIX environment with Git, install the server and start it:
+
+```sh
+python -m pip install .
+skill-lib-mcp --repo-audit-dir ./audits
+```
+
+For JavaScript and TypeScript, install the locked compiler beside the installed MSDMD worker and point the source reader at the same compiler before starting the server:
+
+```sh
+reader=$(python -c 'from msdmd import collect; from pathlib import Path; print(Path(collect.__file__).parent)')
+npm ci --prefix "$reader" --ignore-scripts --no-audit
+export PUBSKILL_TYPESCRIPT="$reader/node_modules/typescript/lib/typescript.js"
+export PUBSKILL_NODE="$(command -v node)"
+```
+
+Call `audit_repository` with `{"url":"https://github.com/OWNER/REPO"}`. Humans can run `pubskill-inspect https://github.com/OWNER/REPO --out ./audits`. Both clone the default branch once. The HTML and JSON identify the commit and are written together under the returned audit ID. Open `human.html` in a browser. MCP clients can read either graph URI or call `read_audit_graph` with the audit ID, filename as `name`, and the previous page’s `next_offset`. With a skill allowlist, include `repo-audit-repair` and `msdmd`.
+
+UCHC is required for the URL audit. Python and JS/TS flow readers receive byte-checked source reconstructed from ordered, replayed scalar slots. The catalog supplies language-qualified slots for Python and TypeScript. JS, JSX and TSX use the shared Unicode profile. Ruby and Fortran have physical-source coverage. The C, C++, Java and Rust constructors also emit declaration, reaching-write and return evidence for their admitted integer-function profiles. Each file records its coverage or refusal.
+
+For each resolved call the auditor closes and reopens a UCHC ordered tree containing the caller index, callee index, line and site ordinal. Its profile binds the checkout and sorted symbol table. The recovered endpoints drive intra/interfile classification and the independent MSDMD cross-check. Model schema 2 includes the table, profile, file receipts and individual call roots. Rebuilding the tuple with `uchc_construction.ordered_tree.close_tree` reproduces its root. A failed stage is published in both views with its reason and scope. Verified files and calls survive. When UCHC is unavailable, MSDMD runs independently and the receipt reports UCHC as failed. An unused native import or an unresolved callback remains visible at its own evidence level.
+
 
 ### Qualify the rule scorer and plan tests
 

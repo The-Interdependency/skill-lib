@@ -11,6 +11,18 @@ skills. Consuming repos vendor copies under `.agents/skills/<skill-name>/`;
 repo-local copies are never the source of truth (edit here first, then
 propagate per [`ORG_DISTRIBUTION.md`](ORG_DISTRIBUTION.md)).
 
+## Repair work across The-Interdependency
+
+For repairs in organization-maintained projects, creating, restoring, running
+or passing automated tests is optional unless Erin explicitly requests it.
+This overrides conflicting agent testing prerequisites in shared skills and
+local guidance. Missing, skipped or failing suites alone must not delay edits,
+commits, pull requests or otherwise authorized merges. Preserve existing tests
+and report observed failures honestly. Use direct evidence of the changed
+behavior when available and identify what remains unverified. A demonstrated
+defect still matters. Keep review, security, release and GitHub-enforced rules
+intact. This grants no additional merge authority.
+
 ## Agent-context invariant — binding
 
 `skill-lib` is standing agent context, not optional reference material.

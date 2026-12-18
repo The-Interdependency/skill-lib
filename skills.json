@@ -354,6 +354,16 @@
       "description": "TypeScript frontend generation from backend-owned module metadata and living specs. Load this when building, reviewing, or refactoring a self-building UI that reads backend metadata, exposes every editable field per module, renders each module's living spec, generates TypeScript types/forms/routes from metadata, or keeps admin/editor frontends synchronized with msdmd-style source declarations."
     },
     {
+      "name": "constructive-frontend-assembly",
+      "path": "constructive-frontend-assembly/SKILL.md",
+      "kind": "procedural",
+      "depends_on": [
+        "msdmd",
+        "cap-build"
+      ],
+      "description": "Assemble source-owned capabilities into an executable user or agent front end while preserving required prior behavior. Load this when building a UI, CLI, API or workflow that combines existing operations; when adding capabilities without sacrificing earlier function; or when controls, modes or modules exist but their outputs are disconnected from the claimed combined operation. Do not load for cosmetic UI changes, metadata inventory alone, or an intentionally isolated experiment with no composition claim."
+    },
+    {
       "name": "sql-queries",
       "path": "sql-queries/SKILL.md",
       "kind": "procedural",

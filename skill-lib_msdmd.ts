@@ -11617,7 +11617,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -11671,7 +11671,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -11725,7 +11725,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -11783,7 +11783,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -11831,7 +11831,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -11879,7 +11879,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -11927,7 +11927,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -11975,7 +11975,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -12037,7 +12037,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -12099,7 +12099,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -12161,7 +12161,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -12215,7 +12215,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -12277,7 +12277,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -12335,7 +12335,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13483,7 +13483,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13537,7 +13537,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13591,7 +13591,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13649,7 +13649,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13697,7 +13697,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13745,7 +13745,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13793,7 +13793,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13841,7 +13841,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13889,7 +13889,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13937,7 +13937,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -13985,7 +13985,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -14047,7 +14047,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -14109,7 +14109,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -14171,7 +14171,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -14233,7 +14233,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -14295,7 +14295,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17050,7 +17050,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17104,7 +17104,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17158,7 +17158,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17212,7 +17212,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17270,7 +17270,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17318,7 +17318,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17366,7 +17366,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17414,7 +17414,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17462,7 +17462,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17510,7 +17510,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17558,7 +17558,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17606,7 +17606,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17670,7 +17670,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17732,7 +17732,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17794,7 +17794,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17856,7 +17856,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17918,7 +17918,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -17980,7 +17980,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -18042,7 +18042,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19044,7 +19044,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19098,7 +19098,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19152,7 +19152,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19456,7 +19456,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19510,7 +19510,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19564,7 +19564,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19612,7 +19612,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19660,7 +19660,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19708,7 +19708,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19756,7 +19756,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19804,7 +19804,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19852,7 +19852,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19900,7 +19900,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19948,7 +19948,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -19996,7 +19996,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20044,7 +20044,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20108,7 +20108,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20170,7 +20170,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20232,7 +20232,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20294,7 +20294,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20352,7 +20352,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20414,7 +20414,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20476,7 +20476,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20538,7 +20538,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20592,7 +20592,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20654,7 +20654,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20716,7 +20716,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20778,7 +20778,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20840,7 +20840,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20902,7 +20902,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -20964,7 +20964,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21026,7 +21026,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21088,7 +21088,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21150,7 +21150,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21208,7 +21208,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21272,7 +21272,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21576,7 +21576,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21630,7 +21630,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21684,7 +21684,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -21738,7 +21738,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22130,7 +22130,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22184,7 +22184,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22238,7 +22238,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22292,7 +22292,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22346,7 +22346,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22400,7 +22400,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22458,7 +22458,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22506,7 +22506,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22554,7 +22554,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22602,7 +22602,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22650,7 +22650,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22698,7 +22698,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22746,7 +22746,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22808,7 +22808,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22866,7 +22866,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22928,7 +22928,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -22990,7 +22990,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23048,7 +23048,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23110,7 +23110,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23172,7 +23172,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23234,7 +23234,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23296,7 +23296,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23354,7 +23354,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23416,7 +23416,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23478,7 +23478,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23536,7 +23536,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23598,7 +23598,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23660,7 +23660,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23722,7 +23722,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23784,7 +23784,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23846,7 +23846,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23908,7 +23908,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -23970,7 +23970,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24406,7 +24406,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24460,7 +24460,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24514,7 +24514,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24570,7 +24570,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24624,7 +24624,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24678,7 +24678,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24732,7 +24732,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24786,7 +24786,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24840,7 +24840,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24894,7 +24894,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -24948,7 +24948,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25002,7 +25002,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25056,7 +25056,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25110,7 +25110,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25164,7 +25164,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25222,7 +25222,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25270,7 +25270,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25318,7 +25318,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25366,7 +25366,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25414,7 +25414,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25462,7 +25462,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25510,7 +25510,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25558,7 +25558,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25606,7 +25606,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25654,7 +25654,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25702,7 +25702,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25750,7 +25750,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25798,7 +25798,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25846,7 +25846,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25894,7 +25894,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25942,7 +25942,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -25990,7 +25990,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26038,7 +26038,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26086,7 +26086,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26134,7 +26134,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26182,7 +26182,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26230,7 +26230,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26278,7 +26278,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26326,7 +26326,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26374,7 +26374,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26422,7 +26422,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26470,7 +26470,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26518,7 +26518,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26566,7 +26566,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26614,7 +26614,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26676,7 +26676,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26734,7 +26734,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26796,7 +26796,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26858,7 +26858,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26920,7 +26920,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -26978,7 +26978,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27040,7 +27040,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27098,7 +27098,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27160,7 +27160,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27222,7 +27222,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27276,7 +27276,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27338,7 +27338,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27392,7 +27392,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27446,7 +27446,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27508,7 +27508,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27566,7 +27566,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27628,7 +27628,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27682,7 +27682,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27736,7 +27736,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27798,7 +27798,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27860,7 +27860,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27918,7 +27918,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -27982,7 +27982,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28044,7 +28044,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28106,7 +28106,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28164,7 +28164,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28226,7 +28226,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28288,7 +28288,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28342,7 +28342,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28404,7 +28404,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28462,7 +28462,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28524,7 +28524,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28582,7 +28582,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28644,7 +28644,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28706,7 +28706,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28768,7 +28768,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28830,7 +28830,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28895,7 +28895,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -28957,7 +28957,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29019,7 +29019,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29081,7 +29081,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29135,7 +29135,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29197,7 +29197,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29255,7 +29255,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29303,7 +29303,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29365,7 +29365,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29427,7 +29427,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29485,7 +29485,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29547,7 +29547,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29601,7 +29601,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29655,7 +29655,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29709,7 +29709,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29771,7 +29771,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29829,7 +29829,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29891,7 +29891,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -29949,7 +29949,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30011,7 +30011,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30069,7 +30069,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30131,7 +30131,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30189,7 +30189,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30251,7 +30251,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30309,7 +30309,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30357,7 +30357,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30419,7 +30419,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30477,7 +30477,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30531,7 +30531,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30585,7 +30585,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30639,7 +30639,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30693,7 +30693,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30755,7 +30755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30809,7 +30809,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30871,7 +30871,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30929,7 +30929,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -30991,7 +30991,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41527,7 +41527,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41581,7 +41581,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41635,7 +41635,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41693,7 +41693,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41741,7 +41741,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41789,7 +41789,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41837,7 +41837,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41885,7 +41885,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41933,7 +41933,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -41981,7 +41981,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42029,7 +42029,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42077,7 +42077,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42139,7 +42139,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42197,7 +42197,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42259,7 +42259,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42321,7 +42321,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42379,7 +42379,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42441,7 +42441,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42503,7 +42503,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42565,7 +42565,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42627,7 +42627,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42689,7 +42689,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42751,7 +42751,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42813,7 +42813,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42875,7 +42875,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42929,7 +42929,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -42991,7 +42991,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43045,7 +43045,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43107,7 +43107,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43401,7 +43401,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43455,7 +43455,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43509,7 +43509,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43563,7 +43563,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43617,7 +43617,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43675,7 +43675,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43723,7 +43723,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43771,7 +43771,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43819,7 +43819,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43867,7 +43867,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43915,7 +43915,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -43977,7 +43977,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44039,7 +44039,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44101,7 +44101,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44163,7 +44163,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44217,7 +44217,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44281,7 +44281,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44339,7 +44339,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44387,7 +44387,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44435,7 +44435,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44483,7 +44483,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44531,7 +44531,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44825,7 +44825,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44879,7 +44879,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44933,7 +44933,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -44987,7 +44987,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45041,7 +45041,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45099,7 +45099,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45147,7 +45147,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45195,7 +45195,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45243,7 +45243,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45291,7 +45291,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45353,7 +45353,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45415,7 +45415,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45477,7 +45477,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45539,7 +45539,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45601,7 +45601,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45659,7 +45659,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45707,7 +45707,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -45755,7 +45755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46049,7 +46049,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46103,7 +46103,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46157,7 +46157,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46215,7 +46215,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46263,7 +46263,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46311,7 +46311,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46359,7 +46359,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46407,7 +46407,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46455,7 +46455,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46517,7 +46517,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46579,7 +46579,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46641,7 +46641,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46695,7 +46695,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46749,7 +46749,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46803,7 +46803,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46865,7 +46865,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46913,7 +46913,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -46961,7 +46961,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -47009,7 +47009,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48237,7 +48237,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48291,7 +48291,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48345,7 +48345,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48399,7 +48399,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48453,7 +48453,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48507,7 +48507,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48561,7 +48561,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48619,7 +48619,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48667,7 +48667,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48715,7 +48715,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48763,7 +48763,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48811,7 +48811,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48859,7 +48859,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48907,7 +48907,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -48955,7 +48955,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49003,7 +49003,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49051,7 +49051,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49099,7 +49099,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49147,7 +49147,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49195,7 +49195,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49243,7 +49243,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49291,7 +49291,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49339,7 +49339,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49387,7 +49387,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49451,7 +49451,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49515,7 +49515,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49579,7 +49579,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49643,7 +49643,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49707,7 +49707,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49771,7 +49771,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49835,7 +49835,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49899,7 +49899,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -49963,7 +49963,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50027,7 +50027,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50091,7 +50091,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50153,7 +50153,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50215,7 +50215,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50273,7 +50273,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50335,7 +50335,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50397,7 +50397,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50459,7 +50459,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50513,7 +50513,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50567,7 +50567,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50621,7 +50621,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50675,7 +50675,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50737,7 +50737,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50799,7 +50799,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50853,7 +50853,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50915,7 +50915,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -50977,7 +50977,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51039,7 +51039,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51093,7 +51093,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51157,7 +51157,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51219,7 +51219,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51281,7 +51281,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51343,7 +51343,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51405,7 +51405,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51467,7 +51467,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51529,7 +51529,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51591,7 +51591,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51653,7 +51653,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51715,7 +51715,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51777,7 +51777,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51839,7 +51839,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51901,7 +51901,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -51963,7 +51963,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52025,7 +52025,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52083,7 +52083,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52145,7 +52145,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52203,7 +52203,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52265,7 +52265,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52327,7 +52327,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52389,7 +52389,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52451,7 +52451,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52513,7 +52513,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52575,7 +52575,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52637,7 +52637,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52699,7 +52699,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52761,7 +52761,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52823,7 +52823,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52885,7 +52885,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -52943,7 +52943,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53005,7 +53005,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53067,7 +53067,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53125,7 +53125,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53187,7 +53187,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53245,7 +53245,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53307,7 +53307,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53365,7 +53365,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53427,7 +53427,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53485,7 +53485,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53539,7 +53539,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53601,7 +53601,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53905,7 +53905,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -53959,7 +53959,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54013,7 +54013,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54067,7 +54067,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54121,7 +54121,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54175,7 +54175,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54229,7 +54229,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54283,7 +54283,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54341,7 +54341,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54389,7 +54389,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54437,7 +54437,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54485,7 +54485,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54533,7 +54533,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54581,7 +54581,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54629,7 +54629,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54677,7 +54677,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54725,7 +54725,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54775,7 +54775,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54823,7 +54823,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54871,7 +54871,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54919,7 +54919,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -54967,7 +54967,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55021,7 +55021,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55075,7 +55075,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55129,7 +55129,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55191,7 +55191,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55249,7 +55249,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55311,7 +55311,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55369,7 +55369,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55417,7 +55417,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55465,7 +55465,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55513,7 +55513,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55561,7 +55561,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55623,7 +55623,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55681,7 +55681,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55735,7 +55735,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55797,7 +55797,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55855,7 +55855,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55917,7 +55917,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -55975,7 +55975,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56037,7 +56037,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56095,7 +56095,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56157,7 +56157,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56211,7 +56211,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56265,7 +56265,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56319,7 +56319,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56373,7 +56373,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56435,7 +56435,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56483,7 +56483,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56531,7 +56531,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56579,7 +56579,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56627,7 +56627,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56675,7 +56675,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56729,7 +56729,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56791,7 +56791,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56845,7 +56845,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56899,7 +56899,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -56953,7 +56953,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57007,7 +57007,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57069,7 +57069,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57117,7 +57117,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57179,7 +57179,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57483,7 +57483,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57537,7 +57537,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57591,7 +57591,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57649,7 +57649,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57697,7 +57697,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57745,7 +57745,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57793,7 +57793,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57841,7 +57841,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57889,7 +57889,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -57937,7 +57937,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58247,7 +58247,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58301,7 +58301,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58355,7 +58355,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58413,7 +58413,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58461,7 +58461,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58509,7 +58509,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58557,7 +58557,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58605,7 +58605,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58667,7 +58667,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58729,7 +58729,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58791,7 +58791,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58853,7 +58853,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58911,7 +58911,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -58973,7 +58973,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -59035,7 +59035,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -59577,7 +59577,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -59631,7 +59631,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -59685,7 +59685,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -59989,7 +59989,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60043,7 +60043,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60097,7 +60097,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60151,7 +60151,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60205,7 +60205,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60259,7 +60259,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60313,7 +60313,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60371,7 +60371,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60419,7 +60419,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60467,7 +60467,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60515,7 +60515,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60563,7 +60563,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60625,7 +60625,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60687,7 +60687,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60749,7 +60749,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60807,7 +60807,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60869,7 +60869,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60927,7 +60927,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -60989,7 +60989,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61047,7 +61047,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61109,7 +61109,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61167,7 +61167,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61229,7 +61229,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61287,7 +61287,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61349,7 +61349,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61407,7 +61407,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61471,7 +61471,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -61533,7 +61533,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -66707,7 +66707,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -66761,7 +66761,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -66815,7 +66815,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -66869,7 +66869,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -66923,7 +66923,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -66977,7 +66977,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67031,7 +67031,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67085,7 +67085,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67143,7 +67143,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67191,7 +67191,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67239,7 +67239,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67287,7 +67287,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67335,7 +67335,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67383,7 +67383,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67431,7 +67431,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67479,7 +67479,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67527,7 +67527,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67575,7 +67575,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67623,7 +67623,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67671,7 +67671,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67721,7 +67721,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67769,7 +67769,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67817,7 +67817,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67865,7 +67865,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67913,7 +67913,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -67961,7 +67961,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68009,7 +68009,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68057,7 +68057,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68105,7 +68105,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68153,7 +68153,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68201,7 +68201,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68249,7 +68249,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68297,7 +68297,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68345,7 +68345,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68393,7 +68393,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68441,7 +68441,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68489,7 +68489,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68537,7 +68537,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68585,7 +68585,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68633,7 +68633,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68695,7 +68695,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68757,7 +68757,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68819,7 +68819,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68877,7 +68877,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -68939,7 +68939,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69001,7 +69001,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69063,7 +69063,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69125,7 +69125,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69187,7 +69187,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69245,7 +69245,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69307,7 +69307,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69369,7 +69369,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69427,7 +69427,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69489,7 +69489,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69551,7 +69551,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69605,7 +69605,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69667,7 +69667,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69729,7 +69729,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69791,7 +69791,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69853,7 +69853,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69915,7 +69915,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -69977,7 +69977,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70031,7 +70031,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70093,7 +70093,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70155,7 +70155,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70217,7 +70217,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70271,7 +70271,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70333,7 +70333,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70395,7 +70395,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70457,7 +70457,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70511,7 +70511,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70565,7 +70565,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70619,7 +70619,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70673,7 +70673,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70735,7 +70735,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70793,7 +70793,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70855,7 +70855,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70913,7 +70913,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -70975,7 +70975,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71029,7 +71029,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71091,7 +71091,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71149,7 +71149,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71211,7 +71211,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71269,7 +71269,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71333,7 +71333,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71395,7 +71395,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71459,7 +71459,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71517,7 +71517,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71571,7 +71571,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71625,7 +71625,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71687,7 +71687,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71745,7 +71745,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71807,7 +71807,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71865,7 +71865,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -71927,7 +71927,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72607,7 +72607,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72661,7 +72661,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72715,7 +72715,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72773,7 +72773,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72821,7 +72821,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72869,7 +72869,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72917,7 +72917,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -72965,7 +72965,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73013,7 +73013,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73061,7 +73061,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73109,7 +73109,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73157,7 +73157,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73205,7 +73205,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73253,7 +73253,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73315,7 +73315,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73377,7 +73377,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73439,7 +73439,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73493,7 +73493,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73555,7 +73555,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73617,7 +73617,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73671,7 +73671,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73733,7 +73733,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73795,7 +73795,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73849,7 +73849,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73911,7 +73911,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -73973,7 +73973,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74035,7 +74035,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74089,7 +74089,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74143,7 +74143,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74197,7 +74197,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74251,7 +74251,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74305,7 +74305,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74359,7 +74359,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74421,7 +74421,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74469,7 +74469,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74517,7 +74517,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74565,7 +74565,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -74613,7 +74613,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77622,7 +77622,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77676,7 +77676,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77732,7 +77732,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77790,7 +77790,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77838,7 +77838,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77886,7 +77886,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77934,7 +77934,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -77982,7 +77982,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78030,7 +78030,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78078,7 +78078,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78140,7 +78140,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78198,7 +78198,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78260,7 +78260,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78318,7 +78318,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78380,7 +78380,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78442,7 +78442,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78500,7 +78500,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78562,7 +78562,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78620,7 +78620,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78682,7 +78682,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78740,7 +78740,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78802,7 +78802,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78860,7 +78860,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78922,7 +78922,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -78984,7 +78984,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -79647,7 +79647,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -79701,7 +79701,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -79755,7 +79755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -79813,7 +79813,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -79861,7 +79861,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -79909,7 +79909,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -79957,7 +79957,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80005,7 +80005,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80053,7 +80053,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80115,7 +80115,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80177,7 +80177,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80239,7 +80239,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80297,7 +80297,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80359,7 +80359,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80421,7 +80421,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80479,7 +80479,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80541,7 +80541,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80599,7 +80599,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80661,7 +80661,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80723,7 +80723,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80785,7 +80785,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80847,7 +80847,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80909,7 +80909,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -80971,7 +80971,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81025,7 +81025,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81087,7 +81087,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81149,7 +81149,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81211,7 +81211,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81271,7 +81271,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81333,7 +81333,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81395,7 +81395,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81457,7 +81457,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81519,7 +81519,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81577,7 +81577,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81639,7 +81639,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81697,7 +81697,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81759,7 +81759,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81821,7 +81821,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81869,7 +81869,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -81931,7 +81931,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82235,7 +82235,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82289,7 +82289,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82343,7 +82343,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82397,7 +82397,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82455,7 +82455,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82503,7 +82503,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82551,7 +82551,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82599,7 +82599,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82647,7 +82647,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82709,7 +82709,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82771,7 +82771,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82833,7 +82833,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82891,7 +82891,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -82953,7 +82953,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83007,7 +83007,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83069,7 +83069,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83127,7 +83127,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83189,7 +83189,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83251,7 +83251,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83313,7 +83313,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83371,7 +83371,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83433,7 +83433,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83491,7 +83491,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83553,7 +83553,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83611,7 +83611,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83673,7 +83673,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -83977,7 +83977,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84031,7 +84031,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84085,7 +84085,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84139,7 +84139,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84193,7 +84193,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84247,7 +84247,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84305,7 +84305,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84353,7 +84353,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84401,7 +84401,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84449,7 +84449,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84497,7 +84497,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84545,7 +84545,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84593,7 +84593,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84641,7 +84641,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84691,7 +84691,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84739,7 +84739,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84787,7 +84787,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84835,7 +84835,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84883,7 +84883,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84945,7 +84945,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -84999,7 +84999,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85061,7 +85061,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85109,7 +85109,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85171,7 +85171,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85233,7 +85233,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85295,7 +85295,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85357,7 +85357,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85419,7 +85419,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85481,7 +85481,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85539,7 +85539,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85601,7 +85601,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85663,7 +85663,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85725,7 +85725,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85787,7 +85787,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85841,7 +85841,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85903,7 +85903,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -85957,7 +85957,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86011,7 +86011,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86073,7 +86073,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86131,7 +86131,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86193,7 +86193,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86497,7 +86497,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86551,7 +86551,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86605,7 +86605,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86659,7 +86659,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86713,7 +86713,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86767,7 +86767,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86821,7 +86821,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86879,7 +86879,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86927,7 +86927,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -86975,7 +86975,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87023,7 +87023,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87071,7 +87071,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87119,7 +87119,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87167,7 +87167,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87215,7 +87215,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87263,7 +87263,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87325,7 +87325,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87383,7 +87383,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87445,7 +87445,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87503,7 +87503,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87565,7 +87565,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87623,7 +87623,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87677,7 +87677,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87739,7 +87739,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87801,7 +87801,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87859,7 +87859,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87921,7 +87921,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -87979,7 +87979,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88041,7 +88041,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88099,7 +88099,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88161,7 +88161,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88225,7 +88225,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88283,7 +88283,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88820,7 +88820,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88874,7 +88874,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88928,7 +88928,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -88986,7 +88986,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89034,7 +89034,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89082,7 +89082,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89130,7 +89130,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89178,7 +89178,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89226,7 +89226,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89288,7 +89288,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89680,7 +89680,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89734,7 +89734,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89788,7 +89788,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89846,7 +89846,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89894,7 +89894,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89942,7 +89942,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -89990,7 +89990,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90052,7 +90052,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90114,7 +90114,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90176,7 +90176,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90480,7 +90480,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90534,7 +90534,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90588,7 +90588,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90646,7 +90646,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90694,7 +90694,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90742,7 +90742,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90790,7 +90790,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90838,7 +90838,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90900,7 +90900,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -90962,7 +90962,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91020,7 +91020,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91082,7 +91082,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91144,7 +91144,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91559,7 +91559,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91613,7 +91613,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91667,7 +91667,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91725,7 +91725,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91773,7 +91773,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91821,7 +91821,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91869,7 +91869,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91917,7 +91917,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -91965,7 +91965,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92013,7 +92013,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92061,7 +92061,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92109,7 +92109,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92157,7 +92157,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92219,7 +92219,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92281,7 +92281,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92343,7 +92343,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92405,7 +92405,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92467,7 +92467,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92521,7 +92521,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92583,7 +92583,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92645,7 +92645,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -92707,7 +92707,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93011,7 +93011,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93065,7 +93065,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93119,7 +93119,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93177,7 +93177,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93225,7 +93225,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93273,7 +93273,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93321,7 +93321,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93369,7 +93369,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93417,7 +93417,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93465,7 +93465,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93513,7 +93513,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93561,7 +93561,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93609,7 +93609,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93671,7 +93671,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93729,7 +93729,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93783,7 +93783,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93845,7 +93845,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93907,7 +93907,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -93965,7 +93965,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94027,7 +94027,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94089,7 +94089,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94151,7 +94151,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94209,7 +94209,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94271,7 +94271,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94335,7 +94335,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94397,7 +94397,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94451,7 +94451,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94513,7 +94513,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94571,7 +94571,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94633,7 +94633,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -94695,7 +94695,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95005,7 +95005,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95059,7 +95059,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95113,7 +95113,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95171,7 +95171,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95219,7 +95219,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95267,7 +95267,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95315,7 +95315,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95369,7 +95369,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95431,7 +95431,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95735,7 +95735,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95789,7 +95789,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95843,7 +95843,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95901,7 +95901,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95949,7 +95949,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -95997,7 +95997,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96045,7 +96045,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96093,7 +96093,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96141,7 +96141,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96189,7 +96189,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96237,7 +96237,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96285,7 +96285,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96333,7 +96333,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96381,7 +96381,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96429,7 +96429,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96477,7 +96477,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96525,7 +96525,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96573,7 +96573,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96635,7 +96635,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96693,7 +96693,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96755,7 +96755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96813,7 +96813,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96877,7 +96877,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96935,7 +96935,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -96999,7 +96999,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97057,7 +97057,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97121,7 +97121,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97179,7 +97179,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97243,7 +97243,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97301,7 +97301,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97365,7 +97365,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97423,7 +97423,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97487,7 +97487,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97545,7 +97545,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97609,7 +97609,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97667,7 +97667,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97731,7 +97731,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97789,7 +97789,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97853,7 +97853,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97911,7 +97911,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -97975,7 +97975,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98033,7 +98033,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98097,7 +98097,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98155,7 +98155,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98219,7 +98219,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98279,7 +98279,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98343,7 +98343,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98401,7 +98401,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98465,7 +98465,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98523,7 +98523,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98587,7 +98587,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98645,7 +98645,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98707,7 +98707,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98765,7 +98765,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98813,7 +98813,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98861,7 +98861,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98909,7 +98909,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -98957,7 +98957,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99005,7 +99005,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99053,7 +99053,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99361,7 +99361,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99415,7 +99415,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99469,7 +99469,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99527,7 +99527,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99572,7 +99572,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99866,7 +99866,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99920,7 +99920,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -99974,7 +99974,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100032,7 +100032,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100080,7 +100080,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100128,7 +100128,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100176,7 +100176,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100224,7 +100224,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100272,7 +100272,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100320,7 +100320,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100368,7 +100368,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100416,7 +100416,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100464,7 +100464,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100512,7 +100512,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100560,7 +100560,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100608,7 +100608,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100656,7 +100656,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100718,7 +100718,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100776,7 +100776,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100838,7 +100838,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100896,7 +100896,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -100958,7 +100958,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101016,7 +101016,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101078,7 +101078,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101136,7 +101136,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101198,7 +101198,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101252,7 +101252,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101314,7 +101314,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101372,7 +101372,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101434,7 +101434,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101740,7 +101740,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101794,7 +101794,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101848,7 +101848,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101906,7 +101906,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -101954,7 +101954,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102002,7 +102002,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102050,7 +102050,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102098,7 +102098,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102146,7 +102146,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102194,7 +102194,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102242,7 +102242,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102290,7 +102290,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102338,7 +102338,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102386,7 +102386,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102434,7 +102434,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102488,7 +102488,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102550,7 +102550,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102598,7 +102598,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102646,7 +102646,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102694,7 +102694,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102742,7 +102742,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102790,7 +102790,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102838,7 +102838,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102900,7 +102900,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -102962,7 +102962,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103020,7 +103020,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103082,7 +103082,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103386,7 +103386,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103440,7 +103440,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103494,7 +103494,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103552,7 +103552,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103600,7 +103600,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103648,7 +103648,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103696,7 +103696,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103744,7 +103744,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103792,7 +103792,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103840,7 +103840,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103888,7 +103888,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103936,7 +103936,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -103984,7 +103984,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104032,7 +104032,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104080,7 +104080,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104142,7 +104142,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104204,7 +104204,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104258,7 +104258,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104320,7 +104320,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104382,7 +104382,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104444,7 +104444,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104506,7 +104506,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104568,7 +104568,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104630,7 +104630,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104688,7 +104688,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104750,7 +104750,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104812,7 +104812,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104868,7 +104868,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104930,7 +104930,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -104992,7 +104992,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105054,7 +105054,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105108,7 +105108,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105170,7 +105170,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105228,7 +105228,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105276,7 +105276,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105338,7 +105338,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105400,7 +105400,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105458,7 +105458,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105520,7 +105520,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105582,7 +105582,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105644,7 +105644,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105706,7 +105706,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105768,7 +105768,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105826,7 +105826,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105874,7 +105874,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105922,7 +105922,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -105970,7 +105970,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106264,7 +106264,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106318,7 +106318,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106372,7 +106372,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106426,7 +106426,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106480,7 +106480,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106534,7 +106534,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106588,7 +106588,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106642,7 +106642,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106696,7 +106696,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106750,7 +106750,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106808,7 +106808,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106856,7 +106856,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106904,7 +106904,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -106952,7 +106952,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107000,7 +107000,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107048,7 +107048,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107096,7 +107096,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107144,7 +107144,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107206,7 +107206,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107268,7 +107268,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107326,7 +107326,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107374,7 +107374,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107436,7 +107436,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107498,7 +107498,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107556,7 +107556,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107604,7 +107604,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107666,7 +107666,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107728,7 +107728,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107786,7 +107786,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107848,7 +107848,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107910,7 +107910,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -107972,7 +107972,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108030,7 +108030,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108092,7 +108092,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108154,7 +108154,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108216,7 +108216,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108278,7 +108278,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108340,7 +108340,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108404,7 +108404,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108466,7 +108466,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108528,7 +108528,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108590,7 +108590,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108652,7 +108652,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108714,7 +108714,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108768,7 +108768,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108830,7 +108830,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108892,7 +108892,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -108954,7 +108954,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109012,7 +109012,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109074,7 +109074,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109132,7 +109132,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109194,7 +109194,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109256,7 +109256,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109318,7 +109318,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109380,7 +109380,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109688,7 +109688,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109742,7 +109742,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109796,7 +109796,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109854,7 +109854,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109902,7 +109902,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109950,7 +109950,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -109998,7 +109998,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110046,7 +110046,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110094,7 +110094,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110142,7 +110142,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110190,7 +110190,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110238,7 +110238,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110286,7 +110286,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110334,7 +110334,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110382,7 +110382,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110444,7 +110444,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110502,7 +110502,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110564,7 +110564,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110626,7 +110626,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110688,7 +110688,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110750,7 +110750,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110808,7 +110808,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110870,7 +110870,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110932,7 +110932,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -110990,7 +110990,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -111052,7 +111052,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -111114,7 +111114,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -111172,7 +111172,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -114772,7 +114772,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -114820,7 +114820,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -114868,7 +114868,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -114930,7 +114930,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115449,7 +115449,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115503,7 +115503,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115557,7 +115557,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115611,7 +115611,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115665,7 +115665,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115721,7 +115721,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115775,7 +115775,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115829,7 +115829,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115887,7 +115887,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115935,7 +115935,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -115983,7 +115983,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116031,7 +116031,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116079,7 +116079,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116127,7 +116127,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116175,7 +116175,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116223,7 +116223,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116271,7 +116271,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116319,7 +116319,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116367,7 +116367,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116415,7 +116415,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116463,7 +116463,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116511,7 +116511,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116559,7 +116559,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116621,7 +116621,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116679,7 +116679,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116741,7 +116741,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116803,7 +116803,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116865,7 +116865,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116919,7 +116919,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -116981,7 +116981,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117039,7 +117039,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117093,7 +117093,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117155,7 +117155,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117217,7 +117217,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117271,7 +117271,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117325,7 +117325,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117387,7 +117387,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117445,7 +117445,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117507,7 +117507,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117565,7 +117565,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117627,7 +117627,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117689,7 +117689,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117747,7 +117747,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117809,7 +117809,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117871,7 +117871,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117933,7 +117933,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -117995,7 +117995,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118057,7 +118057,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118115,7 +118115,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118177,7 +118177,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118235,7 +118235,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118297,7 +118297,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118359,7 +118359,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118421,7 +118421,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118479,7 +118479,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118541,7 +118541,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118603,7 +118603,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118661,7 +118661,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -118723,7 +118723,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119027,7 +119027,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119081,7 +119081,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119135,7 +119135,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119189,7 +119189,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119245,7 +119245,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119299,7 +119299,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119357,7 +119357,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119405,7 +119405,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119453,7 +119453,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119501,7 +119501,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119549,7 +119549,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119597,7 +119597,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119645,7 +119645,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119693,7 +119693,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119741,7 +119741,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119805,7 +119805,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119867,7 +119867,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119929,7 +119929,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -119987,7 +119987,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120049,7 +120049,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120107,7 +120107,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120169,7 +120169,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120227,7 +120227,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120289,7 +120289,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120347,7 +120347,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120409,7 +120409,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120467,7 +120467,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120529,7 +120529,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120587,7 +120587,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120649,7 +120649,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120707,7 +120707,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120769,7 +120769,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120831,7 +120831,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120889,7 +120889,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -120951,7 +120951,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121501,7 +121501,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121555,7 +121555,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121609,7 +121609,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121663,7 +121663,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121721,7 +121721,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121769,7 +121769,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121817,7 +121817,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121865,7 +121865,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121913,7 +121913,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -121961,7 +121961,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122023,7 +122023,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122085,7 +122085,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122147,7 +122147,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122205,7 +122205,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122267,7 +122267,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122329,7 +122329,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122391,7 +122391,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122701,7 +122701,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122755,7 +122755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122809,7 +122809,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122867,7 +122867,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122915,7 +122915,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -122963,7 +122963,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123011,7 +123011,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123059,7 +123059,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123107,7 +123107,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123155,7 +123155,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123203,7 +123203,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123251,7 +123251,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123299,7 +123299,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123347,7 +123347,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123395,7 +123395,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123443,7 +123443,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123507,7 +123507,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123569,7 +123569,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123631,7 +123631,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123693,7 +123693,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123755,7 +123755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123817,7 +123817,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123879,7 +123879,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -123941,7 +123941,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124003,7 +124003,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124065,7 +124065,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124123,7 +124123,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124185,7 +124185,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124239,7 +124239,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124547,7 +124547,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124601,7 +124601,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124655,7 +124655,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124709,7 +124709,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124763,7 +124763,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124821,7 +124821,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124869,7 +124869,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124917,7 +124917,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -124965,7 +124965,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125013,7 +125013,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125061,7 +125061,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125109,7 +125109,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125157,7 +125157,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125205,7 +125205,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125253,7 +125253,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125301,7 +125301,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125349,7 +125349,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125413,7 +125413,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125467,7 +125467,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125521,7 +125521,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125575,7 +125575,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125639,7 +125639,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125703,7 +125703,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125757,7 +125757,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125821,7 +125821,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125883,7 +125883,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -125945,7 +125945,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126009,7 +126009,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126063,7 +126063,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126125,7 +126125,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126179,7 +126179,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126241,7 +126241,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126299,7 +126299,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126361,7 +126361,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126419,7 +126419,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126481,7 +126481,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126539,7 +126539,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126601,7 +126601,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126663,7 +126663,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126725,7 +126725,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126783,7 +126783,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126845,7 +126845,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126907,7 +126907,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -126965,7 +126965,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127027,7 +127027,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127620,7 +127620,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127674,7 +127674,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127728,7 +127728,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127786,7 +127786,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127834,7 +127834,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127882,7 +127882,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127930,7 +127930,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -127978,7 +127978,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128026,7 +128026,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128074,7 +128074,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128122,7 +128122,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128170,7 +128170,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128234,7 +128234,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128296,7 +128296,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128354,7 +128354,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128416,7 +128416,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128478,7 +128478,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128540,7 +128540,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128602,7 +128602,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128664,7 +128664,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128726,7 +128726,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128788,7 +128788,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128850,7 +128850,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128912,7 +128912,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -128974,7 +128974,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129278,7 +129278,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129332,7 +129332,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129388,7 +129388,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129446,7 +129446,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129494,7 +129494,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129542,7 +129542,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129590,7 +129590,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129638,7 +129638,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129686,7 +129686,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129734,7 +129734,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129782,7 +129782,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129830,7 +129830,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129878,7 +129878,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129926,7 +129926,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -129974,7 +129974,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130022,7 +130022,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130070,7 +130070,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130118,7 +130118,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130166,7 +130166,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130214,7 +130214,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130278,7 +130278,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130340,7 +130340,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130402,7 +130402,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130464,7 +130464,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130526,7 +130526,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130580,7 +130580,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130642,7 +130642,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130690,7 +130690,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130738,7 +130738,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130786,7 +130786,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130848,7 +130848,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130910,7 +130910,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -130972,7 +130972,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131034,7 +131034,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131096,7 +131096,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131158,7 +131158,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131220,7 +131220,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131282,7 +131282,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131875,7 +131875,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131929,7 +131929,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -131983,7 +131983,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132037,7 +132037,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132091,7 +132091,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132145,7 +132145,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132203,7 +132203,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132251,7 +132251,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132299,7 +132299,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132347,7 +132347,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132395,7 +132395,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132443,7 +132443,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132491,7 +132491,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132539,7 +132539,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132587,7 +132587,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132637,7 +132637,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132685,7 +132685,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132733,7 +132733,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132781,7 +132781,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132845,7 +132845,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132909,7 +132909,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -132973,7 +132973,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133035,7 +133035,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133093,7 +133093,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133155,7 +133155,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133213,7 +133213,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133275,7 +133275,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133333,7 +133333,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133395,7 +133395,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133453,7 +133453,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133515,7 +133515,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133573,7 +133573,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133635,7 +133635,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133693,7 +133693,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133755,7 +133755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133813,7 +133813,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133875,7 +133875,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133937,7 +133937,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -133995,7 +133995,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134057,7 +134057,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134115,7 +134115,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134177,7 +134177,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134481,7 +134481,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134535,7 +134535,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134589,7 +134589,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134643,7 +134643,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134701,7 +134701,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134749,7 +134749,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134797,7 +134797,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134845,7 +134845,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134893,7 +134893,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134941,7 +134941,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -134989,7 +134989,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135037,7 +135037,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135085,7 +135085,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135133,7 +135133,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135181,7 +135181,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135229,7 +135229,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135277,7 +135277,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135339,7 +135339,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135401,7 +135401,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135463,7 +135463,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135521,7 +135521,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135583,7 +135583,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135645,7 +135645,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135707,7 +135707,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135761,7 +135761,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135823,7 +135823,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135885,7 +135885,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -135947,7 +135947,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136005,7 +136005,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136067,7 +136067,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136129,7 +136129,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136189,7 +136189,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136251,7 +136251,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136309,7 +136309,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136363,7 +136363,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136671,7 +136671,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136725,7 +136725,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136779,7 +136779,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136833,7 +136833,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136891,7 +136891,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136939,7 +136939,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -136987,7 +136987,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137035,7 +137035,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137083,7 +137083,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137131,7 +137131,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137179,7 +137179,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137227,7 +137227,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137275,7 +137275,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137323,7 +137323,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137385,7 +137385,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137447,7 +137447,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137509,7 +137509,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137571,7 +137571,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137633,7 +137633,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137695,7 +137695,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137757,7 +137757,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137819,7 +137819,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137881,7 +137881,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -137943,7 +137943,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -138005,7 +138005,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -138818,7 +138818,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -138872,7 +138872,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -138926,7 +138926,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -138980,7 +138980,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139034,7 +139034,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139088,7 +139088,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139146,7 +139146,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139194,7 +139194,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139242,7 +139242,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139290,7 +139290,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139338,7 +139338,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139388,7 +139388,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139436,7 +139436,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139484,7 +139484,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139532,7 +139532,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139580,7 +139580,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139628,7 +139628,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139676,7 +139676,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139724,7 +139724,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139772,7 +139772,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139820,7 +139820,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139868,7 +139868,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139916,7 +139916,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -139964,7 +139964,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140012,7 +140012,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140074,7 +140074,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140128,7 +140128,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140190,7 +140190,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140248,7 +140248,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140302,7 +140302,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140356,7 +140356,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140418,7 +140418,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140480,7 +140480,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140542,7 +140542,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140604,7 +140604,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140666,7 +140666,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140728,7 +140728,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140790,7 +140790,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140848,7 +140848,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140910,7 +140910,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -140972,7 +140972,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141280,7 +141280,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141334,7 +141334,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141388,7 +141388,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141442,7 +141442,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141496,7 +141496,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141550,7 +141550,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141608,7 +141608,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141656,7 +141656,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141704,7 +141704,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141752,7 +141752,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141800,7 +141800,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141848,7 +141848,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141910,7 +141910,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -141972,7 +141972,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142276,7 +142276,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142330,7 +142330,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142384,7 +142384,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142438,7 +142438,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142492,7 +142492,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142546,7 +142546,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142604,7 +142604,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142652,7 +142652,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142702,7 +142702,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142750,7 +142750,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142798,7 +142798,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142846,7 +142846,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142894,7 +142894,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142942,7 +142942,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -142990,7 +142990,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143038,7 +143038,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143086,7 +143086,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143148,7 +143148,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143210,7 +143210,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143272,7 +143272,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143330,7 +143330,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143392,7 +143392,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143450,7 +143450,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143512,7 +143512,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143570,7 +143570,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143624,7 +143624,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143686,7 +143686,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143744,7 +143744,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143798,7 +143798,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143860,7 +143860,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143918,7 +143918,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -143980,7 +143980,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144038,7 +144038,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144100,7 +144100,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144158,7 +144158,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144220,7 +144220,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144524,7 +144524,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144578,7 +144578,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144632,7 +144632,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144686,7 +144686,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144744,7 +144744,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144792,7 +144792,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144840,7 +144840,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144888,7 +144888,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144936,7 +144936,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -144984,7 +144984,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145032,7 +145032,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145094,7 +145094,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145156,7 +145156,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145218,7 +145218,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145276,7 +145276,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145338,7 +145338,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145400,7 +145400,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145462,7 +145462,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145520,7 +145520,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145582,7 +145582,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145640,7 +145640,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145694,7 +145694,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -145756,7 +145756,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146387,7 +146387,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146441,7 +146441,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146495,7 +146495,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146549,7 +146549,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146603,7 +146603,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146661,7 +146661,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146709,7 +146709,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146757,7 +146757,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146805,7 +146805,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146853,7 +146853,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146901,7 +146901,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146949,7 +146949,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -146997,7 +146997,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147045,7 +147045,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147093,7 +147093,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147141,7 +147141,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147189,7 +147189,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147237,7 +147237,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147285,7 +147285,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147333,7 +147333,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147381,7 +147381,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147435,7 +147435,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147499,7 +147499,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147563,7 +147563,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147627,7 +147627,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147691,7 +147691,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147755,7 +147755,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147809,7 +147809,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147863,7 +147863,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147925,7 +147925,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -147987,7 +147987,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148045,7 +148045,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148107,7 +148107,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148169,7 +148169,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148231,7 +148231,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148293,7 +148293,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148355,7 +148355,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148417,7 +148417,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148479,7 +148479,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148527,7 +148527,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148589,7 +148589,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148651,7 +148651,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148713,7 +148713,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148775,7 +148775,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148837,7 +148837,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148891,7 +148891,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -148953,7 +148953,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149011,7 +149011,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149073,7 +149073,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149135,7 +149135,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149197,7 +149197,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149259,7 +149259,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149569,7 +149569,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149623,7 +149623,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149677,7 +149677,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149731,7 +149731,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149789,7 +149789,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149837,7 +149837,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149885,7 +149885,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149933,7 +149933,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -149981,7 +149981,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150043,7 +150043,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150105,7 +150105,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150163,7 +150163,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150225,7 +150225,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150576,7 +150576,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150630,7 +150630,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150684,7 +150684,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150738,7 +150738,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150792,7 +150792,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150846,7 +150846,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150900,7 +150900,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -150954,7 +150954,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151012,7 +151012,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151060,7 +151060,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151108,7 +151108,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151156,7 +151156,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151204,7 +151204,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151252,7 +151252,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151300,7 +151300,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151348,7 +151348,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151396,7 +151396,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151444,7 +151444,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151492,7 +151492,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151540,7 +151540,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151588,7 +151588,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151636,7 +151636,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151684,7 +151684,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151732,7 +151732,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151780,7 +151780,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151828,7 +151828,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151876,7 +151876,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151924,7 +151924,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -151972,7 +151972,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152020,7 +152020,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152068,7 +152068,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152116,7 +152116,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152164,7 +152164,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152212,7 +152212,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152260,7 +152260,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152322,7 +152322,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152384,7 +152384,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152448,7 +152448,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152506,7 +152506,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152570,7 +152570,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152628,7 +152628,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152690,7 +152690,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152754,7 +152754,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152814,7 +152814,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152878,7 +152878,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -152936,7 +152936,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153000,7 +153000,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153058,7 +153058,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153122,7 +153122,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153180,7 +153180,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153244,7 +153244,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153302,7 +153302,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153366,7 +153366,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153424,7 +153424,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153488,7 +153488,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153546,7 +153546,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153610,7 +153610,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153668,7 +153668,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -153732,7 +153732,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157015,7 +157015,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157069,7 +157069,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157123,7 +157123,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.line-comment",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157177,7 +157177,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.pep257",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157235,7 +157235,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157283,7 +157283,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157331,7 +157331,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157379,7 +157379,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157441,7 +157441,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157503,7 +157503,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157551,7 +157551,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157599,7 +157599,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",
@@ -157661,7 +157661,7 @@ export default defineMsdmdCollectionV2({
       "convention": {
         "dialect": "python",
         "namespace": "python.source-metadata",
-        "version": "Python 3.12"
+        "version": "Python 3.13"
       },
       "extraction": {
         "configuration_sha256": "45ea84c96bf193e05d67adb298ecc098b45c05a9e59f0851e9b007638a16eef3",

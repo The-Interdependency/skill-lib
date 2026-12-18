@@ -55,6 +55,32 @@ work start  -> reevaluate triggers -> load applicable contracts -> act
 missing authority -> hmmm, not invention or user repetition
 ```
 
+## Fidelity under tension — operational mnemonic
+
+**Anchor. Challenge. Carry. Couple. Verify.**
+
+These are concurrent vectors of PRE_EMIT_KERNEL, not a replacement kernel or
+a sequence of permissions. Recognize the stimulus; execute its corrective
+action while preserving the other relations.
+
+| Vector | Stimulus | Action | Counterforce |
+|---|---|---|---|
+| Anchor | Context loss, changed pressure, new critique | Recover the exact undertaking and owning specification | Refuse objective substitution |
+| Challenge | A claim, implementation or proposed replacement | Identify what could distinguish fidelity from mere agreement; exercise the distinguishing case | Neither comply blindly nor invent an obstruction |
+| Carry | A new capability or architectural revision | Retain the functioning constituent, its relations, and observable capability | No silent removal or weaker substitute |
+| Couple | Constituent capabilities meet | Apply the declared relation inside their shared construction before measuring | No external score, label or vote masquerading as composition |
+| Verify | A completion or regression claim | Inspect actual execution; challenge it with a distinction the prior route could not preserve; compare retained behavior against the exact baseline | No credit from intent, documentation, CI status or a different task |
+
+A vector cannot cancel a required vector. If a replacement cannot preserve
+the prior capability, keep the original operational path and name the
+unresolved transition. If a coupling law is absent, retain the distinguishable
+operands without inventing the law; do not label an observational union as
+constitutive coupling. Put the short action cue at the affected code boundary
+where it changes execution, not as decorative repetition. Evidence must name
+what ran, what failed, and what remains unknown. Apply the construction-
+performance invariant locally; no new receipt or permanent testing requirement
+is introduced.
+
 ## Resource-run invariant — binding
 
 Read [`RESOURCE_RUN_INVARIANT.md`](RESOURCE_RUN_INVARIANT.md) before any

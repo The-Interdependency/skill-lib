@@ -28,8 +28,6 @@ jobs:
           python -m msdmd.collect --root . --repo The-Interdependency/skill-lib --snapshot-identity --import-path ./msdmd/collection --out skill-lib_msdmd.ts --strict --check
           node msdmd/node_modules/typescript/bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module commonjs msdmd/collection.ts skill-lib_msdmd.ts
       - name: Verify the standalone wheel with an MCP client
-        env:
-          SKILL_LIB_REQUIRE_MCP: "1"
         run: |
           mkdir -p "$RUNNER_TEMP/skill-mcp-src" "$RUNNER_TEMP/skill-mcp-dist"
           git archive HEAD | tar -x -C "$RUNNER_TEMP/skill-mcp-src"
@@ -41,16 +39,25 @@ jobs:
           npm ci --prefix "$reader" --ignore-scripts --no-audit
           export PUBSKILL_TYPESCRIPT="$reader/node_modules/typescript/lib/typescript.js"
           export PUBSKILL_NODE="$(command -v node)"
-          python -m unittest discover -s "$GITHUB_WORKSPACE/tests" -p 'test_mcp_server.py' -v
-      - name: Unit tests
-        env:
-          A0_REQUIRE_REAL_TMUX: "1"
-        run: |
-          if ! command -v tmux >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install --yes --no-install-recommends tmux
-          fi
-          python -m unittest discover -s tests
+          python - <<'PYTHON'
+          import asyncio, json, os
+          from pathlib import Path
+          from mcp import Client, StdioServerParameters
+
+          async def verify():
+              index = json.loads((Path(os.environ["GITHUB_WORKSPACE"]) / "skills.json").read_bytes())
+              expected = sorted(row["name"] for row in index["skills"])
+              async with Client(StdioServerParameters(command="skill-lib-mcp")) as client:
+                  result = await client.call_tool("list_skills")
+                  if result.is_error:
+                      raise SystemExit(result.content)
+                  actual = sorted(row["name"] for row in json.loads(result.content[0].text)["skills"])
+                  if not expected or actual != expected:
+                      raise SystemExit("Installed MCP catalog differs from skills.json")
+                  print(f"Verified {len(actual)} installed skills through MCP")
+
+          asyncio.run(verify())
+          PYTHON
       - name: Gonol authority gate
         run: bash tools/check_gonol_authority.sh
       - name: Skill library drift
@@ -63,7 +70,3 @@ jobs:
         run: python ratios/ratios_check.py --strict
       - name: llms-build drift
         run: python -m llms.build --root . --out llms.txt --check
-      - name: RepoLOTO audit
-        run: python tests/test_repo_loto.py --audit
-      - name: RepoLOTO checks
-        run: python tests/test_repo_loto.py

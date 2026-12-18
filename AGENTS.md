@@ -172,5 +172,6 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
 - [`ORG_DISTRIBUTION.md`](ORG_DISTRIBUTION.md) — target repos, `.agents/skills/` install rule, propagation workflow.
 - [`RESOURCE_RUN_INVARIANT.md`](RESOURCE_RUN_INVARIANT.md) — binding preflight-and-finish compute doctrine.
 - [`CONSTRUCTION_PERFORMANCE_INVARIANT.md`](CONSTRUCTION_PERFORMANCE_INVARIANT.md) — binding rule that claimed functions are performed by declared constructions, not external mechanisms.
+- [`AXIOMS_OF_CONDUCT.md`](AXIOMS_OF_CONDUCT.md) — compressed derived copy of the Axioms of Conduct v0.3.0; load it at every agent instantiation. Canonical: [metapat `CONDUCT.md`](https://github.com/The-Interdependency/metapat/blob/main/CONDUCT.md).
 - [`skills.json`](skills.json) — machine-readable skill index; [`llms.txt`](llms.txt) — generated root LLM instructions.
 - [`tools/README.md`](tools/README.md), [`tools/WORK.md`](tools/WORK.md), [`tools/A0-VAULT.md`](tools/A0-VAULT.md) — helper CLIs, `ai.sh`/`work.sh`/`install_ai.sh`, OpenBao vault setup.

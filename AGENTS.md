@@ -4,6 +4,10 @@ description: |
   This file is the agent-facing entry point. The human-facing entry point is
   README.md. If you are an agent operating inside this repo, read on.
 
+## Pre-emit kernel — binding, first consume
+
+Read [`PRE_EMIT_KERNEL.md`](PRE_EMIT_KERNEL.md) before any other content in this file or any skill. It is the first thing an agent consumes. The kernel is repeated three times inside that file. Non-mutating pass fails G4. Apply the gates to every draft before emission.
+
 # You are an agent in The-Interdependency/skill-lib
 
 This repository is the canonical home for the organization's reusable agent
@@ -163,6 +167,7 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
 
 ## Pointers
 
+- [`PRE_EMIT_KERNEL.md`](PRE_EMIT_KERNEL.md) — binding pre-emit kernel, repeated thrice, first consume.
 - [`README.md`](README.md) — human overview, skill table, Codex plugin install, launchers, `msdmd` block syntax.
 - [`ORG_DISTRIBUTION.md`](ORG_DISTRIBUTION.md) — target repos, `.agents/skills/` install rule, propagation workflow.
 - [`RESOURCE_RUN_INVARIANT.md`](RESOURCE_RUN_INVARIANT.md) — binding preflight-and-finish compute doctrine.

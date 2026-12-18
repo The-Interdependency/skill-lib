@@ -127,7 +127,8 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
   `meta-module-build` (module build contracts), `risk-boundary-build` (effect &
   trust boundaries), `ratios` (`loc_comments`, `imports_exports`, `calls_definitions`),
   `manifest` (living spec in `CLAUDE.md`), `llms-build` (`llms.txt`),
-  `typed-meta-frontend` (metadata-driven TypeScript UI).
+  `typed-meta-frontend` (metadata-driven TypeScript UI),
+  `constructive-frontend-assembly` (executable capability composition and continuity).
 - **Canon, prose & elicitation**: `canon` (org doctrine vs local practice),
   `domain-claims` (domain-qualified terms before canon/provenance),
   `meta` (consult current METAPAT for consequential conceptual distinctions),

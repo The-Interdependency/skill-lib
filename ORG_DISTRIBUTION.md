@@ -45,6 +45,7 @@ dependency graphs fail; unrelated unvendored skills remain outside the subset.
 * `manifest/` — living-spec generation
 * `llms-build/` — root llms.txt generation from LLMS blocks
 * `typed-meta-frontend/` — TypeScript self-building frontend generation from backend module metadata
+* `constructive-frontend-assembly/` — executable front-end composition, required capability continuity and verified constituent participation
 * `plain-lens/` — plain-language, multi-lens companion views of dense canonical text
 * `thought-lens/` — raw-thought to audience-legible translation with claim-kernel fidelity and back-translation checks
 * `meta/` — consultation router for current METAPAT authority; no frozen doctrine copy
@@ -65,6 +66,7 @@ dependency graphs fail; unrelated unvendored skills remain outside the subset.
 * `action-calibration/` — action sizing doctrine for minimal decisive experiments, maximal coherent programs, prerequisite repair, and immediate containment
 * `wdll/` — executive job selection, state-transition scope, falsifiable completion, and strategic advancement for spawned work
 * `repo-audit-repair/` — evidence-led repository audit, classified findings, authorized repair, and terminal verification
+* `construction-recovery/` — source-bound recovery of declared construction performance after substitutions
 * `github-tests/` — behavioral tests and GitHub CI evidence, exact-revision audits, truthful gates, reproducibility, security, and resource cost
 * `skill-build/` — skill authoring, compliance, and individualized test-suite question workflow
 * `skill-usage/` — evidence-bearing local invocation counts and maturity designations

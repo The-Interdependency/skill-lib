@@ -36,25 +36,25 @@ jobs:
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: '3.12.16'
-      - name: Check out the qualified Stack evaluator
+      - name: Check out native source runtime v3
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: The-Interdependency/stack
-          ref: bd4d1d09b1e8fa0e8d21b620bbc2e98017d5ea88
+          ref: 828f7fe73cd0e0bbf9c77414aa67b4f5a54d0ed2
           path: producers/stack
           persist-credentials: false
       - name: Check out UCHC
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: The-Interdependency/uchc
-          ref: 18d055c690fa4552420ab3732b140486441f907c
+          ref: fbeefb61b353d6d314e4084fe976862880e16b1a
           path: producers/uchc
           persist-credentials: false
       - name: Check out UCNS
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: The-Interdependency/ucns
-          ref: ee8addc0af36f02b64b42cb355734cb72a126ea5
+          ref: f0d9dd4e111b6e15943e65019d084a353bbb8711
           path: producers/ucns
           persist-credentials: false
       - name: Check out EDCM

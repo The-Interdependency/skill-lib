@@ -1,4 +1,4 @@
-# ratios: loc_comments=127:11 imports_exports=11:3 calls_definitions=62:9
+# ratios: loc_comments=128:34 imports_exports=11:3 calls_definitions=62:9
 """Bind an installed skill's declared qualification to independently witnessed behavior.
 
 Run python -m skill_lib.skill_qualification rule-scorer/1 --python-roots
@@ -7,6 +7,30 @@ and operator-configured, pinned checkouts are admitted. The Markdown mapping
 is declarative; it is not a general English compiler. Results are finite
 qualification evidence, not universal proof or native effect instrumentation.
 """
+# === MODULE_BUILD ===
+# id: skill_lib_skill_qualification
+#   module_name: skill_lib.skill_qualification
+#   module_kind: adapter
+#   summary: Bind native geometry and retained Rust lanes to the same packaged skill obligations.
+#   owner: The-Interdependency/skill-lib
+#   public_surface: qualify_skill, bind_markdown
+#   internal_surface: _python_lane, _bind_lane
+#   auth_boundary: none
+#   storage_boundary: read
+#   network_boundary: none
+#   user_data_boundary: read
+#   admin_only: false
+#   tests: hmmm; direct baseline, mutation and receipt rejection evidence accompany publication
+#   rollout: active registered scorer profile consumes exact native publication
+#   rollback: explicit historical API remains separately callable; no implicit fallback
+# === END MODULE_BUILD ===
+# === CONTRACTS ===
+# id: scorer_qualification_lanes_bound
+#   given: packaged scorer and exact Markdown requirement anchors
+#   when: the registered profile runs
+#   then: native geometry and Rust translation independently meet the same obligations and decisive controls before qualification passes
+# === END CONTRACTS ===
+
 from __future__ import annotations
 
 import argparse
@@ -18,7 +42,7 @@ import sys
 from .mcp_assets import SkillAssets
 from .mcp_catalog import SkillCatalog
 from .mcp_data import catalog_root
-from .qualification import _contract, qualify_python_contract
+from .qualification import _contract, qualify_native_contract
 
 PROFILE = "rule-scorer/1"
 SKILL = "action-calibration"
@@ -77,11 +101,11 @@ def bind_markdown(asset, contract, profile):
 
 
 def _python_lane(roots, source, contract):
-    baseline = _run_lane(lambda: qualify_python_contract(roots, source, contract, source_name="identify_rules.py"))
+    baseline = _run_lane(lambda: qualify_native_contract(roots, source, contract, source_name="identify_rules.py"))
     before, after = '"discovery_signatures": len(signatures)', '"discovery_signatures": len(discovery)'
     if source.count(before) != 1:
         raise ValueError("fixed Python signature-count control unavailable")
-    defect = _run_lane(lambda: qualify_python_contract(roots, source.replace(before, after), contract, source_name="identify_rules.py"))
+    defect = _run_lane(lambda: qualify_native_contract(roots, source.replace(before, after), contract, source_name="identify_rules.py"))
     expected = {"distinct-contexts-same-signature": "FAIL", "distinct-signatures": "PASS", "ambiguous-discovery": "PASS"}
     observed = {row["id"]: row["standing"] for row in defect.get("cases", [])}
     control = {"expected": expected, "observed": observed,
@@ -146,7 +170,8 @@ def qualify_skill(profile, python_roots, rust_roots, *, assets=None):
             "lanes": {"python-edcm": python, "native-translation": rust},
             "hmmm": ["Qualification is bounded to the declared scalar JSON profile and selected cases.",
                      "Markdown is explicitly mapped, not interpreted as arbitrary English.",
-                     "Only the interpreted Python lane observes declared process effects."]}
+                     "The native geometry lane observes declared process effects through explicit adapters.",
+                     "Rust compilation is separate compatibility evidence, not geometric runtime evidence."]}
 
 
 def main(argv=None):
@@ -162,4 +187,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
-# ratios: loc_comments=127:11 imports_exports=11:3 calls_definitions=62:9
+# ratios: loc_comments=128:34 imports_exports=11:3 calls_definitions=62:9

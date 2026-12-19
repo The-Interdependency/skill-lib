@@ -36,11 +36,11 @@ jobs:
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: '3.12.16'
-      - name: Check out native source runtime v2
+      - name: Check out native source runtime v3
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: The-Interdependency/stack
-          ref: 85f999ab794b48f513f4bdc247bb58689a72a537
+          ref: 828f7fe73cd0e0bbf9c77414aa67b4f5a54d0ed2
           path: producers/stack
           persist-credentials: false
       - name: Check out UCHC

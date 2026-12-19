@@ -1,4 +1,4 @@
-# ratios: loc_comments=232:43 imports_exports=13:4 calls_definitions=95:10
+# ratios: loc_comments=239:43 imports_exports=13:4 calls_definitions=95:10
 """Check bounded Python programs against separately authored process obligations.
 
 `qualify_python_contract` preserves the historical interpreted API.
@@ -49,12 +49,12 @@ from .mcp_data import catalog_root
 STACK = "bd4d1d09b1e8fa0e8d21b620bbc2e98017d5ea88"
 INSTRUMENT = "research/edcm/python_contracts"
 ASSET = "scripts/identify_rules.py"
-NATIVE_STACK = "85f999ab794b48f513f4bdc247bb58689a72a537"
-NATIVE_EXECUTION = "native-geometry-source-v2"
+NATIVE_STACK = "828f7fe73cd0e0bbf9c77414aa67b4f5a54d0ed2"
+NATIVE_EXECUTION = "native-geometry-source-v3"
 NATIVE_PROFILE = {
-    "source": "stack.native-python-source/2",
-    "values": "stack.native-python-values/2",
-    "reducer": "stack.native-python-reduction/2",
+    "source": "stack.native-python-source/3",
+    "values": "stack.native-python-values/3",
+    "reducer": "stack.native-python-reduction/3",
     "geometry": "uchc.ordinal-halving/1",
     "adapters": "edcm.program-adapters/1",
     "source_encoding": "utf-8-sig",
@@ -62,7 +62,12 @@ NATIVE_PROFILE = {
         "source_scalars": 65536,
         "reduction_steps": 200000,
         "call_depth": 64,
-        "active_reduction_depth": 64
+        "active_reduction_depth": 64,
+        "collection_items": 4096,
+        "scalar_items": 16384,
+        "heap_objects": 4096,
+        "heap_slots": 32768,
+        "constructed_ray_units": 134217728
     },
     "producer_commits": {
         "uchc": "fbeefb61b353d6d314e4084fe976862880e16b1a",
@@ -262,7 +267,8 @@ def _validate_native_profile(report, source_occurrences):
     """Reject missing construction evidence or a substituted source/value/reducer law."""
     if json.dumps(report.get("native_profile"), sort_keys=True) != json.dumps(NATIVE_PROFILE, sort_keys=True):
         raise ValueError("unsupported native construction profile")
-    keys = {"source_occurrences", "source_attachments", "reduction_steps", "heap_objects", "native_state_sha256"}
+    keys = {"source_occurrences", "source_attachments", "reduction_steps", "heap_objects",
+            "heap_slots", "constructed_ray_units", "native_state_sha256"}
     for row in report["cases"]:
         if row["standing"] not in ("PASS", "FAIL"):
             continue
@@ -273,7 +279,8 @@ def _validate_native_profile(report, source_occurrences):
                 or native["source_occurrences"] != source_occurrences
                 or native["source_occurrences"] > NATIVE_PROFILE["limits"]["source_scalars"]
                 or native["reduction_steps"] > NATIVE_PROFILE["limits"]["reduction_steps"]
-                or type(native["heap_objects"]) is not int or native["heap_objects"] < 0
+                or any(type(native[key]) is not int or not 0 <= native[key] <= NATIVE_PROFILE["limits"][key]
+                       for key in ("heap_objects", "heap_slots", "constructed_ray_units"))
                 or not isinstance(native["native_state_sha256"], str)
                 or not re.fullmatch(r"[0-9a-f]{64}", native["native_state_sha256"])):
             raise ValueError(f"incomplete native construction evidence for {row['id']}")
@@ -303,4 +310,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-# ratios: loc_comments=232:43 imports_exports=13:4 calls_definitions=95:10
+# ratios: loc_comments=239:43 imports_exports=13:4 calls_definitions=95:10

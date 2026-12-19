@@ -23,10 +23,10 @@ export default defineMsdmdCollectionV2({
       "OWNERS": 0
     },
     "denominator": {
-      "count": 262,
+      "count": 261,
       "kind": "discovered-files"
     },
-    "excluded_files": 1,
+    "excluded_files": 0,
     "excluded_subtrees": 13,
     "information_availability": "not-evaluated-without-obligation-policy",
     "invalid_files": 0,
@@ -3500,14 +3500,6 @@ export default defineMsdmdCollectionV2({
       ],
       "size": 24873,
       "status": "supported"
-    },
-    {
-      "content_sha256": "1a8f0fef453e61bbb3eb967e1fcbc59cb788ed3c12d0e04d1c7f9615cf185d12",
-      "entry_kind": "file",
-      "file": "msdmd/node_modules",
-      "reader_ids": [],
-      "reason": "symlink-not-followed",
-      "status": "excluded"
     },
     {
       "content_sha256": "2db9091b3fa07d1f91cbd2c23e6d61f51df308f4c5df20c0c799d50b1707c838",
@@ -159201,7 +159193,7 @@ export default defineMsdmdCollectionV2({
     "revision": "snapshot:3c1e75bec1b7b420272fbcbe14bb714abc7cccf3692c10bc35701d19402b9cce",
     "revision_kind": "content-snapshot",
     "scope": "configured in-scope files; excluded subtrees are reported without traversing",
-    "snapshot_complete": false,
-    "snapshot_sha256": "b134d0661f80637613c79165d259b2172e615554420f17a282149271c03317ac"
+    "snapshot_complete": true,
+    "snapshot_sha256": "fabddb9bc2850575a9835834bc9aaba3ecdda1acd40f1d20f2e277cfbb70d00f"
   }
 });

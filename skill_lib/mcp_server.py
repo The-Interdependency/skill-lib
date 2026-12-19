@@ -122,7 +122,7 @@ def create_server(root: Path, *, allowed: list[str] | None = None,
 
         @server.tool(annotations=readonly, structured_output=False)
         def qualify_rule_scorer() -> str:
-            """Evaluate the packaged scorer through its pinned native geometry runtime."""
+            """Evaluate the packaged scorer through pinned native source runtime v2."""
             asset = _catalog_call(assets.read_file, "action-calibration", "scripts/identify_rules.py")
             try:
                 receipt = qualify_scorer(*scorer_roots, asset["text"])

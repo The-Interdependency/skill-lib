@@ -131,7 +131,7 @@ binds three distinct source requirements to independent process cases. MSDMD
 collects that declaration, while the qualification consumes the exact packaged
 Markdown and scorer identities. The stable `python-edcm` receipt lane now uses
 Stack's pinned native source constructor and native value/state reducer, with
-`execution="native-geometry-source-v1"`; the separate translation
+`execution="native-geometry-source-v2"`; the separate translation
 lane retains Stack #157's Rust forge. CPython, Rust and reverse-generated Python independently execute the same
 inputs. The receipt requires exact observations, a targeted failing case for
 each seeded defect, unaffected passing cases and explicit unsupported-source /
@@ -163,7 +163,9 @@ runs the native geometry lane alone. The local `qualify_python_contract` API
 retains its historical interpreted profile and pins for explicit compatibility
 use; it is never an automatic fallback for a refused native construction.
 The native receipt must name the exact source/value/reducer profiles, producer
-revisions and declared process adapters. Geometric qualification is bounded
+revisions and declared process adapters. Version 2 binds both call depth and
+active expression/statement reduction depth to 64. Evaluator refusal cannot
+be overridden by source `finally` handling. Geometric qualification is bounded
 to those constructions and observations; it does not establish unrestricted
 Python execution or arbitrary English compilation.
 

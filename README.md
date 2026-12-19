@@ -107,9 +107,9 @@ For each resolved call the auditor closes and reopens a UCHC ordered tree contai
 
 Add `--scorer-roots STACK UCHC UCNS EDCM` to the server command to expose
 `qualify_rule_scorer` for a visible `action-calibration` skill. The server reads
-the installed scorer by digest. Stack reconstructs it through UCHC, interprets
-its process behavior and uses EDCM to compare it with a separately authored
-expected result. Two discovery IDs with the same predictions must count as one
+the installed scorer by digest. Stack constructs its source and executes the
+admitted syntax over native geometry values and state, then uses EDCM to compare
+process observations with a separately authored expected result. Two discovery IDs with the same predictions must count as one
 signature. The receipt identifies the program, contract, reconstruction and
 failed observations. The [qualification workflow](.github/workflows/scorer-qualification.yml)
 lists the four exact revisions and supported replay runtime.
@@ -129,13 +129,16 @@ observed, and 2 means the evaluation could not establish a result.
 Markdown frontmatter in [rule identification](action-calibration/references/rule-identification.md)
 binds three distinct source requirements to independent process cases. MSDMD
 collects that declaration, while the qualification consumes the exact packaged
-Markdown and scorer identities. The EDCM lane uses the pinned Stack Python
-interpreter; the separate native lane consumes Stack #157's Rust translation
-forge. CPython, Rust and reverse-generated Python independently execute the same
+Markdown and scorer identities. The stable `python-edcm` receipt lane now uses
+Stack's pinned native source constructor and native value/state reducer, with
+`execution="native-geometry-source-v1"`; the separate translation
+lane retains Stack #157's Rust forge. CPython, Rust and reverse-generated Python independently execute the same
 inputs. The receipt requires exact observations, a targeted failing case for
 each seeded defect, unaffected passing cases and explicit unsupported-source /
 input refusals. No arbitrary Markdown interpretation, general language compiler,
 or native effect instrumentation is claimed.
+The Rust lane supplies conventional translation compatibility evidence; the
+native source execution receipt supplies the geometric runtime evidence.
 
 With the seven checkout roots at the exact revisions in
 [the qualification workflow](.github/workflows/scorer-qualification.yml),
@@ -148,15 +151,21 @@ python -m skill_lib.skill_qualification rule-scorer/1 \
   --rust-roots "$RUST_STACK" "$RUST_UCHC" "$RUST_UCNS"
 ```
 
-Use separate producer checkouts for the interpreted and native profiles; their
-UCHC and UCNS revisions differ. The CLI returns 0 for qualified, 1 for failed
+Use separate producer checkouts for the native geometry and Rust translation
+profiles; their UCHC and UCNS revisions differ. The CLI returns 0 for qualified, 1 for failed
 observational/control obligations, and 2 for unavailable or unresolved scope.
 To use the registered profile over MCP, add both `--scorer-roots STACK UCHC UCNS EDCM`
 and `--rust-scorer-roots RUST_STACK RUST_UCHC RUST_UCNS`, then call
 `qualify_skill` with `{"profile":"rule-scorer/1"}`. The tool is absent unless
 both root sets are configured and `action-calibration` is visible. It accepts
-no caller-supplied source, commands, or expected results. The fixed legacy
-`qualify_rule_scorer` remains available for the interpreted lane alone.
+no caller-supplied source, commands, or expected results. `qualify_rule_scorer`
+runs the native geometry lane alone. The local `qualify_python_contract` API
+retains its historical interpreted profile and pins for explicit compatibility
+use; it is never an automatic fallback for a refused native construction.
+The native receipt must name the exact source/value/reducer profiles, producer
+revisions and declared process adapters. Geometric qualification is bounded
+to those constructions and observations; it does not establish unrestricted
+Python execution or arbitrary English compilation.
 
 Add `--enable-obligation-plan` to expose `plan_obligation_tests` for a visible
 `test-build` skill. It accepts a schema-2 collection and optional required-field

@@ -1,11 +1,35 @@
-# ratios: loc_comments=175:18 imports_exports=13:3 calls_definitions=81:7
+# ratios: loc_comments=240:43 imports_exports=13:4 calls_definitions=95:10
 """Check bounded Python programs against separately authored process obligations.
 
-`qualify_python_contract` is a local Python API for consumers with an explicit
-contract. `python -m skill_lib.qualification` runs the fixed packaged scorer.
-The pinned Stack interpreter is the execution authority; the target program
-is not run natively by this module.
+`qualify_python_contract` preserves the historical interpreted API.
+`qualify_native_contract` and the fixed packaged scorer use the pinned Stack
+source-sensitive native geometry runtime. Neither path executes target source
+as a host Python program.
 """
+# === MODULE_BUILD ===
+# id: skill_lib_qualification
+#   module_name: skill_lib.qualification
+#   module_kind: adapter
+#   summary: Keep native qualification explicit while retaining historical interpreted execution.
+#   owner: The-Interdependency/skill-lib
+#   public_surface: qualify_python_contract, qualify_native_contract, qualify_scorer
+#   internal_surface: _qualify_contract, _validate_receipt
+#   auth_boundary: none
+#   storage_boundary: read
+#   network_boundary: none
+#   user_data_boundary: read
+#   admin_only: false
+#   tests: hmmm; direct baseline, mutation and receipt rejection evidence accompany publication
+#   rollout: active registered scorer profile consumes exact native publication
+#   rollback: explicit historical API remains separately callable; no implicit fallback
+# === END MODULE_BUILD ===
+# === CONTRACTS ===
+# id: scorer_execution_profile_bound
+#   given: program bytes, independent process obligations and pinned local producer checkouts
+#   when: a qualification path is selected
+#   then: only its exact execution profile and complete linked observations are accepted; unavailable native construction never falls back to the historical interpreter
+# === END CONTRACTS ===
+
 import argparse
 from hashlib import sha256
 from io import BytesIO
@@ -25,6 +49,40 @@ from .mcp_data import catalog_root
 STACK = "bd4d1d09b1e8fa0e8d21b620bbc2e98017d5ea88"
 INSTRUMENT = "research/edcm/python_contracts"
 ASSET = "scripts/identify_rules.py"
+NATIVE_STACK = "6aae5ca15b380fe3a5b34b456bc2070fedd4bd6a"
+NATIVE_EXECUTION = "native-geometry-source-v5"
+NATIVE_PROFILE = {
+    "source": "stack.native-python-source/3",
+    "values": "stack.native-python-values/4",
+    "reducer": "stack.native-python-reduction/5",
+    "geometry": "uchc.ordinal-halving/1",
+    "adapters": "edcm.program-adapters/1",
+    "source_encoding": "utf-8-sig",
+    "limits": {
+        "source_scalars": 65536,
+        "reduction_steps": 200000,
+        "call_depth": 64,
+        "active_reduction_depth": 64,
+        "value_observation_depth": 256,
+        "collection_items": 4096,
+        "scalar_items": 16384,
+        "heap_objects": 4096,
+        "heap_slots": 32768,
+        "constructed_ray_units": 134217728
+    },
+    "producer_commits": {
+        "uchc": "fbeefb61b353d6d314e4084fe976862880e16b1a",
+        "ucns": "f0d9dd4e111b6e15943e65019d084a353bbb8711",
+        "edcm": "39a8bbe49560291c516dc79ae84984eb80b029c6"
+    },
+    "delegated_operations": [
+        "argparse",
+        "json.loads",
+        "json.dumps",
+        "str.encode",
+        "bytes.decode"
+    ]
+}
 
 
 def _case(identifier, requirement, study, expected, exit_code=0):
@@ -96,7 +154,8 @@ def _contract_cases(contract):
     return cases
 
 
-def _validate_receipt(receipt, returncode, contract, program_sha256, contract_sha256):
+def _validate_receipt(receipt, returncode, contract, program_sha256, contract_sha256, *,
+                      execution="interpreted-program-with-declared-native-library-adapters", stack_revision=STACK):
     """Require exact contract linkage, case coverage and truthful aggregate standing."""
     if not isinstance(receipt, dict):
         raise ValueError("checker receipt is not an object")
@@ -109,8 +168,7 @@ def _validate_receipt(receipt, returncode, contract, program_sha256, contract_sh
     if (standing, returncode) not in (("PASS", 0), ("FAIL", 1)):
         raise ValueError("inconsistent checker exit and standing")
     if (receipt.get("schema"), receipt.get("version"), receipt.get("execution")) != (
-        "the-interdependency.python-program-observation", "1.0.0",
-        "interpreted-program-with-declared-native-library-adapters",
+        "the-interdependency.python-program-observation", "1.0.0", execution,
     ):
         raise ValueError("unsupported checker receipt schema or execution profile")
     if (receipt.get("program_sha256") != program_sha256 or receipt.get("contract_sha256") != contract_sha256
@@ -146,17 +204,11 @@ def _validate_receipt(receipt, returncode, contract, program_sha256, contract_sh
     aggregate = "FAIL" if "FAIL" in statuses else "PASS" if statuses == {"PASS"} else "UNRESOLVED"
     if aggregate != standing:
         raise ValueError("checker aggregate standing is inconsistent with case observations")
-    return {**receipt, "stack_revision": STACK}
+    return {**receipt, "stack_revision": stack_revision}
 
 
-def qualify_python_contract(paths, source: str, contract: dict, *, source_name: str = "program.py") -> dict:
-    """Run Stack's pinned interpreter on a complete, independently authored contract.
-
-    Supply four checkout roots (Stack, UCHC, UCNS, EDCM), UTF-8 source text and
-    the Stack process-contract JSON object. Never pass a native executable or
-    command. Return the bound PASS/FAIL receipt; unavailable/refused checks and
-    invalid or incomplete receipts raise ValueError.
-    """
+def _qualify_contract(paths, source, contract, source_name, revision, instruments, execution, arguments=()):
+    """Archive the exact operator and require its complete contract-bound receipt."""
     stack, uchc, ucns, edcm = paths
     _contract_cases(contract)
     if not isinstance(source_name, str) or not re.fullmatch(r"[A-Za-z0-9_-][A-Za-z0-9_.-]*\.py", source_name):
@@ -172,13 +224,13 @@ def qualify_python_contract(paths, source: str, contract: dict, *, source_name: 
         declaration.write_bytes(contract_bytes)
         try:
             # Use committed instrument bytes even when the operator has another branch checked out.
-            archive = subprocess.run(["git", "-C", str(stack), "archive", "--format=zip", STACK, INSTRUMENT],
+            archive = subprocess.run(["git", "-C", str(stack), "archive", "--format=zip", revision, *instruments],
                                      capture_output=True, check=True)
             with ZipFile(BytesIO(archive.stdout)) as snapshot:
                 snapshot.extractall(work)
             command = [sys.executable, "-E", "-s", "-S", "-B", "-m", "research.edcm.python_contracts",
                        "check-program", "--contract", str(declaration), "--program", str(program),
-                       "--uchc", roots[0], "--ucns", roots[1], "--edcm", roots[2]]
+                       "--uchc", roots[0], "--ucns", roots[1], "--edcm", roots[2], *arguments]
             checked = subprocess.run(command, cwd=work, capture_output=True)
         except (OSError, subprocess.CalledProcessError) as exc:
             raise ValueError(f"qualification setup unavailable: {exc}") from exc
@@ -187,12 +239,58 @@ def qualify_python_contract(paths, source: str, contract: dict, *, source_name: 
         except ValueError as exc:
             raise ValueError(f"checker produced no JSON receipt (exit {checked.returncode})") from exc
         return _validate_receipt(receipt, checked.returncode, contract, sha256(program_bytes).hexdigest(),
-                                 sha256(contract_bytes).hexdigest())
+                                 sha256(contract_bytes).hexdigest(), execution=execution, stack_revision=revision)
+
+
+
+def qualify_python_contract(paths, source: str, contract: dict, *, source_name: str = "program.py") -> dict:
+    """Preserve Stack's historical pinned interpreter and complete process contract.
+
+    Supply four checkout roots (Stack, UCHC, UCNS, EDCM), UTF-8 source text and
+    the Stack process-contract JSON object. Never pass a native executable or
+    command. Invalid, unavailable or refused observations raise ValueError.
+    """
+    return _qualify_contract(paths, source, contract, source_name, STACK, (INSTRUMENT,),
+                             "interpreted-program-with-declared-native-library-adapters")
+
+
+def qualify_native_contract(paths, source: str, contract: dict, *, source_name: str = "program.py") -> dict:
+    """Run the declared native source/value/reducer profile without a legacy fallback."""
+    if not re.fullmatch(r"[0-9a-f]{40}", NATIVE_STACK) or NATIVE_PROFILE is None:
+        raise ValueError("native qualification publication identity is unresolved")
+    report = _qualify_contract(paths, source, contract, source_name, NATIVE_STACK,
+                               (INSTRUMENT,), NATIVE_EXECUTION,
+                               ("--execution", "native-geometry"))
+    return _validate_native_profile(report, len(source.removeprefix("\ufeff")))
+
+
+def _validate_native_profile(report, source_occurrences):
+    """Reject missing construction evidence or a substituted source/value/reducer law."""
+    if json.dumps(report.get("native_profile"), sort_keys=True) != json.dumps(NATIVE_PROFILE, sort_keys=True):
+        raise ValueError("unsupported native construction profile")
+    keys = {"source_occurrences", "source_attachments", "reduction_steps", "heap_objects",
+            "heap_slots", "constructed_ray_units", "native_state_sha256"}
+    for row in report["cases"]:
+        if row["standing"] not in ("PASS", "FAIL"):
+            continue
+        native = row.get("native_construction")
+        if (not isinstance(native, dict) or set(native) != keys
+                or any(type(native[key]) is not int or native[key] <= 0
+                       for key in ("source_occurrences", "source_attachments", "reduction_steps"))
+                or native["source_occurrences"] != source_occurrences
+                or native["source_occurrences"] > NATIVE_PROFILE["limits"]["source_scalars"]
+                or native["reduction_steps"] > NATIVE_PROFILE["limits"]["reduction_steps"]
+                or any(type(native[key]) is not int or not 0 <= native[key] <= NATIVE_PROFILE["limits"][key]
+                       for key in ("heap_objects", "heap_slots", "constructed_ray_units"))
+                or not isinstance(native["native_state_sha256"], str)
+                or not re.fullmatch(r"[0-9a-f]{64}", native["native_state_sha256"])):
+            raise ValueError(f"incomplete native construction evidence for {row['id']}")
+    return report
 
 
 def qualify_scorer(stack: Path, uchc: Path, ucns: Path, edcm: Path, source: str) -> dict:
-    """Retain the fixed scorer CLI/MCP contract as a consumer of the local checker."""
-    return qualify_python_contract((stack, uchc, ucns, edcm), source, _contract(), source_name="identify_rules.py")
+    """Qualify the packaged scorer through the active native construction profile."""
+    return qualify_native_contract((stack, uchc, ucns, edcm), source, _contract(), source_name="identify_rules.py")
 
 
 def main():
@@ -213,4 +311,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-# ratios: loc_comments=175:18 imports_exports=13:3 calls_definitions=81:7
+# ratios: loc_comments=240:43 imports_exports=13:4 calls_definitions=95:10

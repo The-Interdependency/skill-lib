@@ -1,4 +1,4 @@
-# ratios: loc_comments=239:43 imports_exports=13:4 calls_definitions=95:10
+# ratios: loc_comments=240:43 imports_exports=13:4 calls_definitions=95:10
 """Check bounded Python programs against separately authored process obligations.
 
 `qualify_python_contract` preserves the historical interpreted API.
@@ -49,12 +49,12 @@ from .mcp_data import catalog_root
 STACK = "bd4d1d09b1e8fa0e8d21b620bbc2e98017d5ea88"
 INSTRUMENT = "research/edcm/python_contracts"
 ASSET = "scripts/identify_rules.py"
-NATIVE_STACK = "828f7fe73cd0e0bbf9c77414aa67b4f5a54d0ed2"
-NATIVE_EXECUTION = "native-geometry-source-v3"
+NATIVE_STACK = "6aae5ca15b380fe3a5b34b456bc2070fedd4bd6a"
+NATIVE_EXECUTION = "native-geometry-source-v5"
 NATIVE_PROFILE = {
     "source": "stack.native-python-source/3",
-    "values": "stack.native-python-values/3",
-    "reducer": "stack.native-python-reduction/3",
+    "values": "stack.native-python-values/4",
+    "reducer": "stack.native-python-reduction/5",
     "geometry": "uchc.ordinal-halving/1",
     "adapters": "edcm.program-adapters/1",
     "source_encoding": "utf-8-sig",
@@ -63,6 +63,7 @@ NATIVE_PROFILE = {
         "reduction_steps": 200000,
         "call_depth": 64,
         "active_reduction_depth": 64,
+        "value_observation_depth": 256,
         "collection_items": 4096,
         "scalar_items": 16384,
         "heap_objects": 4096,
@@ -310,4 +311,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-# ratios: loc_comments=239:43 imports_exports=13:4 calls_definitions=95:10
+# ratios: loc_comments=240:43 imports_exports=13:4 calls_definitions=95:10

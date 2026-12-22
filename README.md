@@ -131,7 +131,7 @@ binds three distinct source requirements to independent process cases. MSDMD
 collects that declaration, while the qualification consumes the exact packaged
 Markdown and scorer identities. The stable `python-edcm` receipt lane now uses
 Stack's pinned native source constructor and native value/state reducer, with
-`execution="native-geometry-source-v3"`; the separate translation
+`execution="native-geometry-source-v5"`; the separate translation
 lane retains Stack #157's Rust forge. CPython, Rust and reverse-generated Python independently execute the same
 inputs. The receipt requires exact observations, a targeted failing case for
 each seeded defect, unaffected passing cases and explicit unsupported-source /
@@ -139,10 +139,12 @@ input refusals. No arbitrary Markdown interpretation, general language compiler,
 or native effect instrumentation is claimed.
 The Rust lane supplies conventional translation compatibility evidence; the
 native source execution receipt supplies the geometric runtime evidence.
-The native v3 receipt binds all nine declared capacities and reports heap
+The native v5 receipt binds all ten declared capacities and reports heap
 objects, direct heap slots, and constructed ordinal-ray units. Missing,
 noninteger, negative, or over-capacity counters are refused; a different
 producer profile requires a separately qualified consumer revision.
+Value observation is bounded to depth 256, separately from call depth and
+active expression/statement reduction depth.
 
 With the seven checkout roots at the exact revisions in
 [the qualification workflow](.github/workflows/scorer-qualification.yml),

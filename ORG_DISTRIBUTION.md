@@ -47,6 +47,7 @@ dependency graphs fail; unrelated unvendored skills remain outside the subset.
 * `typed-meta-frontend/` — TypeScript self-building frontend generation from backend module metadata
 * `constructive-frontend-assembly/` — executable front-end composition, required capability continuity and verified constituent participation
 * `plain-lens/` — plain-language, multi-lens companion views of dense canonical text
+* `causal-explainer-video/` — short-form causal explainer video scripts and visual cue sheets on one persistent cutaway stage
 * `thought-lens/` — raw-thought to audience-legible translation with claim-kernel fidelity and back-translation checks
 * `meta/` — consultation router for current METAPAT authority; no frozen doctrine copy
 * `gonol-build/` — UCNS gonol objects/constructors/geometry + Stack language-construction research, closure, atomic participation, replay, and honest continuation boundaries; EDCM is measurement/evaluation only

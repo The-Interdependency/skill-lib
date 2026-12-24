@@ -26,7 +26,7 @@ Every skill in [`skills.json`](skills.json) (see `README.md` for descriptions an
 - **metadata-block**: `msdmd`, `doc-build`, `cap-build`, `deps-build`,
   `owner-build`, `test-build`, `meta-module-build`, `risk-boundary-build`,
   `ratios`, `manifest`, `llms-build`, `typed-meta-frontend`.
-- **procedural**: `constructive-frontend-assembly`, `construction-recovery`, `canon`, `domain-claims`, `visitor-intro`,
+- **procedural**: `causal-explainer-video`, `constructive-frontend-assembly`, `construction-recovery`, `canon`, `domain-claims`, `visitor-intro`,
   `adaptive-elicitation`, `char-compress`, `agent-instantiation`, `a0p-instancing`,
   `plain-lens`, `thought-lens`, `gonol-build` (Stack language-construction research discipline),
   `ucns-option-selection`, `epac-selection-display`, `meta`, `the-interdependency`,

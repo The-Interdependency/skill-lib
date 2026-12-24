@@ -8,7 +8,7 @@
     {
       "name": "skill-lib",
       "source": "./",
-      "description": "Portable governance skills with runnable MSDMD block-only helpers and drift gates, plus a native-first metadata ingestion contract whose native readers remain implementation work. Block syntax supplements metadata already expressed by code, manifests, schemas, documentation, ownership rules, and tooling; unsupported inputs stay visible as hmmm.",
+      "description": "Portable governance skills with runnable MSDMD helpers and drift gates, plus native-first metadata ingestion with implemented native reader subsets (native_ingestion.status: implemented-subsets) through the runnable msdmd/collect.py collector. Block syntax supplements metadata already expressed by code, manifests, schemas, documentation, ownership rules, and tooling; unsupported inputs stay visible as hmmm.",
       "skills": ["./"],
       "strict": false,
       "category": "governance",

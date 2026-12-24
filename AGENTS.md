@@ -136,7 +136,8 @@ Load the matching `<skill>/SKILL.md` whenever work enters its scope:
   `visitor-intro` (repo onboarding tour), `adaptive-elicitation` (one neutral
   question per turn after harvesting context), `plain-lens` (subordinate
   plain-language/multi-lens views), `thought-lens` (freeze claim kernel before
-  translating coined/fragmentary thought).
+  translating coined/fragmentary thought),
+  `causal-explainer-video` (short-form causal explainer scripts and visual cue sheets).
 - **UCNS, EPAC & Stack**: `gonol-build` (resolve current UCNS authority and exact owning Stack research workspace first; EDCM is measurement/evaluation only),
   `ucns-option-selection` (hard eligibility/evidence gates + scoped ratification),
   `epac-selection-display` (pin source/receipt/renderer; read-only WebMCP),

@@ -25,6 +25,7 @@ jobs:
           npm ci --ignore-scripts --prefix msdmd
       - name: Native collection drift and TypeScript schema
         run: |
+          python -m unittest discover -s tests -p test_msdmd_unicode.py
           python -m msdmd.collect --root . --repo The-Interdependency/skill-lib --snapshot-identity --import-path ./msdmd/collection --out skill-lib_msdmd.ts --strict --check
           node msdmd/node_modules/typescript/bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module commonjs msdmd/collection.ts skill-lib_msdmd.ts
       - name: Verify the standalone wheel with an MCP client

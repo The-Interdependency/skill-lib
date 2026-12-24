@@ -1,4 +1,4 @@
-# ratios: loc_comments=1078:265 imports_exports=23:10 calls_definitions=421:39
+# ratios: loc_comments=1080:266 imports_exports=23:10 calls_definitions=422:40
 # === DOCS ===
 # id: msdmd_foundational_contract
 #   source: msdmd/SKILL.md
@@ -1248,6 +1248,12 @@ def helper_incompatibility(out: Path, import_path: str, rendered: str, root: Pat
     return None, False
 
 
+def _render_json(value: Any) -> str:
+    """Keep Unicode scalars readable and escape surrogate code units for UTF-8 output."""
+    rendered = json.dumps(value, indent=2, sort_keys=True, ensure_ascii=False, allow_nan=False)
+    return re.sub(r"[\ud800-\udfff]", lambda match: f"\\u{ord(match[0]):04x}", rendered)
+
+
 def render_typescript(collection: dict[str, Any], *, import_path: str) -> str:
     """Render a schema-1 or schema-2 collection as a TypeScript module."""
     helper = "defineMsdmdCollectionV2" if collection.get("schema_version") == SCHEMA_VERSION else "defineMsdmdCollection"
@@ -1258,15 +1264,14 @@ def render_typescript(collection: dict[str, Any], *, import_path: str) -> str:
         parts = []
         for key, value in sorted(collection.items()):
             if key == "facts":
-                chunks = [json.dumps(value[i:i + 64], indent=2, sort_keys=True, ensure_ascii=False, allow_nan=False)
-                          for i in range(0, len(value), 64)]
+                chunks = [_render_json(value[i:i + 64]) for i in range(0, len(value), 64)]
                 rendered = "mergeMsdmdFactChunks(\n" + ",\n".join(chunks) + "\n)"
             else:
-                rendered = json.dumps(value, indent=2, sort_keys=True, ensure_ascii=False, allow_nan=False)
+                rendered = _render_json(value)
             parts.append("  " + json.dumps(key) + ": " + rendered.replace("\n", "\n  "))
         payload = "{\n" + ",\n".join(parts) + "\n}"
     else:
-        payload = json.dumps(collection, indent=2, sort_keys=True, ensure_ascii=False, allow_nan=False)
+        payload = _render_json(collection)
     return f'import {{ {imports} }} from "{import_path}";\n\nexport default {helper}({payload});\n'
 
 
@@ -1376,7 +1381,7 @@ def main() -> int:
             max_total_bytes=args.max_total_bytes,
             excluded_inodes=excluded_inodes,
         )
-    rendered = json.dumps(collection, indent=2, sort_keys=True, ensure_ascii=False, allow_nan=False) + "\n" if args.json else render_typescript(collection, import_path=args.import_path)
+    rendered = _render_json(collection) + "\n" if args.json else render_typescript(collection, import_path=args.import_path)
     # Report every blocking problem from one run before choosing an exit status.
     exit_status = 0
     visibility = (_git_visibility(args.root.resolve())[2] if args.legacy_blocks_only
@@ -1452,4 +1457,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-# ratios: loc_comments=1078:265 imports_exports=23:10 calls_definitions=421:39
+# ratios: loc_comments=1080:266 imports_exports=23:10 calls_definitions=422:40

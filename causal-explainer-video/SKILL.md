@@ -15,7 +15,7 @@ Keep one visual world so the viewer can follow what changes. Let the evidence de
 
 1. **Fix the subject.** Write the question the video answers and the distinction the viewer should leave with. For a supplied explanation, preserve its speaker, intended meaning, and standpoint. Identify what the stage represents. A diagram of someone's account can change while the thing described stays fixed.
 2. **Check each claim before scripting.** Inventory consequential quotations, facts, mechanisms, proposed fixes, and implied connections. Open the relevant primary record. Record its title, precise locator, and what it establishes for this actor, time, and set of conditions. Check quoted words in context. A speaker's account supports attribution. An observed sequence supports order. A causal verb or arrow needs evidence for the connection itself.
-3. **Try to break the explanation.** For each load-bearing generalization, mechanism, or remedy, look for a specific exception, alternative explanation, or case where the same move produces a different outcome. Record the case checked, the source or observation, and its effect on the wording or drawing. Label hypothetical tests as such. An unsuccessful search leaves the claim bounded by the evidence inspected.
+3. **Try to break the explanation.** For each load-bearing generalization, mechanism, or remedy, look for a specific exception, alternative explanation, or case where the same move produces a different outcome. Record the case checked, the source or observation, and its effect on the wording or drawing. Match each challenge to a claim the explanation actually makes. A counterexample to a stronger claim you introduced cannot defeat the original. Label hypothetical tests as such. An unsuccessful search leaves the claim bounded by the evidence inspected.
 4. **Decide what survives.** Keep supported claims within scope. Attribute an interpretation to its speaker. Mark analogies and staged scenarios in the legend and where confusion would arise. Narrow or remove a contradicted claim and revisit every dependent beat. Where evidence is missing or conflicts, state the uncertainty at the point of use. If the central mechanism cannot be established, deliver the supported observation or comparison and record the open question under `hmmm`.
 5. **Choose the beats.** Open on a concrete action or question. Use “but” for a documented friction and “so” for a supported consequence. Show independent observations side by side, chronology in order, and conditional outcomes as branches. Use as many beats as the material needs. A named fix, recovery, rewind, or surprising exception earns its place by explaining something the viewer can check.
 
@@ -42,7 +42,7 @@ Read the narration alone, then inspect the visuals alone. For each, state the st
 
 For a looping ending, include a **Loop Check** with the exact closing and opening words joined together. Check whether the join changes the claim or implies inevitability. Use a clean ending when it does. Label cue times as planned until verified against rendered media.
 
-Use the [Constitutional Bridge review cases](references/fidelity-review.md) to practice the decision on a text quotation, a legal application, an oath, and an unobserved mechanism.
+Use the [Constitutional Bridge review cases](references/fidelity-review.md) to practice the decision on a constitutional command, an oath, historical attribution, and an unobserved mechanism.
 
 ## Anti-patterns
 

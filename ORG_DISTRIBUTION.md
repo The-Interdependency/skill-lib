@@ -127,6 +127,22 @@ misreport them, so they stay off the matrix until the reason below changes):
 Add a repo to the active list — and the drift matrix — once it carries a
 canonical `.agents/skills/` subset.
 
+## Attributed METAPAT reference export
+
+The owner has authorized [METAPAT for agents](exports/metapat/README.md) as a
+named, attributed public reference bundle. `exports/metapat/` owns the agent-use
+guide and exact source-selection manifest. It carries no duplicate canonical
+doctrine: the public consumer retrieves the selected bytes from the pinned
+METAPAT revision. METAPAT remains the canonical owner.
+
+pubskill-lib may distribute those unchanged sources, their license and source
+statuses, and the exact exported guide under `bundles/metapat/`. This reference
+bundle is separate from generic organization templates and the installed skill
+catalog. It requires no organization-name substitution. The template leak gate
+and the org-only status of `meta/SKILL.md` remain applicable to their existing
+surfaces. Update an export by pinning the reviewed source commit; source
+publication on a review branch must be labeled as such until merged.
+
 ## Public templates
 
 The [organization's visitor tour](visitor-intro/SKILL.md) owns the onboarding
